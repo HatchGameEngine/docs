@@ -885,7 +885,7 @@ var group__hsl =
       [ "HasStage", "classShader.html#a7f042cc6f4da59fe7e91f07db87c1ee2", null ],
       [ "HasUniform", "classShader.html#a1bfe273983c6280d69c9ec95394272bb", null ],
       [ "IsValid", "classShader.html#a81c4c615195d069dbd9e43c530296ede", null ],
-      [ "SetTexture", "classShader.html#a5d54ba5739ca31a72064fbe30865b402", null ],
+      [ "SetTexture", "classShader.html#adbfc4b63c01f9164bdc15b1083987d2a", null ],
       [ "SetUniform", "classShader.html#a3f3bacbe0c8d771ef63569f0d39e96ae", null ],
       [ "SetUniform", "classShader.html#aea9e149b392c0426972f1138f578fb33", null ]
     ] ],

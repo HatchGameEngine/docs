@@ -136,8 +136,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:aea9e149b392c0426972f1138f578fb33"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the value of an uniform variable.  <br /></td></tr>
 <tr class="memitem:a3f3bacbe0c8d771ef63569f0d39e96ae" id="r_a3f3bacbe0c8d771ef63569f0d39e96ae"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3f3bacbe0c8d771ef63569f0d39e96ae">SetUniform</a> (string uniform, array value, <a class="el" href="group__hsl.html#ga0c4b70f214a66471f4af679b5471af2a">SHADERDATATYPE</a> dataType)</td></tr>
 <tr class="memdesc:a3f3bacbe0c8d771ef63569f0d39e96ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the value of an uniform variable.  <br /></td></tr>
-<tr class="memitem:a5d54ba5739ca31a72064fbe30865b402" id="r_a5d54ba5739ca31a72064fbe30865b402"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5d54ba5739ca31a72064fbe30865b402">SetTexture</a> (string uniform, integer image)</td></tr>
-<tr class="memdesc:a5d54ba5739ca31a72064fbe30865b402"><td class="mdescLeft">&#160;</td><td class="mdescRight">Assigns an Image to a specific texture unit linked to an uniform variable.  <br /></td></tr>
+<tr class="memitem:adbfc4b63c01f9164bdc15b1083987d2a" id="r_adbfc4b63c01f9164bdc15b1083987d2a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#adbfc4b63c01f9164bdc15b1083987d2a">SetTexture</a> (string uniform, Drawable drawable)</td></tr>
+<tr class="memdesc:adbfc4b63c01f9164bdc15b1083987d2a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Assigns a Drawable to a specific texture unit linked to an uniform variable.  <br /></td></tr>
 <tr class="memitem:ac46169990a729308047eca8daec8e01f" id="r_ac46169990a729308047eca8daec8e01f"><td class="memItemLeft"><a id="ac46169990a729308047eca8daec8e01f" name="ac46169990a729308047eca8daec8e01f"></a>
 void&#160;</td><td class="memItemRight"><b>Delete</b> ()</td></tr>
 <tr class="memdesc:ac46169990a729308047eca8daec8e01f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deletes the shader. It can no longer be used after this function is called. <br /></td></tr>
@@ -449,8 +449,8 @@ The software renderer does not support shaders. </p>
 
 </div>
 </div>
-<a id="a5d54ba5739ca31a72064fbe30865b402" name="a5d54ba5739ca31a72064fbe30865b402"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5d54ba5739ca31a72064fbe30865b402">&#9670;&#160;</a></span>SetTexture()</h2>
+<a id="adbfc4b63c01f9164bdc15b1083987d2a" name="adbfc4b63c01f9164bdc15b1083987d2a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adbfc4b63c01f9164bdc15b1083987d2a">&#9670;&#160;</a></span>SetTexture()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -463,16 +463,16 @@ The software renderer does not support shaders. </p>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>image</em></span>&#160;)</td>
+          <td class="paramtype">Drawable</td>          <td class="paramname"><span class="paramname"><em>drawable</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Assigns an Image to a specific texture unit linked to an uniform variable. </p>
+<p>Assigns a Drawable to a specific texture unit linked to an uniform variable. </p>
 <p>The texture unit must have been defined using <a class="el" href="#a8bbf2cf26991b83a6f7343681e8dd801" title="Shader.AssignTextureUnit">Shader.AssignTextureUnit</a> for this function to succeed. </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">uniform</td><td>The name of the uniform. </td></tr>
-    <tr><td class="paramname">image</td><td>The image index to bind to the uniform. </td></tr>
+    <tr><td class="paramname">drawable</td><td>The Drawable to bind to the uniform. </td></tr>
   </table>
   </dd>
 </dl>
