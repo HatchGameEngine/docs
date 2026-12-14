@@ -7,5 +7,6 @@ var searchData=
   ['diffusegreen_4',['DiffuseGreen',['../classMaterial.html#a00e47cd860df7d022bfd9a718565a962',1,'Material']]],
   ['diffusered_5',['DiffuseRed',['../classMaterial.html#a357fc3dd96a2a61b52cabd05bc71aecc',1,'Material']]],
   ['diffusetexture_6',['DiffuseTexture',['../classMaterial.html#a1ddf7485ccfbdccee1e86871e6332e5f',1,'Material']]],
-  ['direction_7',['Direction',['../classEntity.html#a8f36778afb5819ba656e38e0e1766b62',1,'Entity']]]
+  ['direction_7',['Direction',['../classEntity.html#a8f36778afb5819ba656e38e0e1766b62',1,'Entity']]],
+  ['duration_8',['Duration',['../classAnimator.html#aa28ffe780266b6fe4991ec5efd5fa125',1,'Animator']]]
 ];

@@ -27,7 +27,8 @@ var searchData=
   ['loadtilecollisions_24',['LoadTileCollisions',['../classScene.html#a992f27b00b03f16c336bf9f5b21e3eca',1,'Scene']]],
   ['loadvideo_25',['LoadVideo',['../classResources.html#ab35762e5e3a17df48b6e5f7ad181f614',1,'Resources']]],
   ['loop_20and_20iteration_20statements_26',['Loop and iteration statements',['../statements.html#loop-and-iteration-statements',1,'']]],
-  ['loops_27',['loops',['../statements.html#for-loops',1,'&lt;span class=&quot;tt&quot;&gt;for&lt;/span&gt; loops'],['../statements.html#for-in-loops',1,'&lt;span class=&quot;tt&quot;&gt;for&lt;/span&gt;-&lt;span class=&quot;tt&quot;&gt;in&lt;/span&gt; loops'],['../statements.html#repeat-loops',1,'&lt;span class=&quot;tt&quot;&gt;repeat&lt;/span&gt; loops'],['../statements.html#while-and-do-while-loops',1,'&lt;span class=&quot;tt&quot;&gt;while&lt;/span&gt; and &lt;span class=&quot;tt&quot;&gt;do&lt;/span&gt;-&lt;span class=&quot;tt&quot;&gt;while&lt;/span&gt; loops']]],
-  ['loopsound_28',['LoopSound',['../classEntity.html#a1a9ff79c444881cae63b99c22bccdc57',1,'Entity']]],
-  ['lowpassfilter_29',['LowPassFilter',['../group__hsl.html#gaff9f93c9501fe1cf3d6ac003b4271da4',1,'globals.hsl']]]
+  ['loopindex_27',['LoopIndex',['../classAnimator.html#a21c8687220fca107c1c285355c6874fa',1,'Animator']]],
+  ['loops_28',['loops',['../statements.html#for-loops',1,'&lt;span class=&quot;tt&quot;&gt;for&lt;/span&gt; loops'],['../statements.html#for-in-loops',1,'&lt;span class=&quot;tt&quot;&gt;for&lt;/span&gt;-&lt;span class=&quot;tt&quot;&gt;in&lt;/span&gt; loops'],['../statements.html#repeat-loops',1,'&lt;span class=&quot;tt&quot;&gt;repeat&lt;/span&gt; loops'],['../statements.html#while-and-do-while-loops',1,'&lt;span class=&quot;tt&quot;&gt;while&lt;/span&gt; and &lt;span class=&quot;tt&quot;&gt;do&lt;/span&gt;-&lt;span class=&quot;tt&quot;&gt;while&lt;/span&gt; loops']]],
+  ['loopsound_29',['LoopSound',['../classEntity.html#a1a9ff79c444881cae63b99c22bccdc57',1,'Entity']]],
+  ['lowpassfilter_30',['LowPassFilter',['../group__hsl.html#gaff9f93c9501fe1cf3d6ac003b4271da4',1,'globals.hsl']]]
 ];

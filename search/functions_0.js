@@ -27,7 +27,7 @@ var searchData=
   ['alterchannel_24',['AlterChannel',['../classSound.html#aa9cfec778861c90c4d506d55eaec6a62',1,'Sound']]],
   ['angledifference_25',['AngleDifference',['../classMath.html#a931e8b5abb735b801a27e114310b194b',1,'Math']]],
   ['animate_26',['Animate',['../classAnimator.html#afbe0fdfe24ffe20e0916c5a6bea8708f',1,'Animator.Animate()'],['../classEntity.html#a1b17ec6b14a5c3fe5813914f1b9ed3e9',1,'Entity.Animate()']]],
-  ['animator_27',['Animator',['../classDraw.html#a2cda534bca722f7b867d1d82655084c4',1,'Draw']]],
+  ['animator_27',['Animator',['../classAnimator.html#a38a487001346e678d463c00742235cc8',1,'Animator.Animator()'],['../classDraw.html#a2cda534bca722f7b867d1d82655084c4',1,'Draw.Animator(integer animator, number x, number y, boolean flipX=false, boolean flipY=false, number scaleX=1.0, number scaleY=1.0, number rotation=0.0, integer paletteID)']]],
   ['animatorbasic_28',['AnimatorBasic',['../classDraw.html#ad10b755df7221427c1c9a1bc5a1da19c',1,'Draw']]],
   ['apply_29',['Apply',['../classTexture.html#ad2e1b209512dbeed06f413007c44682f',1,'Texture']]],
   ['applymotion_30',['ApplyMotion',['../classEntity.html#afe42c664dba691ddabbb21291baee8bd',1,'Entity']]],

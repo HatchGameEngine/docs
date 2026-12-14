@@ -34,11 +34,12 @@ var searchData=
   ['for_20loops_31',['&lt;span class=&quot;tt&quot;&gt;for&lt;/span&gt; loops',['../statements.html#for-loops',1,'']]],
   ['format_32',['Format',['../classTexture.html#afc42c0767fe71cb7ccf2cb99d37fff3b',1,'Texture.Format'],['../classString.html#acc421363d69d3eed6be45110af36aae5',1,'String.Format()']]],
   ['formathasalphachannel_33',['FormatHasAlphaChannel',['../classTexture.html#a60aed5ade43033f5f5f251929f920c8e',1,'Texture']]],
-  ['fromcodepoints_34',['FromCodepoints',['../classString.html#aaefa772f11897c16d32464f91d6343ee',1,'String']]],
-  ['fromfile_35',['FromFile',['../classStream.html#a6a5dd5858017ec024b6ae9e70306f5c3',1,'Stream']]],
-  ['fromfixed_36',['FromFixed',['../classRSDK_1_1Math.html#a8cc544a80b518647016057a864071b4d',1,'RSDK::Math']]],
-  ['fromresource_37',['FromResource',['../classStream.html#a95c84abd59d99c54953fb76b5f3304b5',1,'Stream']]],
-  ['function_38',['Function',['../classFunction.html',1,'']]],
-  ['function_39',['Declaring a function',['../hsl_functions.html#declaring-a-function',1,'']]],
-  ['functions_40',['Functions',['../hsl_functions.html',1,'scripting']]]
+  ['framecount_34',['FrameCount',['../classAnimator.html#a3c58a45dcb3d132e38989ab4b66b035c',1,'Animator']]],
+  ['fromcodepoints_35',['FromCodepoints',['../classString.html#aaefa772f11897c16d32464f91d6343ee',1,'String']]],
+  ['fromfile_36',['FromFile',['../classStream.html#a6a5dd5858017ec024b6ae9e70306f5c3',1,'Stream']]],
+  ['fromfixed_37',['FromFixed',['../classRSDK_1_1Math.html#a8cc544a80b518647016057a864071b4d',1,'RSDK::Math']]],
+  ['fromresource_38',['FromResource',['../classStream.html#a95c84abd59d99c54953fb76b5f3304b5',1,'Stream']]],
+  ['function_39',['Function',['../classFunction.html',1,'']]],
+  ['function_40',['Declaring a function',['../hsl_functions.html#declaring-a-function',1,'']]],
+  ['functions_41',['Functions',['../hsl_functions.html',1,'scripting']]]
 ];

@@ -103,15 +103,27 @@ $(function(){initNavTree('classAnimator.html','','classAnimator-members'); });
 </div><!--header-->
 <div class="contents">
 
-<p>A sprite animation player.  
+<p>Representation of a sprite animator.  
  <a href="#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a2a1fcc9326b56cfdf3db79b05b1634e1" id="r_a2a1fcc9326b56cfdf3db79b05b1634e1"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a2a1fcc9326b56cfdf3db79b05b1634e1">Create</a> (integer sprite, integer animationID, integer frameID, integer unloadPolicy)</td></tr>
-<tr class="memdesc:a2a1fcc9326b56cfdf3db79b05b1634e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a new animator.  <br /></td></tr>
+<tr class="memdesc:a2a1fcc9326b56cfdf3db79b05b1634e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a new animator in the scene's animator list.  <br /></td></tr>
 <tr class="memitem:a969b7c72f032c6e4ef67d3b7f660eea9" id="r_a969b7c72f032c6e4ef67d3b7f660eea9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a969b7c72f032c6e4ef67d3b7f660eea9">Remove</a> (integer animator)</td></tr>
-<tr class="memdesc:a969b7c72f032c6e4ef67d3b7f660eea9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes an animator.  <br /></td></tr>
+<tr class="memdesc:a969b7c72f032c6e4ef67d3b7f660eea9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes an animator. This is not needed for Animator objects.  <br /></td></tr>
+<tr class="memitem:a09a6f38debbe933821368a220ef93769" id="r_a09a6f38debbe933821368a220ef93769"><td class="memItemLeft"><a class="el" href="classAnimator.html">Animator</a>&#160;</td><td class="memItemRight"><a class="el" href="#a09a6f38debbe933821368a220ef93769">Copy</a> (<a class="el" href="classAnimator.html">Animator</a> animator)</td></tr>
+<tr class="memdesc:a09a6f38debbe933821368a220ef93769"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates an animator object with the same state as another animator.  <br /></td></tr>
+<tr class="memitem:a58ef28c81d3981d868aacc63cdb1c2de" id="r_a58ef28c81d3981d868aacc63cdb1c2de"><td class="memItemLeft"><a class="el" href="classAnimator.html">Animator</a>&#160;</td><td class="memItemRight"><a class="el" href="#a58ef28c81d3981d868aacc63cdb1c2de">Copy</a> (integer animator)</td></tr>
+<tr class="memdesc:a58ef28c81d3981d868aacc63cdb1c2de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates an animator object with the same state as another animator.  <br /></td></tr>
+<tr class="memitem:a791caa25980fab634f7452bd4f3882b5" id="r_a791caa25980fab634f7452bd4f3882b5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a791caa25980fab634f7452bd4f3882b5">CopyFrom</a> (<a class="el" href="classAnimator.html">Animator</a> animator, <a class="el" href="classAnimator.html">Animator</a> source)</td></tr>
+<tr class="memdesc:a791caa25980fab634f7452bd4f3882b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copies the state of one animator into another.  <br /></td></tr>
+<tr class="memitem:a0e80af96bee5e209213d3cc60b3e7d46" id="r_a0e80af96bee5e209213d3cc60b3e7d46"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0e80af96bee5e209213d3cc60b3e7d46">CopyFrom</a> (integer animator, integer source)</td></tr>
+<tr class="memdesc:a0e80af96bee5e209213d3cc60b3e7d46"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copies the state of one animator into another.  <br /></td></tr>
+<tr class="memitem:a414de22ba4003b3dcb59c00a87d69855" id="r_a414de22ba4003b3dcb59c00a87d69855"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a414de22ba4003b3dcb59c00a87d69855">CopyFrom</a> (<a class="el" href="classAnimator.html">Animator</a> animator, integer source)</td></tr>
+<tr class="memdesc:a414de22ba4003b3dcb59c00a87d69855"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copies the state of one animator into another.  <br /></td></tr>
+<tr class="memitem:a63ad5bc1389619b868bf1c674599a028" id="r_a63ad5bc1389619b868bf1c674599a028"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a63ad5bc1389619b868bf1c674599a028">CopyFrom</a> (integer animator, <a class="el" href="classAnimator.html">Animator</a> source)</td></tr>
+<tr class="memdesc:a63ad5bc1389619b868bf1c674599a028"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copies the state of one animator into another.  <br /></td></tr>
 <tr class="memitem:a854a11989fb816ce99c8cd01b99f6b93" id="r_a854a11989fb816ce99c8cd01b99f6b93"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a854a11989fb816ce99c8cd01b99f6b93">SetAnimation</a> (integer animator, integer sprite, integer animationID, integer frameID, boolean forceApply)</td></tr>
 <tr class="memdesc:a854a11989fb816ce99c8cd01b99f6b93"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the current animation and frame of an animator.  <br /></td></tr>
 <tr class="memitem:afbe0fdfe24ffe20e0916c5a6bea8708f" id="r_afbe0fdfe24ffe20e0916c5a6bea8708f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afbe0fdfe24ffe20e0916c5a6bea8708f">Animate</a> (integer animator)</td></tr>
@@ -174,10 +186,83 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a5e2d5eb8225918012788bc7492671cf0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adjusts the frame count of an animator by an amount.  <br /></td></tr>
 <tr class="memitem:ae672273ed9f5507e526d541c0c3ebdec" id="r_ae672273ed9f5507e526d541c0c3ebdec"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae672273ed9f5507e526d541c0c3ebdec">AdjustLoopIndex</a> (integer animator, integer amount)</td></tr>
 <tr class="memdesc:ae672273ed9f5507e526d541c0c3ebdec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adjusts the loop index of an animator by an amount.  <br /></td></tr>
+<tr class="memitem:a38a487001346e678d463c00742235cc8" id="r_a38a487001346e678d463c00742235cc8"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a38a487001346e678d463c00742235cc8">Animator</a> (integer sprite, integer animationID, integer frameID)</td></tr>
+<tr class="memdesc:a38a487001346e678d463c00742235cc8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates an animator object.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Public Attributes</h2></td></tr>
+<tr class="memitem:a1cf518461a64797055e71efd381d62ba" id="r_a1cf518461a64797055e71efd381d62ba"><td class="memItemLeft"><a id="a1cf518461a64797055e71efd381d62ba" name="a1cf518461a64797055e71efd381d62ba"></a>
+integer&#160;</td><td class="memItemRight"><b>Sprite</b></td></tr>
+<tr class="memdesc:a1cf518461a64797055e71efd381d62ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">The sprite index of the animator. <br /></td></tr>
+<tr class="memitem:a9490ff5f0d056732746a6cf9ee30faf1" id="r_a9490ff5f0d056732746a6cf9ee30faf1"><td class="memItemLeft"><a id="a9490ff5f0d056732746a6cf9ee30faf1" name="a9490ff5f0d056732746a6cf9ee30faf1"></a>
+integer&#160;</td><td class="memItemRight"><b>CurrentAnimation</b></td></tr>
+<tr class="memdesc:a9490ff5f0d056732746a6cf9ee30faf1"><td class="mdescLeft">&#160;</td><td class="mdescRight">The current animation ID of the animator. <br /></td></tr>
+<tr class="memitem:a3ebfa3488063be2932adee7c3a3c9872" id="r_a3ebfa3488063be2932adee7c3a3c9872"><td class="memItemLeft"><a id="a3ebfa3488063be2932adee7c3a3c9872" name="a3ebfa3488063be2932adee7c3a3c9872"></a>
+integer&#160;</td><td class="memItemRight"><b>CurrentFrame</b></td></tr>
+<tr class="memdesc:a3ebfa3488063be2932adee7c3a3c9872"><td class="mdescLeft">&#160;</td><td class="mdescRight">The current frame ID of the animator. <br /></td></tr>
+<tr class="memitem:ac06acbee40b077bfb8210d3b2c377fb4" id="r_ac06acbee40b077bfb8210d3b2c377fb4"><td class="memItemLeft"><a id="ac06acbee40b077bfb8210d3b2c377fb4" name="ac06acbee40b077bfb8210d3b2c377fb4"></a>
+integer&#160;</td><td class="memItemRight"><b>PrevAnimation</b></td></tr>
+<tr class="memdesc:ac06acbee40b077bfb8210d3b2c377fb4"><td class="mdescLeft">&#160;</td><td class="mdescRight">The previous animation ID of the animator. <br /></td></tr>
+<tr class="memitem:a8348c17226c8e120349422be8300555c" id="r_a8348c17226c8e120349422be8300555c"><td class="memItemLeft"><a id="a8348c17226c8e120349422be8300555c" name="a8348c17226c8e120349422be8300555c"></a>
+integer&#160;</td><td class="memItemRight"><b>AnimationSpeed</b></td></tr>
+<tr class="memdesc:a8348c17226c8e120349422be8300555c"><td class="mdescLeft">&#160;</td><td class="mdescRight">The animation speed of the animator. <br /></td></tr>
+<tr class="memitem:aa106333df41ed90d93d286fe31b71ed4" id="r_aa106333df41ed90d93d286fe31b71ed4"><td class="memItemLeft"><a id="aa106333df41ed90d93d286fe31b71ed4" name="aa106333df41ed90d93d286fe31b71ed4"></a>
+integer&#160;</td><td class="memItemRight"><b>AnimationTimer</b></td></tr>
+<tr class="memdesc:aa106333df41ed90d93d286fe31b71ed4"><td class="mdescLeft">&#160;</td><td class="mdescRight">The animation timer of the animator. <br /></td></tr>
+<tr class="memitem:aa28ffe780266b6fe4991ec5efd5fa125" id="r_aa28ffe780266b6fe4991ec5efd5fa125"><td class="memItemLeft"><a id="aa28ffe780266b6fe4991ec5efd5fa125" name="aa28ffe780266b6fe4991ec5efd5fa125"></a>
+integer&#160;</td><td class="memItemRight"><b>Duration</b></td></tr>
+<tr class="memdesc:aa28ffe780266b6fe4991ec5efd5fa125"><td class="mdescLeft">&#160;</td><td class="mdescRight">The duration of the animator's current frame. <br /></td></tr>
+<tr class="memitem:a3c58a45dcb3d132e38989ab4b66b035c" id="r_a3c58a45dcb3d132e38989ab4b66b035c"><td class="memItemLeft"><a id="a3c58a45dcb3d132e38989ab4b66b035c" name="a3c58a45dcb3d132e38989ab4b66b035c"></a>
+integer&#160;</td><td class="memItemRight"><b>FrameCount</b></td></tr>
+<tr class="memdesc:a3c58a45dcb3d132e38989ab4b66b035c"><td class="mdescLeft">&#160;</td><td class="mdescRight">The frame count of the animator's current animation. <br /></td></tr>
+<tr class="memitem:a21c8687220fca107c1c285355c6874fa" id="r_a21c8687220fca107c1c285355c6874fa"><td class="memItemLeft"><a id="a21c8687220fca107c1c285355c6874fa" name="a21c8687220fca107c1c285355c6874fa"></a>
+integer&#160;</td><td class="memItemRight"><b>LoopIndex</b></td></tr>
+<tr class="memdesc:a21c8687220fca107c1c285355c6874fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">The frame the animator loops back to. <br /></td></tr>
+<tr class="memitem:aabb5e7e52c9a7d572c50e643c3dc0fbc" id="r_aabb5e7e52c9a7d572c50e643c3dc0fbc"><td class="memItemLeft"><a id="aabb5e7e52c9a7d572c50e643c3dc0fbc" name="aabb5e7e52c9a7d572c50e643c3dc0fbc"></a>
+<a class="el" href="group__hsl.html#ga07c952913bd6dbc4a9fcf4e9cdd53ba9">ROTSTYLE</a>&#160;</td><td class="memItemRight"><b>RotationStyle</b></td></tr>
+<tr class="memdesc:aabb5e7e52c9a7d572c50e643c3dc0fbc"><td class="mdescLeft">&#160;</td><td class="mdescRight">The rotation style of the animator's current animation. <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>A sprite animation player. </p>
-</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<div class="textblock"><p>Representation of a sprite animator. </p>
+<p>Every Animator function accepts either an animator object or an animator index from Animator.Create. </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a id="a38a487001346e678d463c00742235cc8" name="a38a487001346e678d463c00742235cc8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a38a487001346e678d463c00742235cc8">&#9670;&#160;</a></span>Animator()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Animator.Animator </td>
+          <td>(</td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>sprite</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>animationID</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>frameID</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Creates an animator object. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sprite</td><td>The index of the sprite. </td></tr>
+    <tr><td class="paramname">animationID</td><td>Which animation to use. </td></tr>
+    <tr><td class="paramname">frameID</td><td>Which frame to use. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="abb4487b7f7c7b921756d43377be901f0" name="abb4487b7f7c7b921756d43377be901f0"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#abb4487b7f7c7b921756d43377be901f0">&#9670;&#160;</a></span>AdjustAnimationSpeed()</h2>
 
@@ -413,6 +498,178 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a09a6f38debbe933821368a220ef93769" name="a09a6f38debbe933821368a220ef93769"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09a6f38debbe933821368a220ef93769">&#9670;&#160;</a></span>Copy() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classAnimator.html">Animator</a> Animator.Copy </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classAnimator.html">Animator</a></td>          <td class="paramname"><span class="paramname"><em>animator</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Creates an animator object with the same state as another animator. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">animator</td><td>The animator to copy. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Returns a new animator object, or <span class="tt">null</span> if the animator is not valid. </dd></dl>
+
+</div>
+</div>
+<a id="a58ef28c81d3981d868aacc63cdb1c2de" name="a58ef28c81d3981d868aacc63cdb1c2de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a58ef28c81d3981d868aacc63cdb1c2de">&#9670;&#160;</a></span>Copy() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classAnimator.html">Animator</a> Animator.Copy </td>
+          <td>(</td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>animator</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Creates an animator object with the same state as another animator. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">animator</td><td>The animator to copy. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Returns a new animator object, or <span class="tt">null</span> if the animator is not valid. </dd></dl>
+
+</div>
+</div>
+<a id="a791caa25980fab634f7452bd4f3882b5" name="a791caa25980fab634f7452bd4f3882b5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a791caa25980fab634f7452bd4f3882b5">&#9670;&#160;</a></span>CopyFrom() <span class="overload">[1/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Animator.CopyFrom </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classAnimator.html">Animator</a></td>          <td class="paramname"><span class="paramname"><em>animator</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classAnimator.html">Animator</a></td>          <td class="paramname"><span class="paramname"><em>source</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Copies the state of one animator into another. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">animator</td><td>The animator to change. </td></tr>
+    <tr><td class="paramname">source</td><td>The animator to copy from. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a414de22ba4003b3dcb59c00a87d69855" name="a414de22ba4003b3dcb59c00a87d69855"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a414de22ba4003b3dcb59c00a87d69855">&#9670;&#160;</a></span>CopyFrom() <span class="overload">[2/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Animator.CopyFrom </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classAnimator.html">Animator</a></td>          <td class="paramname"><span class="paramname"><em>animator</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>source</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Copies the state of one animator into another. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">animator</td><td>The animator to change. </td></tr>
+    <tr><td class="paramname">source</td><td>The animator to copy from. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a63ad5bc1389619b868bf1c674599a028" name="a63ad5bc1389619b868bf1c674599a028"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a63ad5bc1389619b868bf1c674599a028">&#9670;&#160;</a></span>CopyFrom() <span class="overload">[3/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Animator.CopyFrom </td>
+          <td>(</td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>animator</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classAnimator.html">Animator</a></td>          <td class="paramname"><span class="paramname"><em>source</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Copies the state of one animator into another. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">animator</td><td>The animator to change. </td></tr>
+    <tr><td class="paramname">source</td><td>The animator to copy from. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a0e80af96bee5e209213d3cc60b3e7d46" name="a0e80af96bee5e209213d3cc60b3e7d46"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0e80af96bee5e209213d3cc60b3e7d46">&#9670;&#160;</a></span>CopyFrom() <span class="overload">[4/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Animator.CopyFrom </td>
+          <td>(</td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>animator</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>source</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Copies the state of one animator into another. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">animator</td><td>The animator to change. </td></tr>
+    <tr><td class="paramname">source</td><td>The animator to copy from. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="a2a1fcc9326b56cfdf3db79b05b1634e1" name="a2a1fcc9326b56cfdf3db79b05b1634e1"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2a1fcc9326b56cfdf3db79b05b1634e1">&#9670;&#160;</a></span>Create()</h2>
 
@@ -442,7 +699,7 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Creates a new animator. </p>
+<p>Creates a new animator in the scene's animator list. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">sprite</td><td>The index of the sprite. </td></tr>
@@ -788,7 +1045,7 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Removes an animator. </p>
+<p>Removes an animator. This is not needed for Animator objects. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">animator</td><td>The index of the animator. </td></tr>

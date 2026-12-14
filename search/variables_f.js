@@ -24,5 +24,5 @@ var searchData=
   ['speculartexture_21',['SpecularTexture',['../classMaterial.html#aaa65cd28e57ed3c3d3fba9ef5f253c0e',1,'Material']]],
   ['speedx_22',['SpeedX',['../classEntity.html#a813262c3421251749d8323eb907522c3',1,'Entity']]],
   ['speedy_23',['SpeedY',['../classEntity.html#a57b21045471577a482ed5b0ce8260214',1,'Entity']]],
-  ['sprite_24',['Sprite',['../classEntity.html#a9ba93400e5184424812cb6a8081f1131',1,'Entity']]]
+  ['sprite_24',['Sprite',['../classAnimator.html#a1cf518461a64797055e71efd381d62ba',1,'Animator.Sprite'],['../classEntity.html#a9ba93400e5184424812cb6a8081f1131',1,'Entity.Sprite']]]
 ];

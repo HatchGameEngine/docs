@@ -55,5 +55,6 @@ var searchData=
   ['drawmode_5fpolygons_5fsmooth_52',['DrawMode_POLYGONS_SMOOTH',['../group__hsl.html#gga9a325db332d24e6105fe3b48a94604c3a6005260f9749965d5aa8a9f397cd7228',1,'DrawMode.hsl']]],
   ['drawmode_5fprimitivemask_53',['DrawMode_PrimitiveMask',['../group__hsl.html#gga9a325db332d24e6105fe3b48a94604c3ac30cf7b6429f57fb3a5c4245af97000d',1,'DrawMode.hsl']]],
   ['drawmode_5fsmooth_5flighting_54',['DrawMode_SMOOTH_LIGHTING',['../group__hsl.html#gga9a325db332d24e6105fe3b48a94604c3a0402744f52bd6e3e99f0659d8b60226a',1,'DrawMode.hsl']]],
-  ['drawmode_5ftextured_55',['DrawMode_TEXTURED',['../group__hsl.html#gga9a325db332d24e6105fe3b48a94604c3a00f98ad3abdc6cf9666ce04f54488ba1',1,'DrawMode.hsl']]]
+  ['drawmode_5ftextured_55',['DrawMode_TEXTURED',['../group__hsl.html#gga9a325db332d24e6105fe3b48a94604c3a00f98ad3abdc6cf9666ce04f54488ba1',1,'DrawMode.hsl']]],
+  ['duration_56',['Duration',['../classAnimator.html#aa28ffe780266b6fe4991ec5efd5fa125',1,'Animator']]]
 ];

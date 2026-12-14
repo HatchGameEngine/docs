@@ -71,7 +71,7 @@ var searchData=
   ['rotatey256_68',['RotateY256',['../classRSDK_1_1Matrix.html#ae96c5f677e8f9a99e7645abccb964870',1,'RSDK::Matrix']]],
   ['rotatez256_69',['RotateZ256',['../classRSDK_1_1Matrix.html#a81ecc7e786abbd56493389b64e6a31de',1,'RSDK::Matrix']]],
   ['rotation_70',['Rotation',['../classEntity.html#aeee1c94f3121a09f7aa47911a7b9e7f6',1,'Entity']]],
-  ['rotationstyle_71',['RotationStyle',['../classEntity.html#a4f6f9687a92228f1357eb580415955a9',1,'Entity']]],
+  ['rotationstyle_71',['RotationStyle',['../classAnimator.html#aabb5e7e52c9a7d572c50e643c3dc0fbc',1,'Animator.RotationStyle'],['../classEntity.html#a4f6f9687a92228f1357eb580415955a9',1,'Entity.RotationStyle']]],
   ['rotstyle_72',['ROTSTYLE',['../group__hsl.html#ga07c952913bd6dbc4a9fcf4e9cdd53ba9',1,'ROTSTYLE.hsl']]],
   ['rotstyle_5f180deg_73',['ROTSTYLE_180DEG',['../group__hsl.html#gga07c952913bd6dbc4a9fcf4e9cdd53ba9aed62721e7f0d5696b48eda7d8f2f42ff',1,'ROTSTYLE.hsl']]],
   ['rotstyle_5f45deg_74',['ROTSTYLE_45DEG',['../group__hsl.html#gga07c952913bd6dbc4a9fcf4e9cdd53ba9a7d80ad752ffcb8950af65c2a48b52776',1,'ROTSTYLE.hsl']]],

@@ -286,7 +286,7 @@ var searchData=
   ['speedx_283',['SpeedX',['../classEntity.html#a813262c3421251749d8323eb907522c3',1,'Entity']]],
   ['speedy_284',['SpeedY',['../classEntity.html#a57b21045471577a482ed5b0ce8260214',1,'Entity']]],
   ['split_285',['Split',['../classString.html#a9099fdf593100e0e4850ec38b9dbd1e5',1,'String']]],
-  ['sprite_286',['Sprite',['../classSprite.html',1,'Sprite'],['../classEntity.html#a9ba93400e5184424812cb6a8081f1131',1,'Entity.Sprite'],['../classDraw.html#ac8b5321b2a7320ac579dcd2e9cf23b0e',1,'Draw.Sprite()'],['../classDraw3D.html#ab5c371959a23a64ae1f13b171922bbd6',1,'Draw3D.Sprite()']]],
+  ['sprite_286',['Sprite',['../classSprite.html',1,'Sprite'],['../classAnimator.html#a1cf518461a64797055e71efd381d62ba',1,'Animator.Sprite'],['../classEntity.html#a9ba93400e5184424812cb6a8081f1131',1,'Entity.Sprite'],['../classDraw.html#ac8b5321b2a7320ac579dcd2e9cf23b0e',1,'Draw.Sprite()'],['../classDraw3D.html#ab5c371959a23a64ae1f13b171922bbd6',1,'Draw3D.Sprite()']]],
   ['spritebasic_287',['SpriteBasic',['../classDraw.html#a0aacb924bda1f3656a2e7afef5ce491e',1,'Draw']]],
   ['spritepart_288',['SpritePart',['../classDraw.html#a34fa4d8072fb23885e0f24ce77c6c6e2',1,'Draw.SpritePart()'],['../classDraw3D.html#a1a05bd7c9315fa233687e7573181743e',1,'Draw3D.SpritePart(integer sprite, integer animation, integer frame, number x, number y, number z, integer partX, integer partY, integer partW, integer partH, boolean flipX=false, boolean flipY=false, number scaleX=1.0, number scaleY=1.0, matrix matrixModel, matrix matrixNormal)']]],
   ['spritepoints_289',['SpritePoints',['../classDraw3D.html#a05eea5b8bebc320fca3698bbd13fb91d',1,'Draw3D']]],

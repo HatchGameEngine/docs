@@ -39,7 +39,7 @@ var searchData=
   ['posearmature_36',['PoseArmature',['../classModel.html#a94e5c950c16386f2f008e0e682b51901',1,'Model']]],
   ['position_37',['Position',['../classStream.html#ab9f469bededc22fdeb65b00b9fb24af9',1,'Stream']]],
   ['pow_38',['Pow',['../classMath.html#aec4f9a536912ea3a16a3a190d05d396e',1,'Math']]],
-  ['prevanimation_39',['PrevAnimation',['../classEntity.html#ae566639251b9527637a2126ced6408ee',1,'Entity']]],
+  ['prevanimation_39',['PrevAnimation',['../classAnimator.html#ac06acbee40b077bfb8210d3b2c377fb4',1,'Animator.PrevAnimation'],['../classEntity.html#ae566639251b9527637a2126ced6408ee',1,'Entity.PrevAnimation']]],
   ['print_20statement_40',['&lt;span class=&quot;tt&quot;&gt;print&lt;/span&gt; statement',['../statements.html#print-statement',1,'']]],
   ['priority_41',['Priority',['../classEntity.html#ab6e1d750ef8528b4645554daf389460c',1,'Entity']]],
   ['processentitymovement_42',['ProcessEntityMovement',['../classCollision.html#a520d6e4fe37531a801ee93ace5411098',1,'Collision']]],

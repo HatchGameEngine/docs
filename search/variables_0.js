@@ -14,10 +14,10 @@ var searchData=
   ['animationframeduration_11',['AnimationFrameDuration',['../classEntity.html#a99685429276e2e61193a1a092284a89f',1,'Entity']]],
   ['animationframeskip_12',['AnimationFrameSkip',['../classEntity.html#aa2c37b1fa0808d46dbe48528a7286660',1,'Entity']]],
   ['animationloopindex_13',['AnimationLoopIndex',['../classEntity.html#a8039deddb660160671197d8e0defa790',1,'Entity']]],
-  ['animationspeed_14',['AnimationSpeed',['../classEntity.html#ab1b86378db6ae8ef1c2e479a62f41fc9',1,'Entity']]],
+  ['animationspeed_14',['AnimationSpeed',['../classAnimator.html#a8348c17226c8e120349422be8300555c',1,'Animator.AnimationSpeed'],['../classEntity.html#ab1b86378db6ae8ef1c2e479a62f41fc9',1,'Entity.AnimationSpeed']]],
   ['animationspeedadd_15',['AnimationSpeedAdd',['../classEntity.html#ae080524f3a16e685d149a3f890bfe97b',1,'Entity']]],
   ['animationspeedmult_16',['AnimationSpeedMult',['../classEntity.html#adcd11cdb391e95f315f61ac55bc5ce63',1,'Entity']]],
-  ['animationtimer_17',['AnimationTimer',['../classEntity.html#ad69d6938e3b1d05ffb58faab5705ac35',1,'Entity']]],
+  ['animationtimer_17',['AnimationTimer',['../classAnimator.html#aa106333df41ed90d93d286fe31b71ed4',1,'Animator.AnimationTimer'],['../classEntity.html#ad69d6938e3b1d05ffb58faab5705ac35',1,'Entity.AnimationTimer']]],
   ['autoanimate_18',['AutoAnimate',['../classEntity.html#ace78bddc64161d68493a69eec246656d',1,'Entity']]],
   ['autophysics_19',['AutoPhysics',['../classEntity.html#a49acd423e398f63fcee9a9ce73fa80d7',1,'Entity']]]
 ];

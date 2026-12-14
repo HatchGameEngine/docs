@@ -7,5 +7,5 @@ var searchData=
   ['renderregiontop_4',['RenderRegionTop',['../classEntity.html#a0910adfe274c93d654df334dd7d704ba',1,'Entity']]],
   ['renderregionw_5',['RenderRegionW',['../classEntity.html#aaaf5e49708847158e7c9f88ce8f3b8ba',1,'Entity']]],
   ['rotation_6',['Rotation',['../classEntity.html#aeee1c94f3121a09f7aa47911a7b9e7f6',1,'Entity']]],
-  ['rotationstyle_7',['RotationStyle',['../classEntity.html#a4f6f9687a92228f1357eb580415955a9',1,'Entity']]]
+  ['rotationstyle_7',['RotationStyle',['../classAnimator.html#aabb5e7e52c9a7d572c50e643c3dc0fbc',1,'Animator.RotationStyle'],['../classEntity.html#a4f6f9687a92228f1357eb580415955a9',1,'Entity.RotationStyle']]]
 ];
