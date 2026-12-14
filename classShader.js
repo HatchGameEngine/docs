@@ -3,7 +3,6 @@ var classShader =
     [ "Shader", "classShader.html#adc9fdb0828ede24f6f8fd1f55deb3e85", null ],
     [ "AddStage", "classShader.html#af5f84a6847747310ef727586a9401adb", null ],
     [ "AddStage", "classShader.html#acbf1d8c2ba879e2f609f6eefad9b2c36", null ],
-    [ "AddStageFromString", "classShader.html#a084cd2084b1fedf0290b1e933777140e", null ],
     [ "AssignTextureUnit", "classShader.html#a8bbf2cf26991b83a6f7343681e8dd801", null ],
     [ "CanCompile", "classShader.html#ae9d85e9fae61c4a092edf2e2427b2180", null ],
     [ "Compile", "classShader.html#a14662f1a1b44ad3129e9459259eb93fc", null ],
