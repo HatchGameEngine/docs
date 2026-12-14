@@ -109,7 +109,7 @@ $(function(){initNavTree('classString.html','','classString-members'); });
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:acc421363d69d3eed6be45110af36aae5" id="r_acc421363d69d3eed6be45110af36aae5"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#acc421363d69d3eed6be45110af36aae5">Format</a> (string string, value values)</td></tr>
-<tr class="memdesc:acc421363d69d3eed6be45110af36aae5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Formats a <b>format string</b> according to the given <b>format specifiers</b>. A format specifier is a string of the form.  <br /></td></tr>
+<tr class="memdesc:acc421363d69d3eed6be45110af36aae5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Formats a format string according to the given format specifiers.  <br /></td></tr>
 <tr class="memitem:a9099fdf593100e0e4850ec38b9dbd1e5" id="r_a9099fdf593100e0e4850ec38b9dbd1e5"><td class="memItemLeft">array&#160;</td><td class="memItemRight"><a class="el" href="#a9099fdf593100e0e4850ec38b9dbd1e5">Split</a> (string string, string delimiter)</td></tr>
 <tr class="memdesc:a9099fdf593100e0e4850ec38b9dbd1e5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Splits a string by a delimiter.  <br /></td></tr>
 <tr class="memitem:a5ab35ea48eacd2a69a2147efcd074314" id="r_a5ab35ea48eacd2a69a2147efcd074314"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a5ab35ea48eacd2a69a2147efcd074314">CharAt</a> (string string, integer index)</td></tr>
@@ -287,10 +287,10 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Formats a <b>format string</b> according to the given <b>format specifiers</b>. A format specifier is a string of the form. </p>
-<div class="fragment"><div class="line">%[flags][width][.precision][conversion specifier]</div>
-</div><!-- fragment --><p> where a <b>conversion specifier</b> must be one of the following:</p>
-<ul>
+<p>Formats a format string according to the given format specifiers. </p>
+<p>A <b>format specifier</b> is a string of the form: </p><div class="fragment"><div class="line">%[flags][width][.precision][conversion specifier]</div>
+</div><!-- fragment --><p> where a <b>conversion specifier</b> must be one of the following:<br  />
+</p><ul>
 <li>
 <span class="tt">d</span>: Integers</li>
 <li>
@@ -306,28 +306,28 @@ Public Member Functions</h2></td></tr>
 <li>
 <span class="tt">o</span>: Octal integers</li>
 <li>
-<span class="tt">%</span>: A literal percent sign character</li>
+A percent sign (<span class="tt">%</span>): A literal percent sign character</li>
 </ul>
 <p><b>Flags</b> are optional, and must be one of the following:<br  />
 </p><ul>
 <li>
 <span class="tt">0</span>: Pads the value with leading zeroes. See the <b>width sub-specifier</b>.</li>
 <li>
-<span class="tt">-</span>: Left-justifies the result. See the <b>width sub-specifier</b>.</li>
+A minus sign (<span class="tt">-</span>): Left-justifies the result. See the <b>width sub-specifier</b>.</li>
 <li>
-<span class="tt">#</span>: Prefixes something to the value depending on the <b>conversion specifier</b>:<ul>
+A number sign (<span class="tt">#</span>): Prefixes something to the value depending on the <b>conversion specifier</b>:<ul>
 <li>
 <span class="tt">x</span> or <span class="tt">X</span>: Prefixes the value with <span class="tt">0x</span> or <span class="tt">0X</span> respectively.</li>
 <li>
 <span class="tt">b</span> or <span class="tt">B</span>: Prefixes the value with <span class="tt">0b</span> or <span class="tt">0B</span> respectively.</li>
 <li>
-<span class="tt">f</span>: Prefixes the value with a <span class="tt">.</span> character.</li>
+<span class="tt">f</span>: Prefixes the value with a full stop (<span class="tt">.</span>) character.</li>
 <li>
 <span class="tt">o</span>: Prefixes the value with a <span class="tt">0</span> character.</li>
 </ul>
 </li>
 <li>
-<span class="tt">+</span>: Prefixes positive numbers with a plus sign.</li>
+A plus sign (<span class="tt">+</span>): Prefixes positive numbers with a plus sign.</li>
 <li>
 A space character: If no sign character (<span class="tt">-</span> or <span class="tt">+</span>) was written, a space character is written instead.</li>
 </ul>
@@ -336,22 +336,22 @@ A space character: If no sign character (<span class="tt">-</span> or <span clas
 <li>
 A number: The amount of padding to add.</li>
 <li>
-<span class="tt">*</span>: This functions the same as the above, but the width is given in the next argument as an Integer value.</li>
+An asterisk (<span class="tt">*</span>): This functions the same as the above, but the width is given in the next argument as an integer value.</li>
 </ul>
 <p><b>Precision specifiers</b> are also supported:<br  />
 </p><ul>
 <li>
-<span class="tt">.</span> followed by a number:<ul>
+A full stop (<span class="tt">.</span>) followed by a number:<ul>
 <li>
-For Integer values, this pads the value with leading zeroes.</li>
+For integer values, this pads the value with leading zeroes.</li>
 <li>
-For Decimal values, this specifies the number of digits to be printed after the decimal point (which is 6 by default).</li>
+For decimal values, this specifies the amount of digits to be printed after the decimal point. By default, the amount is 6.</li>
 <li>
 For String values, this is the maximum amount of characters to be printed.</li>
 </ul>
 </li>
 <li>
-<span class="tt">.</span> followed by a <span class="tt">*</span>: This functions the same as the above, but the precision is given in the next argument as an Integer value.</li>
+A full stop (<span class="tt">.</span>) followed by an asterisk (<span class="tt">*</span>): This functions the same as the above, but the precision is given in the next argument as an integer value.</li>
 </ul>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
