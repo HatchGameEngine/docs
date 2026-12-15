@@ -124,10 +124,6 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ae29957474591c9f782f53d0630f14e00"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns or whether tile collisions are loaded.  <br /></td></tr>
 <tr class="memitem:af076297ea21df00113ec42a302f80525" id="r_af076297ea21df00113ec42a302f80525"><td class="memItemLeft">boolean&#160;</td><td class="memItemRight"><a class="el" href="#af076297ea21df00113ec42a302f80525">AddTileset</a> (string tileset)</td></tr>
 <tr class="memdesc:af076297ea21df00113ec42a302f80525"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a new tileset into the scene.  <br /></td></tr>
-<tr class="memitem:a57f0c9f6f10d29b187f22a146c1386b3" id="r_a57f0c9f6f10d29b187f22a146c1386b3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a57f0c9f6f10d29b187f22a146c1386b3">SetTileGraphics</a> (integer sprite, integer animation, integer frame, integer tileID)</td></tr>
-<tr class="memdesc:a57f0c9f6f10d29b187f22a146c1386b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Replaces the graphics of the tiles starting at <em class="arg">tileID</em> with a sprite frame, one tile-sized piece per tile.  <br /></td></tr>
-<tr class="memitem:a1d5e41a5b6654019dd482a2c7a8c6cd0" id="r_a1d5e41a5b6654019dd482a2c7a8c6cd0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1d5e41a5b6654019dd482a2c7a8c6cd0">SetTileGraphics</a> (integer image, integer tileID, integer x, integer y, integer width, integer height)</td></tr>
-<tr class="memdesc:a1d5e41a5b6654019dd482a2c7a8c6cd0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Replaces the graphics of the tiles starting at <em class="arg">tileID</em> with an area of an image, one tile-sized piece per tile.  <br /></td></tr>
 <tr class="memitem:aa6ff73ef2fb2bfb47fd66c587b857129" id="r_aa6ff73ef2fb2bfb47fd66c587b857129"><td class="memItemLeft"><a id="aa6ff73ef2fb2bfb47fd66c587b857129" name="aa6ff73ef2fb2bfb47fd66c587b857129"></a>
 void&#160;</td><td class="memItemRight"><b>Restart</b> ()</td></tr>
 <tr class="memdesc:aa6ff73ef2fb2bfb47fd66c587b857129"><td class="mdescLeft">&#160;</td><td class="mdescRight">Restarts the active scene. <br /></td></tr>
@@ -3921,102 +3917,6 @@ void&#160;</td><td class="memItemRight"><b>SetLayerSetParallaxLinesEnd</b> ()</t
     <tr><td class="paramname">cellY</td><td>Tile cell Y. </td></tr>
     <tr><td class="paramname">collisionMaskA</td><td>Collision mask to use for the tile on Plane A. (0: No collision, 1: Top-side collision only, 2: Left-right-bottom-side collision only, 3: All-side collision) </td></tr>
     <tr><td class="paramname">collisionMaskB</td><td>Collision mask to use for the tile on Plane B. (0: No collision, 1: Top-side collision only, 2: Left-right-bottom-side collision only, 3: All-side collision) </td></tr>
-  </table>
-  </dd>
-</dl>
-
-</div>
-</div>
-<a id="a1d5e41a5b6654019dd482a2c7a8c6cd0" name="a1d5e41a5b6654019dd482a2c7a8c6cd0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1d5e41a5b6654019dd482a2c7a8c6cd0">&#9670;&#160;</a></span>SetTileGraphics() <span class="overload">[1/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void Scene.SetTileGraphics </td>
-          <td>(</td>
-          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>image</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>tileID</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>width</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>height</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Replaces the graphics of the tiles starting at <em class="arg">tileID</em> with an area of an image, one tile-sized piece per tile. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">image</td><td>The image index. </td></tr>
-    <tr><td class="paramname">tileID</td><td>The first tile ID to replace. </td></tr>
-    <tr><td class="paramname">x</td><td>The X position of the area in the image. </td></tr>
-    <tr><td class="paramname">y</td><td>The Y position of the area in the image. </td></tr>
-    <tr><td class="paramname">width</td><td>The width of the area. </td></tr>
-    <tr><td class="paramname">height</td><td>The height of the area. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-</div>
-</div>
-<a id="a57f0c9f6f10d29b187f22a146c1386b3" name="a57f0c9f6f10d29b187f22a146c1386b3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a57f0c9f6f10d29b187f22a146c1386b3">&#9670;&#160;</a></span>SetTileGraphics() <span class="overload">[2/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void Scene.SetTileGraphics </td>
-          <td>(</td>
-          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>sprite</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>animation</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>frame</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>tileID</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Replaces the graphics of the tiles starting at <em class="arg">tileID</em> with a sprite frame, one tile-sized piece per tile. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">sprite</td><td>The sprite index. </td></tr>
-    <tr><td class="paramname">animation</td><td>The animation index. </td></tr>
-    <tr><td class="paramname">frame</td><td>The frame index. </td></tr>
-    <tr><td class="paramname">tileID</td><td>The first tile ID to replace. </td></tr>
   </table>
   </dd>
 </dl>
