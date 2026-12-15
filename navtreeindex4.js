@@ -1,5 +1,7 @@
 var NAVTREEINDEX4 =
 {
+"classSprite.html#a4fc4379a0b91d240af0d916ef59e7cd0":[4,0,45,17],
+"classSprite.html#a76d6a52b990941ab741ad5044ab98b3b":[4,0,45,19],
 "classSprite.html#a7bad6864c89c388d5daf8f2897c707b4":[4,0,45,24],
 "classSprite.html#a7ee057010a5af0a7f74a48499bcb101d":[4,0,45,18],
 "classSprite.html#a7f642517d8896bccbf02c83add35a392":[4,0,45,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX4 =
 "functions_y.html":[6,2,0,21],
 "functions_z.html":[6,2,0,22],
 "gameconfig.html":[2,1],
-"gameconfig.html#example-gameconfigxml":[2,1,0],
-"group__hsl.html":[4,0],
-"group__hsl.html#ga00f6fcbefe9dd06c7e5d78d3939577da":[4,0,137]
+"gameconfig.html#example-gameconfigxml":[2,1,0]
 };

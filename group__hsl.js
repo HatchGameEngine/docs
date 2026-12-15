@@ -822,6 +822,8 @@ var group__hsl =
       [ "SetTileAnimSequencePaused", "classScene.html#a69811954d1d6e68f174341fae165c215", null ],
       [ "SetTileAnimSequenceSpeed", "classScene.html#a365131585d278bcdd46518c0d19206a7", null ],
       [ "SetTileCollisionSides", "classScene.html#a2ce5543082c8c23b73c9d9ab3694f502", null ],
+      [ "SetTileGraphics", "classScene.html#a1d5e41a5b6654019dd482a2c7a8c6cd0", null ],
+      [ "SetTileGraphics", "classScene.html#a57f0c9f6f10d29b187f22a146c1386b3", null ],
       [ "SetTileScanline", "classScene.html#a18db2d32b5d9ecef1e80b8e4b06810ba", null ],
       [ "SetTilesetPaletteIndex", "classScene.html#ae63f00df29269fd03741cb19ebb466e6", null ],
       [ "SetTileViewRender", "classScene.html#a8e135bcd9eff75d442b392348a367046", null ]
