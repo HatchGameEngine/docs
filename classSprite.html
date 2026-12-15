@@ -150,8 +150,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ac7a677bbc98c01812a09c6f95f6ee1c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the hitbox of a sprite frame.  <br /></td></tr>
 <tr class="memitem:a15b8122fa8b18fed34e08b1759f6b189" id="r_a15b8122fa8b18fed34e08b1759f6b189"><td class="memItemLeft">array&#160;</td><td class="memItemRight"><a class="el" href="#a15b8122fa8b18fed34e08b1759f6b189">GetTextArray</a> (integer sprite, integer animation, string text)</td></tr>
 <tr class="memdesc:a15b8122fa8b18fed34e08b1759f6b189"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts a string to an array of sprite indexes by comparing codepoints to a frame's ID.  <br /></td></tr>
-<tr class="memitem:a82ef651834e2603fa5e431e36bc27a50" id="r_a82ef651834e2603fa5e431e36bc27a50"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a82ef651834e2603fa5e431e36bc27a50">GetTextWidth</a> (integer sprite, integer animation, array text, integer startIndex, integer spacing)</td></tr>
-<tr class="memdesc:a82ef651834e2603fa5e431e36bc27a50"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the width (in pixels) of a converted sprite string.  <br /></td></tr>
+<tr class="memitem:ad233366b9b910bab7d4db6a173f79fde" id="r_ad233366b9b910bab7d4db6a173f79fde"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad233366b9b910bab7d4db6a173f79fde">GetTextWidth</a> (integer sprite, integer animation, array text, integer startIndex, integer length, integer spacing)</td></tr>
+<tr class="memdesc:ad233366b9b910bab7d4db6a173f79fde"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the width (in pixels) of a converted sprite string.  <br /></td></tr>
 <tr class="memitem:aa9e231201ad127d5c88ec209eb0fc685" id="r_aa9e231201ad127d5c88ec209eb0fc685"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa9e231201ad127d5c88ec209eb0fc685">SetFrameOffsetX</a> (integer sprite, integer animationID, integer frame, integer offsetX)</td></tr>
 <tr class="memdesc:aa9e231201ad127d5c88ec209eb0fc685"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the X pivot point of the specified sprite frame.  <br /></td></tr>
 <tr class="memitem:a2e947c750f14ebb820d1e44ecca46f4a" id="r_a2e947c750f14ebb820d1e44ecca46f4a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2e947c750f14ebb820d1e44ecca46f4a">SetFrameOffsetY</a> (integer sprite, integer animationID, integer frame, integer offsetY)</td></tr>
@@ -962,8 +962,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a82ef651834e2603fa5e431e36bc27a50" name="a82ef651834e2603fa5e431e36bc27a50"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a82ef651834e2603fa5e431e36bc27a50">&#9670;&#160;</a></span>GetTextWidth()</h2>
+<a id="ad233366b9b910bab7d4db6a173f79fde" name="ad233366b9b910bab7d4db6a173f79fde"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad233366b9b910bab7d4db6a173f79fde">&#9670;&#160;</a></span>GetTextWidth()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -991,6 +991,11 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>length</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
           <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>spacing</em></span>&#160;)</td>
         </tr>
       </table>
@@ -1003,6 +1008,7 @@ Public Member Functions</h2></td></tr>
     <tr><td class="paramname">animation</td><td>The animation index. </td></tr>
     <tr><td class="paramname">text</td><td>The array containing frame indexes. </td></tr>
     <tr><td class="paramname">startIndex</td><td>Where to start checking the width. </td></tr>
+    <tr><td class="paramname">length</td><td>The end index to stop checking at (or 0 to check to the end of the array). </td></tr>
     <tr><td class="paramname">spacing</td><td>The spacing (in pixels) between frames. </td></tr>
   </table>
   </dd>

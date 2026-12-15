@@ -48,12 +48,12 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "annotated.html",
-"classDraw.html#aac9611d631cb786d5ba9063639a8823d",
-"classInput.html#a1f7a722c92a5845887ce11126f46d2d5",
-"classRandom.html#ad0faf7de3ca5f59710bf029b0ebd3857",
-"classSprite.html#a7bad6864c89c388d5daf8f2897c707b4",
-"group__hsl.html#ga02bca338bff6eee9053ccf5f70e34572",
-"group__hsl.html#gga9a325db332d24e6105fe3b48a94604c3a0402744f52bd6e3e99f0659d8b60226a"
+"classDraw.html#aa4c2b499549112099060bd5a260efc87",
+"classInput.html#a1a0e74331c905872c08a0533fa59e619",
+"classRandom.html#a88b493d58a36066824a9f6cba496aa26",
+"classSprite.html#a3cdbd5af4f93c85a72fa6e32c0dc8d1a",
+"gameconfig.html#example-gameconfigxml",
+"group__hsl.html#gga996afc83d9898beed790376b4895cadaa436ad89f2f2fbd853adaa9242898c0be"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

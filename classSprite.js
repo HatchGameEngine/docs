@@ -22,7 +22,7 @@ var classSprite =
     [ "GetHitboxIndex", "classSprite.html#a76d6a52b990941ab741ad5044ab98b3b", null ],
     [ "GetHitboxName", "classSprite.html#abd9c8f91232c5dab3c164ff6f2bb1689", null ],
     [ "GetTextArray", "classSprite.html#a15b8122fa8b18fed34e08b1759f6b189", null ],
-    [ "GetTextWidth", "classSprite.html#a82ef651834e2603fa5e431e36bc27a50", null ],
+    [ "GetTextWidth", "classSprite.html#ad233366b9b910bab7d4db6a173f79fde", null ],
     [ "MakeNonPalettized", "classSprite.html#a84f26be3efd0b37ca7af48e7b74d25b0", null ],
     [ "MakePalettized", "classSprite.html#a7bad6864c89c388d5daf8f2897c707b4", null ],
     [ "SetFrameOffsetX", "classSprite.html#aa9e231201ad127d5c88ec209eb0fc685", null ],

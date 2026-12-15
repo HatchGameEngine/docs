@@ -209,7 +209,7 @@ var searchData=
   ['gettargetframerate_206',['GetTargetFrameRate',['../classApplication.html#a38a27ec75d7edade3dc2486ae0dfa251',1,'Application']]],
   ['gettextarray_207',['GetTextArray',['../classSprite.html#a15b8122fa8b18fed34e08b1759f6b189',1,'Sprite']]],
   ['gettextureunit_208',['GetTextureUnit',['../classShader.html#afecf5f571ad9a6557b14b27739146f47',1,'Shader']]],
-  ['gettextwidth_209',['GetTextWidth',['../classSprite.html#a82ef651834e2603fa5e431e36bc27a50',1,'Sprite']]],
+  ['gettextwidth_209',['GetTextWidth',['../classSprite.html#ad233366b9b910bab7d4db6a173f79fde',1,'Sprite']]],
   ['getticks_210',['GetTicks',['../classDate.html#a59fee2607b290c2be4d8e90cd919a87c',1,'Date']]],
   ['gettileanimationenabled_211',['GetTileAnimationEnabled',['../classScene.html#a958075de7624d5f8c566e7e499aba6df',1,'Scene']]],
   ['gettileanimsequence_212',['GetTileAnimSequence',['../classScene.html#ad5fc3f971a799c509a74f9d0e9b931b1',1,'Scene']]],

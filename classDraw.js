@@ -45,6 +45,7 @@ var classDraw =
     [ "SetFilter", "classDraw.html#a9af7bed140f3ee4f7035a31d1124842e", null ],
     [ "SetHorizontalDotMask", "classDraw.html#aa4c2b499549112099060bd5a260efc87", null ],
     [ "SetHorizontalDotMaskOffset", "classDraw.html#ad87343dae632deb080842e02113dc76c", null ],
+    [ "SetLineWidth", "classDraw.html#a3b99a80aa25292d706963f32ea1fd127", null ],
     [ "SetShader", "classDraw.html#a681bff2deb4dca536fc49934e1eefb92", null ],
     [ "SetSpriteDeformLine", "classDraw.html#a2e9084500bb6fca0129cb29b52b33d5d", null ],
     [ "SetStencilFailOperation", "classDraw.html#af1ff26c10f62d51f70aa681734b4853d", null ],
