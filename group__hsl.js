@@ -209,6 +209,7 @@ var group__hsl =
       [ "Save", "classDraw.html#ab2e264590ac1fb423d106b744cf4f1be", null ],
       [ "Scale", "classDraw.html#a259ec66cbb3b621e979864ff09acffcf", null ],
       [ "SetBlendColor", "classDraw.html#a01c6bc53ee06c86875dc3d225503aa00", null ],
+      [ "SetBlendEquation", "classDraw.html#a40ee0a4acc63a53d118b58c350944397", null ],
       [ "SetBlendFactor", "classDraw.html#a62060001e3868fbf6050a13ca769b732", null ],
       [ "SetBlendFactorExtended", "classDraw.html#ab3817fdf3b85d7f17f3fda5b6db084fb", null ],
       [ "SetBlendMode", "classDraw.html#aacfde9e3516f9ccc5d066225c33e9339", null ],
@@ -1176,6 +1177,13 @@ var group__hsl =
       [ "Axis_RIGHTY", "group__hsl.html#ggae3996976d8ffb3e58d88f58227473f8eaf6c91e0f6cd00f1e20bb6d5fe29bca61", null ],
       [ "Axis_TRIGGERLEFT", "group__hsl.html#ggae3996976d8ffb3e58d88f58227473f8eaef9d049fef5d8cf7d229938406c65c86", null ],
       [ "Axis_TRIGGERRIGHT", "group__hsl.html#ggae3996976d8ffb3e58d88f58227473f8ea1cbb0d3530e8316dc2a1056dbf113c48", null ]
+    ] ],
+    [ "BlendEquation", "group__hsl.html#ga16ae0c0ba8012d51a5433cf8bff4d425", [
+      [ "BlendEquation_ADD", "group__hsl.html#gga16ae0c0ba8012d51a5433cf8bff4d425a8c7e66335c453a1751684204d0a62aff", null ],
+      [ "BlendEquation_SUBTRACT", "group__hsl.html#gga16ae0c0ba8012d51a5433cf8bff4d425adcdccd34fbfff9e4c233b1ee402b349b", null ],
+      [ "BlendEquation_REVERSE_SUBTRACT", "group__hsl.html#gga16ae0c0ba8012d51a5433cf8bff4d425aaa74983098926877e5977af5c3607751", null ],
+      [ "BlendEquation_MIN", "group__hsl.html#gga16ae0c0ba8012d51a5433cf8bff4d425ae6186dca49168540ec58857a8c9ee437", null ],
+      [ "BlendEquation_MAX", "group__hsl.html#gga16ae0c0ba8012d51a5433cf8bff4d425a6805ddfc71c935a2392301ddd32d7b30", null ]
     ] ],
     [ "BlendFactor", "group__hsl.html#ga39e43a2b0694d3f59c3ae3b942651d88", [
       [ "BlendFactor_ZERO", "group__hsl.html#gga39e43a2b0694d3f59c3ae3b942651d88a876098b4eedfd9b867434ebfcf1c3937", null ],

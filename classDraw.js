@@ -36,6 +36,7 @@ var classDraw =
     [ "Save", "classDraw.html#ab2e264590ac1fb423d106b744cf4f1be", null ],
     [ "Scale", "classDraw.html#a259ec66cbb3b621e979864ff09acffcf", null ],
     [ "SetBlendColor", "classDraw.html#a01c6bc53ee06c86875dc3d225503aa00", null ],
+    [ "SetBlendEquation", "classDraw.html#a40ee0a4acc63a53d118b58c350944397", null ],
     [ "SetBlendFactor", "classDraw.html#a62060001e3868fbf6050a13ca769b732", null ],
     [ "SetBlendFactorExtended", "classDraw.html#ab3817fdf3b85d7f17f3fda5b6db084fb", null ],
     [ "SetBlendMode", "classDraw.html#aacfde9e3516f9ccc5d066225c33e9339", null ],

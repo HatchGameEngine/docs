@@ -176,6 +176,8 @@ void&#160;</td><td class="memItemRight"><b>VideoPartSized</b> ()</td></tr>
 <tr class="memdesc:a7490f106fb912d5e7c867d6b1699798a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draws a series of sprites based on a converted sprite string.  <br /></td></tr>
 <tr class="memitem:a01c6bc53ee06c86875dc3d225503aa00" id="r_a01c6bc53ee06c86875dc3d225503aa00"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a01c6bc53ee06c86875dc3d225503aa00">SetBlendColor</a> (integer hex, number alpha)</td></tr>
 <tr class="memdesc:a01c6bc53ee06c86875dc3d225503aa00"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the color to be used for drawing and blending.  <br /></td></tr>
+<tr class="memitem:a40ee0a4acc63a53d118b58c350944397" id="r_a40ee0a4acc63a53d118b58c350944397"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a40ee0a4acc63a53d118b58c350944397">SetBlendEquation</a> (<a class="el" href="group__hsl.html#ga16ae0c0ba8012d51a5433cf8bff4d425">BlendEquation</a> equation)</td></tr>
+<tr class="memdesc:a40ee0a4acc63a53d118b58c350944397"><td class="mdescLeft">&#160;</td><td class="mdescRight">Changes the equation of the blend mode. (Hardware Renderer only.).  <br /></td></tr>
 <tr class="memitem:afb8b13bd27d2b371e6e4aca6d8cddf7e" id="r_afb8b13bd27d2b371e6e4aca6d8cddf7e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afb8b13bd27d2b371e6e4aca6d8cddf7e">SetTextureBlend</a> (boolean doBlend)</td></tr>
 <tr class="memdesc:afb8b13bd27d2b371e6e4aca6d8cddf7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets whether to use color and alpha blending on sprites, images, and textures.  <br /></td></tr>
 <tr class="memitem:a3b99a80aa25292d706963f32ea1fd127" id="r_a3b99a80aa25292d706963f32ea1fd127"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3b99a80aa25292d706963f32ea1fd127">SetLineWidth</a> (decimal width)</td></tr>
@@ -1678,6 +1680,31 @@ void&#160;</td><td class="memItemRight"><b>ResetTextureTarget</b> ()</td></tr>
   <table class="params">
     <tr><td class="paramname">hex</td><td>Hexadecimal format of desired color. (ex: Red = 0xFF0000, Green = 0x00FF00, Blue = 0x0000FF) </td></tr>
     <tr><td class="paramname">alpha</td><td>Opacity to use for drawing, 0.0 to 1.0. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a40ee0a4acc63a53d118b58c350944397" name="a40ee0a4acc63a53d118b58c350944397"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a40ee0a4acc63a53d118b58c350944397">&#9670;&#160;</a></span>SetBlendEquation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Draw.SetBlendEquation </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group__hsl.html#ga16ae0c0ba8012d51a5433cf8bff4d425">BlendEquation</a></td>          <td class="paramname"><span class="paramname"><em>equation</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Changes the equation of the blend mode. (Hardware Renderer only.). </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">equation</td><td>The desired blend equation. </td></tr>
   </table>
   </dd>
 </dl>

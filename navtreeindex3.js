@@ -1,5 +1,6 @@
 var NAVTREEINDEX3 =
 {
+"classRandom.html#a798afb96da2d26d7c84d7cd4bc3f1348":[4,0,35,0],
 "classRandom.html#a88b493d58a36066824a9f6cba496aa26":[4,0,35,2],
 "classRandom.html#ad0faf7de3ca5f59710bf029b0ebd3857":[4,0,35,3],
 "classResources.html":[4,0,36],
@@ -248,6 +249,5 @@ var NAVTREEINDEX3 =
 "classSprite.html#a0d6eae9164be9eb50773736d238b2114":[4,0,45,1],
 "classSprite.html#a15b8122fa8b18fed34e08b1759f6b189":[4,0,45,21],
 "classSprite.html#a1878021a9590b15d11f151e4c7fe5c95":[4,0,45,7],
-"classSprite.html#a188f578daa88a9207ed56fb5fa3907f8":[4,0,45,11],
-"classSprite.html#a2e947c750f14ebb820d1e44ecca46f4a":[4,0,45,26]
+"classSprite.html#a188f578daa88a9207ed56fb5fa3907f8":[4,0,45,11]
 };

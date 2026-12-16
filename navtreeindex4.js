@@ -1,5 +1,6 @@
 var NAVTREEINDEX4 =
 {
+"classSprite.html#a2e947c750f14ebb820d1e44ecca46f4a":[4,0,45,26],
 "classSprite.html#a3cdbd5af4f93c85a72fa6e32c0dc8d1a":[4,0,45,5],
 "classSprite.html#a4fc4379a0b91d240af0d916ef59e7cd0":[4,0,45,17],
 "classSprite.html#a76d6a52b990941ab741ad5044ab98b3b":[4,0,45,19],
@@ -248,6 +249,5 @@ var NAVTREEINDEX4 =
 "functions_w.html":[6,2,0,19],
 "functions_x.html":[6,2,0,20],
 "functions_y.html":[6,2,0,21],
-"functions_z.html":[6,2,0,22],
-"gameconfig.html":[2,1]
+"functions_z.html":[6,2,0,22]
 };
