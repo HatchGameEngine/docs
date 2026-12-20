@@ -1,5 +1,12 @@
 var NAVTREEINDEX6 =
 {
+"group__hsl.html#gga77fb5cb3d35d8d6ce041e134f70d5138a8ed6ced04d1353a5fc2820f619b39e05":[4,0,101,2],
+"group__hsl.html#gga77fb5cb3d35d8d6ce041e134f70d5138a91bb8af5f9ff9880552c282c184ae3d9":[4,0,101,4],
+"group__hsl.html#gga77fb5cb3d35d8d6ce041e134f70d5138ac55fd9a177ea238ec7be8a1ea6fd9a84":[4,0,101,1],
+"group__hsl.html#gga81b904903f4bfc430f4794bc3849503ba0064cbe1d201560ab41cc26f879c924a":[4,0,81,0],
+"group__hsl.html#gga81b904903f4bfc430f4794bc3849503ba04d3905503199db781fee70d6707acfc":[4,0,81,1],
+"group__hsl.html#gga81efa6293c4006e4c0ad4ff3a59b9e28a65083e2d241f8bec5d166187b012a918":[4,0,89,2],
+"group__hsl.html#gga81efa6293c4006e4c0ad4ff3a59b9e28a68848e13dfd99ff9fae341f33bef44ac":[4,0,89,3],
 "group__hsl.html#gga81efa6293c4006e4c0ad4ff3a59b9e28a80f4ce41e49e15e92836e76e0aae87f9":[4,0,89,1],
 "group__hsl.html#gga81efa6293c4006e4c0ad4ff3a59b9e28a8ce7fe7079d4bbc20efc2ae0a543d9db":[4,0,89,0],
 "group__hsl.html#gga93ce7677c5bba517545d1a9bd2d33feba3231b19094b346808cc4f466b569b4ba":[4,0,80,1],

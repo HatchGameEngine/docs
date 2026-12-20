@@ -1,7 +1,8 @@
 var searchData=
 [
-  ['onground_0',['OnGround',['../classEntity.html#a9b984af4f11c5fe23226b180624078df',1,'Entity']]],
-  ['onscreen_1',['OnScreen',['../classEntity.html#a7c67b7def8a3b2df82167c1c0b1854f0',1,'Entity']]],
-  ['onscreenhitboxh_2',['OnScreenHitboxH',['../classEntity.html#a6d00ef0897188222a0333738345f2e81',1,'Entity']]],
-  ['onscreenhitboxw_3',['OnScreenHitboxW',['../classEntity.html#a352fef39de99e13d977fe2e9524e4665',1,'Entity']]]
+  ['num_5fcontroller_5faxes_0',['NUM_CONTROLLER_AXES',['../group__hsl.html#ga2fca0eb9745159687357e0907f6d5189',1,'constants.hsl']]],
+  ['num_5fcontroller_5fbuttons_1',['NUM_CONTROLLER_BUTTONS',['../group__hsl.html#gadd190903275c4aca65af572617b6811d',1,'constants.hsl']]],
+  ['num_5finput_5fbind_5ftypes_2',['NUM_INPUT_BIND_TYPES',['../group__hsl.html#gaa490ec3992f34b88ab902c900b5dc0ac',1,'constants.hsl']]],
+  ['num_5finput_5fdevice_5ftypes_3',['NUM_INPUT_DEVICE_TYPES',['../group__hsl.html#ga36a8919ddf4163db746ebe5d7668908c',1,'constants.hsl']]],
+  ['num_5fkeyboard_5fkeys_4',['NUM_KEYBOARD_KEYS',['../group__hsl.html#ga89cfae673f87a2c8720e9dd868213bc8',1,'constants.hsl']]]
 ];

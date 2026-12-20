@@ -128,6 +128,12 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a854a11989fb816ce99c8cd01b99f6b93"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the current animation and frame of an animator.  <br /></td></tr>
 <tr class="memitem:afbe0fdfe24ffe20e0916c5a6bea8708f" id="r_afbe0fdfe24ffe20e0916c5a6bea8708f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afbe0fdfe24ffe20e0916c5a6bea8708f">Animate</a> (integer animator)</td></tr>
 <tr class="memdesc:afbe0fdfe24ffe20e0916c5a6bea8708f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Animates an animator.  <br /></td></tr>
+<tr class="memitem:a629320f976debb78dc529ed14e96575c" id="r_a629320f976debb78dc529ed14e96575c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a629320f976debb78dc529ed14e96575c">StartAnimation</a> (integer animator)</td></tr>
+<tr class="memdesc:a629320f976debb78dc529ed14e96575c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Starts a previously stopped animation.  <br /></td></tr>
+<tr class="memitem:abb27eec4bf57dd1e75de8c6e8d5ab38e" id="r_abb27eec4bf57dd1e75de8c6e8d5ab38e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abb27eec4bf57dd1e75de8c6e8d5ab38e">StopAnimation</a> (integer animator)</td></tr>
+<tr class="memdesc:abb27eec4bf57dd1e75de8c6e8d5ab38e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stops the currently playing animation.  <br /></td></tr>
+<tr class="memitem:a5be504810afef980f110f76e0746281f" id="r_a5be504810afef980f110f76e0746281f"><td class="memItemLeft">boolean&#160;</td><td class="memItemRight"><a class="el" href="#a5be504810afef980f110f76e0746281f">AnimationEnded</a> (integer animator)</td></tr>
+<tr class="memdesc:a5be504810afef980f110f76e0746281f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if the animation of an animator has ended.  <br /></td></tr>
 <tr class="memitem:a5a4bd919515e82cc1922bc33aba465bd" id="r_a5a4bd919515e82cc1922bc33aba465bd"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a5a4bd919515e82cc1922bc33aba465bd">GetSprite</a> (integer animator)</td></tr>
 <tr class="memdesc:a5a4bd919515e82cc1922bc33aba465bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the sprite index of an animator.  <br /></td></tr>
 <tr class="memitem:ac1c223602f8e45f43c682e336120357b" id="r_ac1c223602f8e45f43c682e336120357b"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#ac1c223602f8e45f43c682e336120357b">GetCurrentAnimation</a> (integer animator)</td></tr>
@@ -152,6 +158,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:afcf0285af3230c21398141d4745c7437"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the loop index of an animator's current animation.  <br /></td></tr>
 <tr class="memitem:a9d0778540486042ff4f5e4b75ad53ed7" id="r_a9d0778540486042ff4f5e4b75ad53ed7"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a9d0778540486042ff4f5e4b75ad53ed7">GetRotationStyle</a> (integer animator)</td></tr>
 <tr class="memdesc:a9d0778540486042ff4f5e4b75ad53ed7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the loop index of an animator's rotation style.  <br /></td></tr>
+<tr class="memitem:a0dd1e2189ab1f6e4a43e11c3286cc989" id="r_a0dd1e2189ab1f6e4a43e11c3286cc989"><td class="memItemLeft">boolean&#160;</td><td class="memItemRight"><a class="el" href="#a0dd1e2189ab1f6e4a43e11c3286cc989">GetAnimationLoop</a> (integer animator)</td></tr>
+<tr class="memdesc:a0dd1e2189ab1f6e4a43e11c3286cc989"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the looping status of an animation.  <br /></td></tr>
 <tr class="memitem:afc9897786ce2ad35933a1dd425ff283d" id="r_afc9897786ce2ad35933a1dd425ff283d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afc9897786ce2ad35933a1dd425ff283d">SetSprite</a> (integer animator, integer spriteID)</td></tr>
 <tr class="memdesc:afc9897786ce2ad35933a1dd425ff283d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the sprite index of an animator.  <br /></td></tr>
 <tr class="memitem:a4c37e045982c15577f6a0db2f2f64320" id="r_a4c37e045982c15577f6a0db2f2f64320"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4c37e045982c15577f6a0db2f2f64320">SetCurrentAnimation</a> (integer animator, integer animationID)</td></tr>
@@ -172,6 +180,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ac9e3793caef01aa548b00a41e44867ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the loop index of an animator.  <br /></td></tr>
 <tr class="memitem:a46521bcf6bc40fc1871c9072da8926cf" id="r_a46521bcf6bc40fc1871c9072da8926cf"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a46521bcf6bc40fc1871c9072da8926cf">SetRotationStyle</a> (integer animator, integer rotationStyle)</td></tr>
 <tr class="memdesc:a46521bcf6bc40fc1871c9072da8926cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the rotation style of an animator.  <br /></td></tr>
+<tr class="memitem:af2bf244b2ebe00a382b90067ece6f642" id="r_af2bf244b2ebe00a382b90067ece6f642"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af2bf244b2ebe00a382b90067ece6f642">SetAnimationLoop</a> (integer animator, boolean loop)</td></tr>
+<tr class="memdesc:af2bf244b2ebe00a382b90067ece6f642"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the animation of an animator to loop.  <br /></td></tr>
 <tr class="memitem:a2857e98de6b9b224e780a0818969ae4f" id="r_a2857e98de6b9b224e780a0818969ae4f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2857e98de6b9b224e780a0818969ae4f">AdjustCurrentAnimation</a> (integer animator, integer amount)</td></tr>
 <tr class="memdesc:a2857e98de6b9b224e780a0818969ae4f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adjusts the current animation of an animator by an amount.  <br /></td></tr>
 <tr class="memitem:adaaa26bb1e40024346dadfee24112a33" id="r_adaaa26bb1e40024346dadfee24112a33"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#adaaa26bb1e40024346dadfee24112a33">AdjustCurrentFrame</a> (integer animator, integer amount)</td></tr>
@@ -221,6 +231,12 @@ integer&#160;</td><td class="memItemRight"><b>LoopIndex</b></td></tr>
 <tr class="memitem:aabb5e7e52c9a7d572c50e643c3dc0fbc" id="r_aabb5e7e52c9a7d572c50e643c3dc0fbc"><td class="memItemLeft"><a id="aabb5e7e52c9a7d572c50e643c3dc0fbc" name="aabb5e7e52c9a7d572c50e643c3dc0fbc"></a>
 <a class="el" href="group__hsl.html#ga07c952913bd6dbc4a9fcf4e9cdd53ba9">ROTSTYLE</a>&#160;</td><td class="memItemRight"><b>RotationStyle</b></td></tr>
 <tr class="memdesc:aabb5e7e52c9a7d572c50e643c3dc0fbc"><td class="mdescLeft">&#160;</td><td class="mdescRight">The rotation style of the animator's current animation. <br /></td></tr>
+<tr class="memitem:a4a282683f67ac51263885eaaa2999a43" id="r_a4a282683f67ac51263885eaaa2999a43"><td class="memItemLeft"><a id="a4a282683f67ac51263885eaaa2999a43" name="a4a282683f67ac51263885eaaa2999a43"></a>
+boolean&#160;</td><td class="memItemRight"><b>IsLooping</b></td></tr>
+<tr class="memdesc:a4a282683f67ac51263885eaaa2999a43"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the animation should loop. <br /></td></tr>
+<tr class="memitem:a62e8586702ec49fd54967d7db62f58e9" id="r_a62e8586702ec49fd54967d7db62f58e9"><td class="memItemLeft"><a id="a62e8586702ec49fd54967d7db62f58e9" name="a62e8586702ec49fd54967d7db62f58e9"></a>
+boolean&#160;</td><td class="memItemRight"><b>Ended</b></td></tr>
+<tr class="memdesc:a62e8586702ec49fd54967d7db62f58e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the animation has finished playing. <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Representation of a sprite animator. </p>
@@ -498,6 +514,32 @@ integer&#160;</td><td class="memItemRight"><b>LoopIndex</b></td></tr>
 
 </div>
 </div>
+<a id="a5be504810afef980f110f76e0746281f" name="a5be504810afef980f110f76e0746281f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5be504810afef980f110f76e0746281f">&#9670;&#160;</a></span>AnimationEnded()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">boolean Animator.AnimationEnded </td>
+          <td>(</td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>animator</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Checks if the animation of an animator has ended. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">animator</td><td>The index of the animator. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Returns a boolean. </dd></dl>
+
+</div>
+</div>
 <a id="a09a6f38debbe933821368a220ef93769" name="a09a6f38debbe933821368a220ef93769"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a09a6f38debbe933821368a220ef93769">&#9670;&#160;</a></span>Copy() <span class="overload">[1/2]</span></h2>
 
@@ -710,6 +752,32 @@ integer&#160;</td><td class="memItemRight"><b>LoopIndex</b></td></tr>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Returns the index of the Animator. </dd></dl>
+
+</div>
+</div>
+<a id="a0dd1e2189ab1f6e4a43e11c3286cc989" name="a0dd1e2189ab1f6e4a43e11c3286cc989"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0dd1e2189ab1f6e4a43e11c3286cc989">&#9670;&#160;</a></span>GetAnimationLoop()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">boolean Animator.GetAnimationLoop </td>
+          <td>(</td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>animator</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets the looping status of an animation. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">animator</td><td>The index of the animator. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Returns a boolean value. </dd></dl>
 
 </div>
 </div>
@@ -1103,6 +1171,36 @@ integer&#160;</td><td class="memItemRight"><b>LoopIndex</b></td></tr>
 
 </div>
 </div>
+<a id="af2bf244b2ebe00a382b90067ece6f642" name="af2bf244b2ebe00a382b90067ece6f642"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af2bf244b2ebe00a382b90067ece6f642">&#9670;&#160;</a></span>SetAnimationLoop()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Animator.SetAnimationLoop </td>
+          <td>(</td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>animator</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">boolean</td>          <td class="paramname"><span class="paramname"><em>loop</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Sets the animation of an animator to loop. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">animator</td><td>The animator index to change. </td></tr>
+    <tr><td class="paramname">loop</td><td>The animator's changed loop status. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="ab399a8a70947b974c6bfc3185c6aad92" name="ab399a8a70947b974c6bfc3185c6aad92"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab399a8a70947b974c6bfc3185c6aad92">&#9670;&#160;</a></span>SetAnimationSpeed()</h2>
 
@@ -1397,6 +1495,56 @@ integer&#160;</td><td class="memItemRight"><b>LoopIndex</b></td></tr>
   <table class="params">
     <tr><td class="paramname">animator</td><td>The animator index to change. </td></tr>
     <tr><td class="paramname">spriteID</td><td>The sprite ID. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a629320f976debb78dc529ed14e96575c" name="a629320f976debb78dc529ed14e96575c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a629320f976debb78dc529ed14e96575c">&#9670;&#160;</a></span>StartAnimation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Animator.StartAnimation </td>
+          <td>(</td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>animator</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Starts a previously stopped animation. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">animator</td><td>The animator index to change. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="abb27eec4bf57dd1e75de8c6e8d5ab38e" name="abb27eec4bf57dd1e75de8c6e8d5ab38e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abb27eec4bf57dd1e75de8c6e8d5ab38e">&#9670;&#160;</a></span>StopAnimation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Animator.StopAnimation </td>
+          <td>(</td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>animator</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Stops the currently playing animation. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">animator</td><td>The animator index to change. </td></tr>
   </table>
   </dd>
 </dl>

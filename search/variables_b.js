@@ -1,8 +1,11 @@
 var searchData=
 [
-  ['num_5fcontroller_5faxes_0',['NUM_CONTROLLER_AXES',['../group__hsl.html#ga2fca0eb9745159687357e0907f6d5189',1,'constants.hsl']]],
-  ['num_5fcontroller_5fbuttons_1',['NUM_CONTROLLER_BUTTONS',['../group__hsl.html#gadd190903275c4aca65af572617b6811d',1,'constants.hsl']]],
-  ['num_5finput_5fbind_5ftypes_2',['NUM_INPUT_BIND_TYPES',['../group__hsl.html#gaa490ec3992f34b88ab902c900b5dc0ac',1,'constants.hsl']]],
-  ['num_5finput_5fdevice_5ftypes_3',['NUM_INPUT_DEVICE_TYPES',['../group__hsl.html#ga36a8919ddf4163db746ebe5d7668908c',1,'constants.hsl']]],
-  ['num_5fkeyboard_5fkeys_4',['NUM_KEYBOARD_KEYS',['../group__hsl.html#ga89cfae673f87a2c8720e9dd868213bc8',1,'constants.hsl']]]
+  ['math_5fpi_0',['Math_PI',['../group__hsl.html#ga392b4a7f165f823d85d27d63b4dec5d0',1,'constants.hsl']]],
+  ['math_5fpi_5fdouble_1',['Math_PI_DOUBLE',['../group__hsl.html#ga9df06fd797d73972ce76ec6372015cc2',1,'constants.hsl']]],
+  ['math_5fpi_5fhalf_2',['Math_PI_HALF',['../group__hsl.html#gafcb18ee09e451f6d84b8ea2554d17c98',1,'constants.hsl']]],
+  ['math_5fr_5fpi_3',['Math_R_PI',['../group__hsl.html#ga15a9e8fdc7a7eb4adae8e9ae2a2e0d6e',1,'constants.hsl']]],
+  ['math_5ftau_4',['Math_TAU',['../group__hsl.html#ga6ff68d4aa87297b2a27512fa7267a0f7',1,'constants.hsl']]],
+  ['max_5fdraw_5fgroups_5',['MAX_DRAW_GROUPS',['../group__hsl.html#gae4b0bb6c5b87240f5e33d3ad2a410e9a',1,'constants.hsl']]],
+  ['max_5fpalette_5fcount_6',['MAX_PALETTE_COUNT',['../group__hsl.html#ga594b45a41ec10b34caf08432dccf8db0',1,'constants.hsl']]],
+  ['max_5fscene_5fviews_7',['MAX_SCENE_VIEWS',['../group__hsl.html#ga95d0fa49512721afd147c5f340a50b8f',1,'constants.hsl']]]
 ];

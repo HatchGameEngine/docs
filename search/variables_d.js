@@ -1,8 +1,7 @@
 var searchData=
 [
-  ['pauseable_0',['Pauseable',['../classEntity.html#a9fa7da592664d8bebe2dc0edb6982f30',1,'Entity']]],
-  ['persistence_1',['Persistence',['../classEntity.html#a8793c498a7da690b655385ed0e60fd06',1,'Entity']]],
-  ['persistent_2',['Persistent',['../classEntity.html#afabca41bd347933d32b58be217ea2fc7',1,'Entity']]],
-  ['prevanimation_3',['PrevAnimation',['../classAnimator.html#ac06acbee40b077bfb8210d3b2c377fb4',1,'Animator.PrevAnimation'],['../classEntity.html#ae566639251b9527637a2126ced6408ee',1,'Entity.PrevAnimation']]],
-  ['priority_4',['Priority',['../classEntity.html#ab6e1d750ef8528b4645554daf389460c',1,'Entity']]]
+  ['onground_0',['OnGround',['../classEntity.html#a9b984af4f11c5fe23226b180624078df',1,'Entity']]],
+  ['onscreen_1',['OnScreen',['../classEntity.html#a7c67b7def8a3b2df82167c1c0b1854f0',1,'Entity']]],
+  ['onscreenhitboxh_2',['OnScreenHitboxH',['../classEntity.html#a6d00ef0897188222a0333738345f2e81',1,'Entity']]],
+  ['onscreenhitboxw_3',['OnScreenHitboxW',['../classEntity.html#a352fef39de99e13d977fe2e9524e4665',1,'Entity']]]
 ];
