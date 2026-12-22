@@ -2,8 +2,8 @@ var searchData=
 [
   ['basic_20types_0',['Basic types',['../variables.html#basic-types',1,'']]],
   ['binary_20operators_1',['Unary and binary operators',['../expressions_and_operators.html#unary-and-binary-operators',1,'']]],
-  ['bind_2',['Bind',['../classFunction.html#a6e8354ff5a568bc82fa32626d3671a9b',1,'Function']]],
-  ['bindarguments_3',['BindArguments',['../classFunction.html#a3a75371e50ab6b358698ee49044b0bf2',1,'Function']]],
+  ['bind_2',['Bind',['../classFunction.html#a6e8354ff5a568bc82fa32626d3671a9b',1,'Function.Bind()'],['../classNativeFunction.html#a37b294702ad75bd458fc7f1bcd153f88',1,'NativeFunction.Bind()']]],
+  ['bindarguments_3',['BindArguments',['../classFunction.html#a3a75371e50ab6b358698ee49044b0bf2',1,'Function.BindArguments(varargs ...)'],['../classFunction.html#a3a75371e50ab6b358698ee49044b0bf2',1,'Function.BindArguments(varargs ...)']]],
   ['bindscene_4',['BindScene',['../classDraw3D.html#a0537225996ff551e5253587a842807fd',1,'Draw3D']]],
   ['bindvertexbuffer_5',['BindVertexBuffer',['../classDraw3D.html#a46f8299fd89ed633134c7e795d5ec6cb',1,'Draw3D']]],
   ['blendequation_6',['BlendEquation',['../group__hsl.html#ga16ae0c0ba8012d51a5433cf8bff4d425',1,'BlendEquation.hsl']]],

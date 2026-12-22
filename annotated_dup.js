@@ -37,6 +37,7 @@ var annotated_dup =
     [ "Matrix", "classMatrix.html", "classMatrix" ],
     [ "Model", "classModel.html", "classModel" ],
     [ "Music", "classMusic.html", "classMusic" ],
+    [ "NativeFunction", "classNativeFunction.html", "classNativeFunction" ],
     [ "Number", "classNumber.html", "classNumber" ],
     [ "Object", "classObject.html", "classObject" ],
     [ "Palette", "classPalette.html", "classPalette" ],

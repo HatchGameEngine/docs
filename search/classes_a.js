@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['number_0',['Number',['../classNumber.html',1,'']]]
+  ['nativefunction_0',['NativeFunction',['../classNativeFunction.html',1,'']]],
+  ['number_1',['Number',['../classNumber.html',1,'']]]
 ];

@@ -240,6 +240,7 @@ var NAVTREEINDEX1 =
 "classFont.html#ae93b28b362ea1410b4737509fc06d076":[4,0,18,18],
 "classFunction.html":[4,0,19],
 "classFunction.html#a3a75371e50ab6b358698ee49044b0bf2":[4,0,19,1],
+"classFunction.html#a3a75371e50ab6b358698ee49044b0bf2":[4,0,19,2],
 "classFunction.html#a6e8354ff5a568bc82fa32626d3671a9b":[4,0,19,0],
 "classGeometry.html":[4,0,20],
 "classGeometry.html#a06cbf6470f8a9ff55c7f80f4f4faa0ba":[4,0,20,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX1 =
 "classGeometry.html#abe21d90cb7f3cfa24409e178e7f497c3":[4,0,20,2],
 "classHTTP.html":[4,0,21],
 "classImage.html":[4,0,22],
-"classImage.html#a0c74f4d4f2c7eaeb35adb80c2d74818c":[4,0,22,1],
-"classImage.html#af1937c3d9a95023cba53c95dfd4b14bd":[4,0,22,0]
+"classImage.html#a0c74f4d4f2c7eaeb35adb80c2d74818c":[4,0,22,1]
 };

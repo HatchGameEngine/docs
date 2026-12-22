@@ -473,6 +473,7 @@ var group__hsl =
     ] ],
     [ "Function", "classFunction.html", [
       [ "Bind", "classFunction.html#a6e8354ff5a568bc82fa32626d3671a9b", null ],
+      [ "BindArguments", "classFunction.html#a3a75371e50ab6b358698ee49044b0bf2", null ],
       [ "BindArguments", "classFunction.html#a3a75371e50ab6b358698ee49044b0bf2", null ]
     ] ],
     [ "Geometry", "classGeometry.html", [
@@ -657,6 +658,9 @@ var group__hsl =
       [ "SetLoopPoint", "classMusic.html#a8c80d48db5558108cd8db068007ea1b4", null ],
       [ "Stop", "classMusic.html#aa18f6fe8b3d1b88a26189bab91d48768", null ],
       [ "StopWithFadeOut", "classMusic.html#af90f5c068b152cd18026d13b0c286467", null ]
+    ] ],
+    [ "NativeFunction", "classNativeFunction.html", [
+      [ "Bind", "classNativeFunction.html#a37b294702ad75bd458fc7f1bcd153f88", null ]
     ] ],
     [ "Number", "classNumber.html", [
       [ "AsDecimal", "classNumber.html#af0e7935d7fbee138d7587e8165a290f0", null ],
