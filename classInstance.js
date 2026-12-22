@@ -1,7 +1,7 @@
 var classInstance =
 [
     [ "ChangeClass", "classInstance.html#a05c2e469604cc4250ea3191d3852a73d", null ],
-    [ "Copy", "classInstance.html#a870bc33b2da4a5f831c3e1beb4fc3138", null ],
+    [ "Copy", "classInstance.html#ac06248e97e5aced0c6e37b4e0329f63c", null ],
     [ "Create", "classInstance.html#ac8ccea0b48c663ac42dd47363e243992", null ],
     [ "DisableAutoAnimate", "classInstance.html#a896d1f6f3a78aa939269d6ef2e883dc6", null ],
     [ "GetBySlotID", "classInstance.html#a4e044cf105e1084ff69f0f6067c83283", null ],
