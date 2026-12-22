@@ -135,6 +135,8 @@ void&#160;</td><td class="memItemRight"><b>Restart</b> ()</td></tr>
 <tr class="memdesc:af009e5a1920f5d26c65b8f7234d2cc78"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if a property exists.  <br /></td></tr>
 <tr class="memitem:a765fe8c855b394f63f90d51ab7dcf9ba" id="r_a765fe8c855b394f63f90d51ab7dcf9ba"><td class="memItemLeft">value&#160;</td><td class="memItemRight"><a class="el" href="#a765fe8c855b394f63f90d51ab7dcf9ba">GetProperty</a> (string property)</td></tr>
 <tr class="memdesc:a765fe8c855b394f63f90d51ab7dcf9ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets a property.  <br /></td></tr>
+<tr class="memitem:a9f3d9f2a03bfbd81e71471b42c938a74" id="r_a9f3d9f2a03bfbd81e71471b42c938a74"><td class="memItemLeft">array&#160;</td><td class="memItemRight"><a class="el" href="#a9f3d9f2a03bfbd81e71471b42c938a74">GetPropertyNames</a> ()</td></tr>
+<tr class="memdesc:a9f3d9f2a03bfbd81e71471b42c938a74"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the names of all properties in the scene.  <br /></td></tr>
 <tr class="memitem:a533f56d6939866bee47c35220c6ba5d7" id="r_a533f56d6939866bee47c35220c6ba5d7"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a533f56d6939866bee47c35220c6ba5d7">GetLayerCount</a> ()</td></tr>
 <tr class="memdesc:a533f56d6939866bee47c35220c6ba5d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the amount of layers in the active scene.  <br /></td></tr>
 <tr class="memitem:a665b6d8a5eb6452cba52a0c548125a99" id="r_a665b6d8a5eb6452cba52a0c548125a99"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a665b6d8a5eb6452cba52a0c548125a99">GetLayerIndex</a> (string layerName)</td></tr>
@@ -151,6 +153,8 @@ void&#160;</td><td class="memItemRight"><b>Restart</b> ()</td></tr>
 <tr class="memdesc:ada864b6bd0f80cbee59126e820bd8305"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets whether the layer is using the global palette index table.  <br /></td></tr>
 <tr class="memitem:ae9b794bfa5b59017c72bf5ea0d73d50b" id="r_ae9b794bfa5b59017c72bf5ea0d73d50b"><td class="memItemLeft">value&#160;</td><td class="memItemRight"><a class="el" href="#ae9b794bfa5b59017c72bf5ea0d73d50b">GetLayerProperty</a> (integer layerIndex, string property)</td></tr>
 <tr class="memdesc:ae9b794bfa5b59017c72bf5ea0d73d50b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets a property of the specified layer.  <br /></td></tr>
+<tr class="memitem:ab2b8567ca35b777f0f3e9afdc1c849c1" id="r_ab2b8567ca35b777f0f3e9afdc1c849c1"><td class="memItemLeft">array&#160;</td><td class="memItemRight"><a class="el" href="#ab2b8567ca35b777f0f3e9afdc1c849c1">GetLayerPropertyNames</a> (integer layerIndex)</td></tr>
+<tr class="memdesc:ab2b8567ca35b777f0f3e9afdc1c849c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the names of all properties in the specified layer.  <br /></td></tr>
 <tr class="memitem:afdd44b8c1c64be23fb2bf02a84e5e4fc" id="r_afdd44b8c1c64be23fb2bf02a84e5e4fc"><td class="memItemLeft">boolean&#160;</td><td class="memItemRight"><a class="el" href="#afdd44b8c1c64be23fb2bf02a84e5e4fc">GetLayerExists</a> (integer layerIndex)</td></tr>
 <tr class="memdesc:afdd44b8c1c64be23fb2bf02a84e5e4fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets whether a layer exists.  <br /></td></tr>
 <tr class="memitem:a91cccd505cdd31eb00ad90ea78153167" id="r_a91cccd505cdd31eb00ad90ea78153167"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a91cccd505cdd31eb00ad90ea78153167">GetLayerDeformSplitLine</a> (integer layerIndex)</td></tr>
@@ -1249,6 +1253,32 @@ void&#160;</td><td class="memItemRight"><b>SetLayerSetParallaxLinesEnd</b> ()</t
 
 </div>
 </div>
+<a id="ab2b8567ca35b777f0f3e9afdc1c849c1" name="ab2b8567ca35b777f0f3e9afdc1c849c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2b8567ca35b777f0f3e9afdc1c849c1">&#9670;&#160;</a></span>GetLayerPropertyNames()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">array Scene.GetLayerPropertyNames </td>
+          <td>(</td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>layerIndex</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets the names of all properties in the specified layer. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">layerIndex</td><td>Index of layer. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Returns an array value. </dd></dl>
+
+</div>
+</div>
 <a id="a820c771829c77ab796a24c81a2a3bf77" name="a820c771829c77ab796a24c81a2a3bf77"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a820c771829c77ab796a24c81a2a3bf77">&#9670;&#160;</a></span>GetLayerScrollInfoConstantScroll()</h2>
 
@@ -1624,6 +1654,26 @@ void&#160;</td><td class="memItemRight"><b>SetLayerSetParallaxLinesEnd</b> ()</t
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Returns the property, or <span class="tt">null</span> if it doesn't exist. </dd></dl>
+
+</div>
+</div>
+<a id="a9f3d9f2a03bfbd81e71471b42c938a74" name="a9f3d9f2a03bfbd81e71471b42c938a74"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9f3d9f2a03bfbd81e71471b42c938a74">&#9670;&#160;</a></span>GetPropertyNames()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">array Scene.GetPropertyNames </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets the names of all properties in the scene. </p>
+<dl class="section return"><dt>Returns</dt><dd>Returns an array value. </dd></dl>
 
 </div>
 </div>

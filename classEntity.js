@@ -9,6 +9,7 @@ var classEntity =
     [ "CollideWithObject", "classEntity.html#a0f57ae7c98c978cedc7463ba6e1feb78", null ],
     [ "GetHitboxFromSprite", "classEntity.html#a826c120758585357fe5d9dd49278d670", null ],
     [ "GetIDWithinClass", "classEntity.html#a102d9081e7b0da6351a7c38bcaa3334c", null ],
+    [ "GetPropertyNames", "classEntity.html#a1680cf219e680a9d282a7527043756cb", null ],
     [ "GetUpdatePriority", "classEntity.html#acdc1123b606ff25474a94370eb33af32", null ],
     [ "InView", "classEntity.html#af8b407d3b993b54372d72e11735c47c2", null ],
     [ "IsInDrawGroup", "classEntity.html#a101a92319125c2ef3d51c1e8d9ede429", null ],

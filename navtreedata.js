@@ -49,11 +49,12 @@ var NAVTREEINDEX =
 [
 "annotated.html",
 "classDraw.html#a82f077d00ba94840e0ee2cbd700f23b9",
-"classInput.html#a046e7bb4625467b25eec379ad6db18bf",
+"classInput.html",
 "classRSDK_1_1Matrix.html#aaacad8fd4b58dc91fa79ebe367990971",
-"classSprite.html",
-"functions_u.html",
-"group__hsl.html#gga77fb5cb3d35d8d6ce041e134f70d5138a8ed6ced04d1353a5fc2820f619b39e05"
+"classSound.html#adc8d225771b39e3f3d90fd27aa627846",
+"functions_r.html",
+"group__hsl.html#gga77fb5cb3d35d8d6ce041e134f70d5138a581cc2adba8e31fbf3b73da250269cd6",
+"vfs.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

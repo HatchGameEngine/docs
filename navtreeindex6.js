@@ -1,5 +1,8 @@
 var NAVTREEINDEX6 =
 {
+"group__hsl.html#gga77fb5cb3d35d8d6ce041e134f70d5138a581cc2adba8e31fbf3b73da250269cd6":[4,0,101,0],
+"group__hsl.html#gga77fb5cb3d35d8d6ce041e134f70d5138a81d8e6547fefda0c5faa864451d0d694":[4,0,101,6],
+"group__hsl.html#gga77fb5cb3d35d8d6ce041e134f70d5138a8819ecdb388e487ecd14e0faafe6e00f":[4,0,101,5],
 "group__hsl.html#gga77fb5cb3d35d8d6ce041e134f70d5138a8ed6ced04d1353a5fc2820f619b39e05":[4,0,101,2],
 "group__hsl.html#gga77fb5cb3d35d8d6ce041e134f70d5138a91bb8af5f9ff9880552c282c184ae3d9":[4,0,101,4],
 "group__hsl.html#gga77fb5cb3d35d8d6ce041e134f70d5138ac55fd9a177ea238ec7be8a1ea6fd9a84":[4,0,101,1],
@@ -246,6 +249,5 @@ var NAVTREEINDEX6 =
 "sprites_images_and_textures.html":[2,8],
 "statements.html":[2,0,2],
 "topics.html":[4],
-"variables.html":[2,0,0],
-"vfs.html":[2,13]
+"variables.html":[2,0,0]
 };

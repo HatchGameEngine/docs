@@ -1,5 +1,8 @@
 var NAVTREEINDEX4 =
 {
+"classSound.html#adc8d225771b39e3f3d90fd27aa627846":[4,0,44,17],
+"classSound.html#adf8635ed353d385e599881dccab9bfb0":[4,0,44,7],
+"classSound.html#ae3cbe56322f4624b0ca1a5a34f570f7b":[4,0,44,11],
 "classSprite.html":[4,0,45],
 "classSprite.html#a07300d143fb030ad4e40c344e3d50cbc":[4,0,45,10],
 "classSprite.html#a07a49b850e0c9917942e6cb39b492b6f":[4,0,45,8],
@@ -246,8 +249,5 @@ var NAVTREEINDEX4 =
 "functions_m.html":[6,2,0,10],
 "functions_o.html":[6,2,0,11],
 "functions_p.html":[6,2,0,12],
-"functions_q.html":[6,2,0,13],
-"functions_r.html":[6,2,0,14],
-"functions_s.html":[6,2,0,15],
-"functions_t.html":[6,2,0,16]
+"functions_q.html":[6,2,0,13]
 };
