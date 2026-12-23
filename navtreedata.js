@@ -52,9 +52,9 @@ var NAVTREEINDEX =
 "classImage.html#af1937c3d9a95023cba53c95dfd4b14bd",
 "classRSDK_1_1Matrix.html#a9d6452d6e964fb0a4616d7dfba423890",
 "classSound.html#ac324af0a58d11906c909709415a8fc98",
-"functions_o.html",
-"group__hsl.html#gga76f1a21bfdea12be9408b5f30e126a3fa18773ae1e59e6b22a06b6981faad4ee5",
-"statements.html"
+"functions_i.html",
+"group__hsl.html#gga6ca93caffa508f4eabf18585d3710d0faf3a017dbcd11b5e9464555250a1f1e46",
+"settings.html#video-related-settings"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

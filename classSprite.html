@@ -130,6 +130,12 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a1878021a9590b15d11f151e4c7fe5c95"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the frame height of the specified sprite frame.  <br /></td></tr>
 <tr class="memitem:a07a49b850e0c9917942e6cb39b492b6f" id="r_a07a49b850e0c9917942e6cb39b492b6f"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a07a49b850e0c9917942e6cb39b492b6f">GetFrameID</a> (integer sprite, integer animation, integer frame)</td></tr>
 <tr class="memdesc:a07a49b850e0c9917942e6cb39b492b6f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the frame ID of the specified sprite frame.  <br /></td></tr>
+<tr class="memitem:a5f1892c3a769d6f563b28f5bd83be229" id="r_a5f1892c3a769d6f563b28f5bd83be229"><td class="memItemLeft"><a class="el" href="classTexture.html">Texture</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5f1892c3a769d6f563b28f5bd83be229">GetFrameSheetTexture</a> (integer sprite, integer animation, integer frame)</td></tr>
+<tr class="memdesc:a5f1892c3a769d6f563b28f5bd83be229"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the spritesheet of the specified sprite frame.  <br /></td></tr>
+<tr class="memitem:a02a26257e129184b13dc2a2114130488" id="r_a02a26257e129184b13dc2a2114130488"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a02a26257e129184b13dc2a2114130488">GetFrameSheetX</a> (integer sprite, integer animation, integer frame)</td></tr>
+<tr class="memdesc:a02a26257e129184b13dc2a2114130488"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the X position in the spritesheet of the specified animation frame.  <br /></td></tr>
+<tr class="memitem:a1148e949a82ace39ac41cb9bb3c57d29" id="r_a1148e949a82ace39ac41cb9bb3c57d29"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a1148e949a82ace39ac41cb9bb3c57d29">GetFrameSheetY</a> (integer sprite, integer animation, integer frame)</td></tr>
+<tr class="memdesc:a1148e949a82ace39ac41cb9bb3c57d29"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the Y position in the spritesheet of the specified animation frame.  <br /></td></tr>
 <tr class="memitem:a07300d143fb030ad4e40c344e3d50cbc" id="r_a07300d143fb030ad4e40c344e3d50cbc"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a07300d143fb030ad4e40c344e3d50cbc">GetFrameOffsetX</a> (integer sprite, integer animation, integer frame)</td></tr>
 <tr class="memdesc:a07300d143fb030ad4e40c344e3d50cbc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the X offset of the specified sprite frame.  <br /></td></tr>
 <tr class="memitem:a188f578daa88a9207ed56fb5fa3907f8" id="r_a188f578daa88a9207ed56fb5fa3907f8"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a188f578daa88a9207ed56fb5fa3907f8">GetFrameOffsetY</a> (integer sprite, integer animation, integer frame)</td></tr>
@@ -583,6 +589,117 @@ Public Member Functions</h2></td></tr>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Returns the Y offset of the specified sprite frame. </dd></dl>
+
+</div>
+</div>
+<a id="a5f1892c3a769d6f563b28f5bd83be229" name="a5f1892c3a769d6f563b28f5bd83be229"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f1892c3a769d6f563b28f5bd83be229">&#9670;&#160;</a></span>GetFrameSheetTexture()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classTexture.html">Texture</a> Sprite.GetFrameSheetTexture </td>
+          <td>(</td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>sprite</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>animation</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>frame</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets the spritesheet of the specified sprite frame. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sprite</td><td>The sprite index to check. </td></tr>
+    <tr><td class="paramname">animation</td><td>The animation index of the sprite to check. </td></tr>
+    <tr><td class="paramname">frame</td><td>The frame index of the animation to check. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Returns the spritesheet texture of the specified sprite frame. </dd></dl>
+
+</div>
+</div>
+<a id="a02a26257e129184b13dc2a2114130488" name="a02a26257e129184b13dc2a2114130488"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a02a26257e129184b13dc2a2114130488">&#9670;&#160;</a></span>GetFrameSheetX()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">integer Sprite.GetFrameSheetX </td>
+          <td>(</td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>sprite</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>animation</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>frame</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets the X position in the spritesheet of the specified animation frame. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sprite</td><td>The sprite index to check. </td></tr>
+    <tr><td class="paramname">animation</td><td>The animation index of the sprite to check. </td></tr>
+    <tr><td class="paramname">frame</td><td>The frame index of the animation to check. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Returns the X position in the spritesheet of the specified sprite frame. </dd></dl>
+
+</div>
+</div>
+<a id="a1148e949a82ace39ac41cb9bb3c57d29" name="a1148e949a82ace39ac41cb9bb3c57d29"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1148e949a82ace39ac41cb9bb3c57d29">&#9670;&#160;</a></span>GetFrameSheetY()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">integer Sprite.GetFrameSheetY </td>
+          <td>(</td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>sprite</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>animation</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>frame</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets the Y position in the spritesheet of the specified animation frame. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sprite</td><td>The sprite index to check. </td></tr>
+    <tr><td class="paramname">animation</td><td>The animation index of the sprite to check. </td></tr>
+    <tr><td class="paramname">frame</td><td>The frame index of the animation to check. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Returns the Y position in the spritesheet of the specified sprite frame. </dd></dl>
 
 </div>
 </div>

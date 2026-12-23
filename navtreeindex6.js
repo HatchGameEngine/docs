@@ -1,5 +1,8 @@
 var NAVTREEINDEX6 =
 {
+"group__hsl.html#gga6ca93caffa508f4eabf18585d3710d0faf3a017dbcd11b5e9464555250a1f1e46":[4,0,70,8],
+"group__hsl.html#gga751ac63276b49c4797fbf7c96eec1bc8a3861c98c270ef72d0baf4b5499c93bd3":[4,0,77,1],
+"group__hsl.html#gga751ac63276b49c4797fbf7c96eec1bc8a7f57c2f6e1e10779f268d899cbe6e02d":[4,0,77,0],
 "group__hsl.html#gga76f1a21bfdea12be9408b5f30e126a3fa18773ae1e59e6b22a06b6981faad4ee5":[4,0,85,1],
 "group__hsl.html#gga76f1a21bfdea12be9408b5f30e126a3fac9c90947d736788d54b335cb6e3c5e83":[4,0,85,0],
 "group__hsl.html#gga77fb5cb3d35d8d6ce041e134f70d5138a16cac545cde222f3ac0fd8ad060e7f21":[4,0,102,3],
@@ -246,8 +249,5 @@ var NAVTREEINDEX6 =
 "settings.html#rendering-settings":[2,2,0,4,2],
 "settings.html#script-compiler-related-settings":[2,2,0,3],
 "settings.html#scripting-settings":[2,2,0,4,3],
-"settings.html#vfs-related-settings":[2,2,0,4,5],
-"settings.html#video-related-settings":[2,2,0,0],
-"shaders.html":[2,15],
-"sprites_images_and_textures.html":[2,8]
+"settings.html#vfs-related-settings":[2,2,0,4,5]
 };
