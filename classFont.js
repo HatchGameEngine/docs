@@ -1,7 +1,6 @@
 var classFont =
 [
     [ "Font", "classFont.html#a50162138949a7f27cd560ed1956e3f5d", null ],
-    [ "Font", "classFont.html#a2c3f3a27df600ecdba036297cd5c5a94", null ],
     [ "Font", "classFont.html#a1c8fd851009fd1b76eecc7ce7b139030", null ],
     [ "GetAscent", "classFont.html#a91d911054a46777ec4b345d80cab37a5", null ],
     [ "GetDescent", "classFont.html#ae93231f69051a078f13867a56c775575", null ],

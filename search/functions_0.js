@@ -9,7 +9,7 @@ var searchData=
   ['addactionbind_6',['AddActionBind',['../classInput.html#acbdf5ecc05ed3a78660babaf0015c73a',1,'Input.AddActionBind(integer playerID, string actionName, InputBind inputBindType, enum actionBind)'],['../classInput.html#a90fdab93105481458ac78437b5cf30df',1,'Input.AddActionBind(integer playerID, string actionName, InputBind inputBindType, map actionBind)']]],
   ['adddefaultactionbind_7',['AddDefaultActionBind',['../classInput.html#a4b861827316d5cabe9db7b1047e3c5e6',1,'Input']]],
   ['addsection_8',['AddSection',['../classSettings.html#a785ac64c23fb38fd3c6f74db564ebdb0',1,'Settings']]],
-  ['addstage_9',['AddStage',['../classShader.html#acbf1d8c2ba879e2f609f6eefad9b2c36',1,'Shader.AddStage(SHADERSTAGE stage, string shader)'],['../classShader.html#af5f84a6847747310ef727586a9401adb',1,'Shader.AddStage(SHADERSTAGE stage, stream shader)']]],
+  ['addstage_9',['AddStage',['../classShader.html#acbf1d8c2ba879e2f609f6eefad9b2c36',1,'Shader']]],
   ['addtileset_10',['AddTileset',['../classScene.html#af076297ea21df00113ec42a302f80525',1,'Scene']]],
   ['addtodrawgroup_11',['AddToDrawGroup',['../classEntity.html#a8c767686ce04d70bedceba87946e4a47',1,'Entity']]],
   ['addtoregistry_12',['AddToRegistry',['../classEntity.html#abd183fff7bb30f883d9a4ad0c41d1cd5',1,'Entity']]],

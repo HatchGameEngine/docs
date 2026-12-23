@@ -116,8 +116,6 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a81c4c615195d069dbd9e43c530296ede"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if the shader can be used.  <br /></td></tr>
 <tr class="memitem:acbf1d8c2ba879e2f609f6eefad9b2c36" id="r_acbf1d8c2ba879e2f609f6eefad9b2c36"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#acbf1d8c2ba879e2f609f6eefad9b2c36">AddStage</a> (<a class="el" href="group__hsl.html#ga34c3f812126fdd446628118c18102a8e">SHADERSTAGE</a> stage, string shader)</td></tr>
 <tr class="memdesc:acbf1d8c2ba879e2f609f6eefad9b2c36"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a stage to the shader program.  <br /></td></tr>
-<tr class="memitem:af5f84a6847747310ef727586a9401adb" id="r_af5f84a6847747310ef727586a9401adb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af5f84a6847747310ef727586a9401adb">AddStage</a> (<a class="el" href="group__hsl.html#ga34c3f812126fdd446628118c18102a8e">SHADERSTAGE</a> stage, stream shader)</td></tr>
-<tr class="memdesc:af5f84a6847747310ef727586a9401adb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a stage to the shader program.  <br /></td></tr>
 <tr class="memitem:a8bbf2cf26991b83a6f7343681e8dd801" id="r_a8bbf2cf26991b83a6f7343681e8dd801"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8bbf2cf26991b83a6f7343681e8dd801">AssignTextureUnit</a> (string uniform)</td></tr>
 <tr class="memdesc:a8bbf2cf26991b83a6f7343681e8dd801"><td class="mdescLeft">&#160;</td><td class="mdescRight">Assigns a texture unit to a texture uniform.  <br /></td></tr>
 <tr class="memitem:afecf5f571ad9a6557b14b27739146f47" id="r_afecf5f571ad9a6557b14b27739146f47"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#afecf5f571ad9a6557b14b27739146f47">GetTextureUnit</a> (string uniform)</td></tr>
@@ -148,38 +146,8 @@ void&#160;</td><td class="memItemRight"><b>Delete</b> ()</td></tr>
 <p>Not all devices will support shaders. Use <span class="tt">Device.GetCapability("graphics_shaders")</span> to verify if that's the case.<br  />
 The software renderer does not support shaders. </p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="af5f84a6847747310ef727586a9401adb" name="af5f84a6847747310ef727586a9401adb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af5f84a6847747310ef727586a9401adb">&#9670;&#160;</a></span>AddStage() <span class="overload">[1/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void Shader.AddStage </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="group__hsl.html#ga34c3f812126fdd446628118c18102a8e">SHADERSTAGE</a></td>          <td class="paramname"><span class="paramname"><em>stage</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>shader</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Adds a stage to the shader program. </p>
-<p>This should not be called multiple times for the same stage. </p><dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">stage</td><td>The shader stage. </td></tr>
-    <tr><td class="paramname">shader</td><td>A stream containing shader code. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-</div>
-</div>
 <a id="acbf1d8c2ba879e2f609f6eefad9b2c36" name="acbf1d8c2ba879e2f609f6eefad9b2c36"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acbf1d8c2ba879e2f609f6eefad9b2c36">&#9670;&#160;</a></span>AddStage() <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#acbf1d8c2ba879e2f609f6eefad9b2c36">&#9670;&#160;</a></span>AddStage()</h2>
 
 <div class="memitem">
 <div class="memproto">

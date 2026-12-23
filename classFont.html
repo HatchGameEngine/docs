@@ -146,16 +146,14 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a3a6fefd5c106fdb6cd5bee848e260d55"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enables or disables anti-aliasing on the font. If disabling, you may want to increase the pixel coverage value with <a class="el" href="#ae93b28b362ea1410b4737509fc06d076" title="Font.SetPixelCoverageThreshold">Font.SetPixelCoverageThreshold</a>.  <br /></td></tr>
 <tr class="memitem:a50162138949a7f27cd560ed1956e3f5d" id="r_a50162138949a7f27cd560ed1956e3f5d"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a50162138949a7f27cd560ed1956e3f5d">Font</a> (string font)</td></tr>
 <tr class="memdesc:a50162138949a7f27cd560ed1956e3f5d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads a font from the given resource path.  <br /></td></tr>
-<tr class="memitem:a2c3f3a27df600ecdba036297cd5c5a94" id="r_a2c3f3a27df600ecdba036297cd5c5a94"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a2c3f3a27df600ecdba036297cd5c5a94">Font</a> (stream font)</td></tr>
-<tr class="memdesc:a2c3f3a27df600ecdba036297cd5c5a94"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads a font from the given stream.  <br /></td></tr>
 <tr class="memitem:a1c8fd851009fd1b76eecc7ce7b139030" id="r_a1c8fd851009fd1b76eecc7ce7b139030"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a1c8fd851009fd1b76eecc7ce7b139030">Font</a> (array font)</td></tr>
-<tr class="memdesc:a1c8fd851009fd1b76eecc7ce7b139030"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads a font from the given array containing resource paths or streams.  <br /></td></tr>
+<tr class="memdesc:a1c8fd851009fd1b76eecc7ce7b139030"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads a font from the given array containing resource paths.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Representation of a TrueType font. </p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a50162138949a7f27cd560ed1956e3f5d" name="a50162138949a7f27cd560ed1956e3f5d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a50162138949a7f27cd560ed1956e3f5d">&#9670;&#160;</a></span>Font() <span class="overload">[1/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a50162138949a7f27cd560ed1956e3f5d">&#9670;&#160;</a></span>Font() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -179,33 +177,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a2c3f3a27df600ecdba036297cd5c5a94" name="a2c3f3a27df600ecdba036297cd5c5a94"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2c3f3a27df600ecdba036297cd5c5a94">&#9670;&#160;</a></span>Font() <span class="overload">[2/3]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">Font.Font </td>
-          <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>font</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Loads a font from the given stream. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">font</td><td>The font. If this argument is not given, it will use font the application was built with, if one is present. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-</div>
-</div>
 <a id="a1c8fd851009fd1b76eecc7ce7b139030" name="a1c8fd851009fd1b76eecc7ce7b139030"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1c8fd851009fd1b76eecc7ce7b139030">&#9670;&#160;</a></span>Font() <span class="overload">[3/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c8fd851009fd1b76eecc7ce7b139030">&#9670;&#160;</a></span>Font() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -219,7 +192,7 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Loads a font from the given array containing resource paths or streams. </p>
+<p>Loads a font from the given array containing resource paths. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">font</td><td>The list of fonts. If this argument is not given, it will use font the application was built with, if one is present. </td></tr>

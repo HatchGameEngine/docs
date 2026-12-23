@@ -450,7 +450,6 @@ var group__hsl =
     ] ],
     [ "Font", "classFont.html", [
       [ "Font", "classFont.html#a50162138949a7f27cd560ed1956e3f5d", null ],
-      [ "Font", "classFont.html#a2c3f3a27df600ecdba036297cd5c5a94", null ],
       [ "Font", "classFont.html#a1c8fd851009fd1b76eecc7ce7b139030", null ],
       [ "GetAscent", "classFont.html#a91d911054a46777ec4b345d80cab37a5", null ],
       [ "GetDescent", "classFont.html#ae93231f69051a078f13867a56c775575", null ],
@@ -907,7 +906,6 @@ var group__hsl =
     ] ],
     [ "Shader", "classShader.html", [
       [ "Shader", "classShader.html#adc9fdb0828ede24f6f8fd1f55deb3e85", null ],
-      [ "AddStage", "classShader.html#af5f84a6847747310ef727586a9401adb", null ],
       [ "AddStage", "classShader.html#acbf1d8c2ba879e2f609f6eefad9b2c36", null ],
       [ "AssignTextureUnit", "classShader.html#a8bbf2cf26991b83a6f7343681e8dd801", null ],
       [ "CanCompile", "classShader.html#ae9d85e9fae61c4a092edf2e2427b2180", null ],

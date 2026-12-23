@@ -29,7 +29,7 @@ var searchData=
   ['fogequation_26',['FogEquation',['../group__hsl.html#ga751ac63276b49c4797fbf7c96eec1bc8',1,'FogEquation.hsl']]],
   ['fogequation_5fexp_27',['FogEquation_Exp',['../group__hsl.html#gga751ac63276b49c4797fbf7c96eec1bc8a3861c98c270ef72d0baf4b5499c93bd3',1,'FogEquation.hsl']]],
   ['fogequation_5flinear_28',['FogEquation_Linear',['../group__hsl.html#gga751ac63276b49c4797fbf7c96eec1bc8a7f57c2f6e1e10779f268d899cbe6e02d',1,'FogEquation.hsl']]],
-  ['font_29',['Font',['../classFont.html',1,'Font'],['../classFont.html#a50162138949a7f27cd560ed1956e3f5d',1,'Font.Font(string font)'],['../classFont.html#a2c3f3a27df600ecdba036297cd5c5a94',1,'Font.Font(stream font)'],['../classFont.html#a1c8fd851009fd1b76eecc7ce7b139030',1,'Font.Font(array font)']]],
+  ['font_29',['Font',['../classFont.html',1,'Font'],['../classFont.html#a50162138949a7f27cd560ed1956e3f5d',1,'Font.Font(string font)'],['../classFont.html#a1c8fd851009fd1b76eecc7ce7b139030',1,'Font.Font(array font)']]],
   ['for_20in_20loops_30',['&lt;span class=&quot;tt&quot;&gt;for&lt;/span&gt;-&lt;span class=&quot;tt&quot;&gt;in&lt;/span&gt; loops',['../statements.html#for-in-loops',1,'']]],
   ['for_20loops_31',['&lt;span class=&quot;tt&quot;&gt;for&lt;/span&gt; loops',['../statements.html#for-loops',1,'']]],
   ['format_32',['Format',['../classTexture.html#afc42c0767fe71cb7ccf2cb99d37fff3b',1,'Texture.Format'],['../classString.html#acc421363d69d3eed6be45110af36aae5',1,'String.Format()']]],
