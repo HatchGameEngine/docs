@@ -8,7 +8,7 @@ var searchData=
   ['textureformat_5fbgr888_5',['TEXTUREFORMAT_BGR888',['../group__hsl.html#ggaa7e916bd65c2f97fc446b8cd1c58268aa365fab941357987defc6a3c390db856d',1,'TEXTUREFORMAT.hsl']]],
   ['textureformat_5findexed_6',['TEXTUREFORMAT_INDEXED',['../group__hsl.html#ggaa7e916bd65c2f97fc446b8cd1c58268aa374d3d641a3936bfb8cfcc4600d780dc',1,'TEXTUREFORMAT.hsl']]],
   ['textureformat_5fnative_7',['TEXTUREFORMAT_NATIVE',['../group__hsl.html#ggaa7e916bd65c2f97fc446b8cd1c58268aa74f5a0ae93dda753570a4e071319aac5',1,'TEXTUREFORMAT.hsl']]],
-  ['textureformat_5frga888_8',['TEXTUREFORMAT_RGA888',['../group__hsl.html#ggaa7e916bd65c2f97fc446b8cd1c58268aa862da3572f7f625479798b0695fe5737',1,'TEXTUREFORMAT.hsl']]],
+  ['textureformat_5frgb888_8',['TEXTUREFORMAT_RGB888',['../group__hsl.html#ggaa7e916bd65c2f97fc446b8cd1c58268aa3f71fa1330970eaece14575d3eb22b85',1,'TEXTUREFORMAT.hsl']]],
   ['textureformat_5frgba8888_9',['TEXTUREFORMAT_RGBA8888',['../group__hsl.html#ggaa7e916bd65c2f97fc446b8cd1c58268aa5f25f1208d3ecdb77f4309c4ea228b85',1,'TEXTUREFORMAT.hsl']]],
   ['tilecollision_5fdown_10',['TILECOLLISION_DOWN',['../group__hsl.html#gga522d0ebaa99b3cf34f214e8884fea09daacf7b41b9f5384cc8d1bc1e1feaaffed',1,'TILECOLLISION.hsl']]],
   ['tilecollision_5fnone_11',['TILECOLLISION_NONE',['../group__hsl.html#gga522d0ebaa99b3cf34f214e8884fea09da058df502d0d9e5710c778a162770c0cb',1,'TILECOLLISION.hsl']]],

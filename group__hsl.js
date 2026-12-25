@@ -1579,7 +1579,7 @@ var group__hsl =
       [ "TEXTUREFORMAT_RGBA8888", "group__hsl.html#ggaa7e916bd65c2f97fc446b8cd1c58268aa5f25f1208d3ecdb77f4309c4ea228b85", null ],
       [ "TEXTUREFORMAT_ABGR8888", "group__hsl.html#ggaa7e916bd65c2f97fc446b8cd1c58268aa1e21f91e218740724bcebdc6493153b6", null ],
       [ "TEXTUREFORMAT_ARGB8888", "group__hsl.html#ggaa7e916bd65c2f97fc446b8cd1c58268aa9d8ecc20385a1e4f80ff1dd65a5d4aeb", null ],
-      [ "TEXTUREFORMAT_RGA888", "group__hsl.html#ggaa7e916bd65c2f97fc446b8cd1c58268aa862da3572f7f625479798b0695fe5737", null ],
+      [ "TEXTUREFORMAT_RGB888", "group__hsl.html#ggaa7e916bd65c2f97fc446b8cd1c58268aa3f71fa1330970eaece14575d3eb22b85", null ],
       [ "TEXTUREFORMAT_BGR888", "group__hsl.html#ggaa7e916bd65c2f97fc446b8cd1c58268aa365fab941357987defc6a3c390db856d", null ],
       [ "TEXTUREFORMAT_INDEXED", "group__hsl.html#ggaa7e916bd65c2f97fc446b8cd1c58268aa374d3d641a3936bfb8cfcc4600d780dc", null ],
       [ "TEXTUREFORMAT_NATIVE", "group__hsl.html#ggaa7e916bd65c2f97fc446b8cd1c58268aa74f5a0ae93dda753570a4e071319aac5", null ]

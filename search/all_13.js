@@ -20,7 +20,7 @@ var searchData=
   ['textureformat_5fbgr888_17',['TEXTUREFORMAT_BGR888',['../group__hsl.html#ggaa7e916bd65c2f97fc446b8cd1c58268aa365fab941357987defc6a3c390db856d',1,'TEXTUREFORMAT.hsl']]],
   ['textureformat_5findexed_18',['TEXTUREFORMAT_INDEXED',['../group__hsl.html#ggaa7e916bd65c2f97fc446b8cd1c58268aa374d3d641a3936bfb8cfcc4600d780dc',1,'TEXTUREFORMAT.hsl']]],
   ['textureformat_5fnative_19',['TEXTUREFORMAT_NATIVE',['../group__hsl.html#ggaa7e916bd65c2f97fc446b8cd1c58268aa74f5a0ae93dda753570a4e071319aac5',1,'TEXTUREFORMAT.hsl']]],
-  ['textureformat_5frga888_20',['TEXTUREFORMAT_RGA888',['../group__hsl.html#ggaa7e916bd65c2f97fc446b8cd1c58268aa862da3572f7f625479798b0695fe5737',1,'TEXTUREFORMAT.hsl']]],
+  ['textureformat_5frgb888_20',['TEXTUREFORMAT_RGB888',['../group__hsl.html#ggaa7e916bd65c2f97fc446b8cd1c58268aa3f71fa1330970eaece14575d3eb22b85',1,'TEXTUREFORMAT.hsl']]],
   ['textureformat_5frgba8888_21',['TEXTUREFORMAT_RGBA8888',['../group__hsl.html#ggaa7e916bd65c2f97fc446b8cd1c58268aa5f25f1208d3ecdb77f4309c4ea228b85',1,'TEXTUREFORMAT.hsl']]],
   ['texturepart_22',['TexturePart',['../classDraw.html#a7f1ed0f7b811fd1f4108cb259ab471a0',1,'Draw']]],
   ['textures_23',['Sprites, Images, and Textures',['../sprites_images_and_textures.html',1,'manual_page']]],
