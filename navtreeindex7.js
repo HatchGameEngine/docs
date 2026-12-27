@@ -1,5 +1,11 @@
 var NAVTREEINDEX7 =
 {
+"settings.html#rendering-settings":[2,2,0,4,2],
+"settings.html#script-compiler-related-settings":[2,2,0,3],
+"settings.html#scripting-settings":[2,2,0,4,3],
+"settings.html#vfs-related-settings":[2,2,0,4,5],
+"settings.html#video-related-settings":[2,2,0,0],
+"shaders.html":[2,15],
 "sprites_images_and_textures.html":[2,8],
 "statements.html":[2,0,2],
 "topics.html":[4],

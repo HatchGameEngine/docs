@@ -1,5 +1,11 @@
 var NAVTREEINDEX6 =
 {
+"group__hsl.html#gga6ca93caffa508f4eabf18585d3710d0fab9accb414c0fc59f2ac4d42f3f690582":[4,0,70,12],
+"group__hsl.html#gga6ca93caffa508f4eabf18585d3710d0fac14e6867a8aafb195f93eaf136049c22":[4,0,70,11],
+"group__hsl.html#gga6ca93caffa508f4eabf18585d3710d0fad6fce5eb7694d54c144008bb41856558":[4,0,70,9],
+"group__hsl.html#gga6ca93caffa508f4eabf18585d3710d0fae615d765899c1486d4f1f0ad0c5a9525":[4,0,70,2],
+"group__hsl.html#gga6ca93caffa508f4eabf18585d3710d0faf3a017dbcd11b5e9464555250a1f1e46":[4,0,70,8],
+"group__hsl.html#gga751ac63276b49c4797fbf7c96eec1bc8a3861c98c270ef72d0baf4b5499c93bd3":[4,0,77,1],
 "group__hsl.html#gga751ac63276b49c4797fbf7c96eec1bc8a7f57c2f6e1e10779f268d899cbe6e02d":[4,0,77,0],
 "group__hsl.html#gga76f1a21bfdea12be9408b5f30e126a3fa18773ae1e59e6b22a06b6981faad4ee5":[4,0,85,1],
 "group__hsl.html#gga76f1a21bfdea12be9408b5f30e126a3fac9c90947d736788d54b335cb6e3c5e83":[4,0,85,0],
@@ -243,11 +249,5 @@ var NAVTREEINDEX6 =
 "settings.html#keys-section":[2,2,0,2,0],
 "settings.html#list-of-accepted-keys":[2,2,0,2,1],
 "settings.html#miscellaneous-settings":[2,2,0,4,6],
-"settings.html#performance-measuring-settings":[2,2,0,4,4],
-"settings.html#rendering-settings":[2,2,0,4,2],
-"settings.html#script-compiler-related-settings":[2,2,0,3],
-"settings.html#scripting-settings":[2,2,0,4,3],
-"settings.html#vfs-related-settings":[2,2,0,4,5],
-"settings.html#video-related-settings":[2,2,0,0],
-"shaders.html":[2,15]
+"settings.html#performance-measuring-settings":[2,2,0,4,4]
 };

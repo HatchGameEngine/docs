@@ -1640,13 +1640,19 @@ var group__hsl =
     [ "NUM_INPUT_DEVICE_TYPES", "group__hsl.html#ga36a8919ddf4163db746ebe5d7668908c", null ],
     [ "NUM_KEYBOARD_KEYS", "group__hsl.html#ga89cfae673f87a2c8720e9dd868213bc8", null ],
     [ "Scene_ActiveCategory", "group__hsl.html#gaea773218b2e45f4ddd752bcf7b2ff98f", null ],
+    [ "Scene_CollisionMinimumDistance", "group__hsl.html#gabed4a22b6a374864914a3f4cd77e5a51", null ],
     [ "Scene_DebugMode", "group__hsl.html#gad9807e266a66ce4ac5415d32bd402daf", null ],
     [ "Scene_Filter", "group__hsl.html#gabb3851a9fcdec2579d23e21f60fd184f", null ],
+    [ "Scene_FloorAngleTolerance", "group__hsl.html#ga6a524e7cf4e22be53cb7310e095b663c", null ],
     [ "Scene_Frame", "group__hsl.html#ga1daec66fb7c4d92c996fa6874e8d29fa", null ],
+    [ "Scene_HighCollisionTolerance", "group__hsl.html#ga96ee5c8c6bb39fb7d485f3f220cd6f0d", null ],
     [ "Scene_ListPos", "group__hsl.html#ga6541b8ecbd892d97aa539df01d506d5c", null ],
+    [ "Scene_LowCollisionTolerance", "group__hsl.html#ga64800925e2273aaf555e3195c1e54be3", null ],
     [ "Scene_Milliseconds", "group__hsl.html#ga47ef7c0a9745d1fa26636e52cb74b6c2", null ],
     [ "Scene_Minutes", "group__hsl.html#gab0d484040f07b1af5c50f8512371baf8", null ],
+    [ "Scene_RoofAngleTolerance", "group__hsl.html#gadabec961283163816139502c58f4c680", null ],
     [ "Scene_Seconds", "group__hsl.html#ga00f6fcbefe9dd06c7e5d78d3939577da", null ],
     [ "Scene_TimeCounter", "group__hsl.html#gab1100ca14fd7e13fcef15bb9d6b34b19", null ],
-    [ "Scene_TimeEnabled", "group__hsl.html#ga35a396298af86c1b4c48deb10e25bd4a", null ]
+    [ "Scene_TimeEnabled", "group__hsl.html#ga35a396298af86c1b4c48deb10e25bd4a", null ],
+    [ "Scene_WallAngleTolerance", "group__hsl.html#gaab4411259d2d9362af70e6927ff47525", null ]
 ];
