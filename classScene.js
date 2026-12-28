@@ -73,6 +73,8 @@ var classScene =
     [ "GetTileWidth", "classScene.html#a99d323dff57bea2e8afa83eb5cb47ae2", null ],
     [ "GetType", "classScene.html#ada7aa7f489ad05d53dc36b812ade9f9e", null ],
     [ "GetWidth", "classScene.html#a4299cb61e650ea0fa7fb9f5ea37f54aa", null ],
+    [ "HasLayerProperty", "classScene.html#a0924dd96f855d979f2f1a07cb3eec72d", null ],
+    [ "HasProperty", "classScene.html#aa780e0fd43ba8df703de1b2bf890ab58", null ],
     [ "IsCurrentEntryValid", "classScene.html#abcabe8ddda2c332c708e4bb663851a11", null ],
     [ "IsPaused", "classScene.html#aba4cbd6b8002fec9d027bc5cc55d7e70", null ],
     [ "IsUsingFolder", "classScene.html#adfc49d0c19e3c03300a3547c292e8804", null ],

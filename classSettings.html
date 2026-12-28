@@ -141,6 +141,8 @@ void&#160;</td><td class="memItemRight"><b>Save</b> ()</td></tr>
 <tr class="memdesc:a0c7954db3015c3f0376cb597fd62e1c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if a section exists.  <br /></td></tr>
 <tr class="memitem:a23aafa879516cff7a296f228079a3e70" id="r_a23aafa879516cff7a296f228079a3e70"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a23aafa879516cff7a296f228079a3e70">GetSectionCount</a> ()</td></tr>
 <tr class="memdesc:a23aafa879516cff7a296f228079a3e70"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns how many sections exist in the settings.  <br /></td></tr>
+<tr class="memitem:a2a092e0c4001cefbc5e69ce77c879b2a" id="r_a2a092e0c4001cefbc5e69ce77c879b2a"><td class="memItemLeft">boolean&#160;</td><td class="memItemRight"><a class="el" href="#a2a092e0c4001cefbc5e69ce77c879b2a">HasProperty</a> (string section, string property)</td></tr>
+<tr class="memdesc:a2a092e0c4001cefbc5e69ce77c879b2a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if a property exists.  <br /></td></tr>
 <tr class="memitem:a869cb4b23c16b1df4bca764ba0239908" id="r_a869cb4b23c16b1df4bca764ba0239908"><td class="memItemLeft">boolean&#160;</td><td class="memItemRight"><a class="el" href="#a869cb4b23c16b1df4bca764ba0239908">PropertyExists</a> (string section, string property)</td></tr>
 <tr class="memdesc:a869cb4b23c16b1df4bca764ba0239908"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if a property exists.  <br /></td></tr>
 <tr class="memitem:aa6930e5554f6018b41f96e4244999a5b" id="r_aa6930e5554f6018b41f96e4244999a5b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa6930e5554f6018b41f96e4244999a5b">RemoveProperty</a> (string section, string property)</td></tr>
@@ -346,6 +348,37 @@ void&#160;</td><td class="memItemRight"><b>Save</b> ()</td></tr>
 
 </div>
 </div>
+<a id="a2a092e0c4001cefbc5e69ce77c879b2a" name="a2a092e0c4001cefbc5e69ce77c879b2a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2a092e0c4001cefbc5e69ce77c879b2a">&#9670;&#160;</a></span>HasProperty()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">boolean Settings.HasProperty </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>section</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>property</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Checks if a property exists. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">section</td><td>The section where the property resides. If this is <span class="tt">null</span>, the global section is used instead. </td></tr>
+    <tr><td class="paramname">property</td><td>The property name. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Returns whether the property exists. </dd></dl>
+
+</div>
+</div>
 <a id="abc07a33f561cd93bf9c46a2fbf3d3007" name="abc07a33f561cd93bf9c46a2fbf3d3007"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#abc07a33f561cd93bf9c46a2fbf3d3007">&#9670;&#160;</a></span>Load()</h2>
 
@@ -399,6 +432,7 @@ void&#160;</td><td class="memItemRight"><b>Save</b> ()</td></tr>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Returns whether the property exists. </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000015">Deprecated</a></b></dt><dd>Use <a class="el" href="#a2a092e0c4001cefbc5e69ce77c879b2a" title="Settings.HasProperty">Settings.HasProperty</a> instead. </dd></dl>
 
 </div>
 </div>

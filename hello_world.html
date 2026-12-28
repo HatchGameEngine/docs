@@ -534,7 +534,7 @@ Loading a scene file</h2>
 <p><img src="tutorial-10.png" alt="The scene with the Hatch logo on it, tinted red" class="inline"/></p>
 <h2 class="doxsection"><a class="anchor" id="entity-properties"></a>
 Entity properties</h2>
-<p>Entities spawned through scene files have <b>properties</b> that can be read from a script. The method <a class="el" href="classEntity.html#a4246f27bcd096415b011d9b94bceba52" title="Entity.PropertyExists">Entity.PropertyExists</a> checks if a given named property has been set on an entity, and <a class="el" href="classEntity.html#ae93cece4286dcb4f62fd11f1f9f707de" title="Entity.PropertyGet">Entity.PropertyGet</a> gets the value of the property. Hatch supports the following property types when loading a Tiled map:</p>
+<p>Entities spawned through scene files have <b>properties</b> that can be read from a script. The method <a class="el" href="classEntity.html#a24640a685746d0be2ffc9e828828b9a9" title="Entity.HasProperty">Entity.HasProperty</a> checks if a given named property has been set on an entity, and <a class="el" href="classEntity.html#a58a6d1e226a211a394acb330205a1754" title="Entity.GetProperty">Entity.GetProperty</a> gets the value of the property. Hatch supports the following property types when loading a Tiled map:</p>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">Tiled type  </th><th class="markdownTableHeadNone">HSL type  </th></tr>
@@ -560,8 +560,8 @@ Entity properties</h2>
 <div class="line">this.BlueColor = 0.0;</div>
 <div class="line">this.AlphaColor = 1.0;</div>
 </div><!-- fragment --><p>...with this code:</p>
-<div class="fragment"><div class="line"><span class="keywordflow">if</span> (this.PropertyExists(<span class="stringliteral">&quot;blendColor&quot;</span>)) {</div>
-<div class="line">    this.Color = this.PropertyGet(<span class="stringliteral">&quot;blendColor&quot;</span>);</div>
+<div class="fragment"><div class="line"><span class="keywordflow">if</span> (this.HasProperty(<span class="stringliteral">&quot;blendColor&quot;</span>)) {</div>
+<div class="line">    this.Color = this.GetProperty(<span class="stringliteral">&quot;blendColor&quot;</span>);</div>
 <div class="line">}</div>
 <div class="line"><span class="keywordflow">else</span> {</div>
 <div class="line">    this.Color = 0xFFFFFF;</div>

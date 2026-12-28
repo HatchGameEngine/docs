@@ -131,6 +131,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aa6ff73ef2fb2bfb47fd66c587b857129" id="r_aa6ff73ef2fb2bfb47fd66c587b857129"><td class="memItemLeft"><a id="aa6ff73ef2fb2bfb47fd66c587b857129" name="aa6ff73ef2fb2bfb47fd66c587b857129"></a>
 void&#160;</td><td class="memItemRight"><b>Restart</b> ()</td></tr>
 <tr class="memdesc:aa6ff73ef2fb2bfb47fd66c587b857129"><td class="mdescLeft">&#160;</td><td class="mdescRight">Restarts the active scene. <br /></td></tr>
+<tr class="memitem:aa780e0fd43ba8df703de1b2bf890ab58" id="r_aa780e0fd43ba8df703de1b2bf890ab58"><td class="memItemLeft">boolean&#160;</td><td class="memItemRight"><a class="el" href="#aa780e0fd43ba8df703de1b2bf890ab58">HasProperty</a> (string property)</td></tr>
+<tr class="memdesc:aa780e0fd43ba8df703de1b2bf890ab58"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if a property exists.  <br /></td></tr>
 <tr class="memitem:af009e5a1920f5d26c65b8f7234d2cc78" id="r_af009e5a1920f5d26c65b8f7234d2cc78"><td class="memItemLeft">boolean&#160;</td><td class="memItemRight"><a class="el" href="#af009e5a1920f5d26c65b8f7234d2cc78">PropertyExists</a> (string property)</td></tr>
 <tr class="memdesc:af009e5a1920f5d26c65b8f7234d2cc78"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if a property exists.  <br /></td></tr>
 <tr class="memitem:a765fe8c855b394f63f90d51ab7dcf9ba" id="r_a765fe8c855b394f63f90d51ab7dcf9ba"><td class="memItemLeft">value&#160;</td><td class="memItemRight"><a class="el" href="#a765fe8c855b394f63f90d51ab7dcf9ba">GetProperty</a> (string property)</td></tr>
@@ -163,6 +165,8 @@ void&#160;</td><td class="memItemRight"><b>Restart</b> ()</td></tr>
 <tr class="memdesc:a615f8a9c236d3e037579027c00b8c804"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the tile deform offset above the Deform Split Line of the specified layer.  <br /></td></tr>
 <tr class="memitem:ac6b37288035bd766d20a3f7f3194fa3f" id="r_ac6b37288035bd766d20a3f7f3194fa3f"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#ac6b37288035bd766d20a3f7f3194fa3f">GetLayerDeformOffsetB</a> (integer layerIndex)</td></tr>
 <tr class="memdesc:ac6b37288035bd766d20a3f7f3194fa3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the tile deform offset below the Deform Split Line of the specified layer.  <br /></td></tr>
+<tr class="memitem:a0924dd96f855d979f2f1a07cb3eec72d" id="r_a0924dd96f855d979f2f1a07cb3eec72d"><td class="memItemLeft">boolean&#160;</td><td class="memItemRight"><a class="el" href="#a0924dd96f855d979f2f1a07cb3eec72d">HasLayerProperty</a> (integer layerIndex, string property)</td></tr>
+<tr class="memdesc:a0924dd96f855d979f2f1a07cb3eec72d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if a property exists in the specified layer.  <br /></td></tr>
 <tr class="memitem:a198110226b9a6f2188a6d97b6b889052" id="r_a198110226b9a6f2188a6d97b6b889052"><td class="memItemLeft">boolean&#160;</td><td class="memItemRight"><a class="el" href="#a198110226b9a6f2188a6d97b6b889052">LayerPropertyExists</a> (integer layerIndex, string property)</td></tr>
 <tr class="memdesc:a198110226b9a6f2188a6d97b6b889052"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if a property exists in the specified layer.  <br /></td></tr>
 <tr class="memitem:ad61ec41c147504bab1b2849ccd6096dd" id="r_ad61ec41c147504bab1b2849ccd6096dd"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#ad61ec41c147504bab1b2849ccd6096dd">GetName</a> ()</td></tr>
@@ -984,7 +988,7 @@ void&#160;</td><td class="memItemRight"><b>SetLayerSetParallaxLinesEnd</b> ()</t
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Returns a boolean value. </dd></dl>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000008">Deprecated</a></b></dt><dd></dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000011">Deprecated</a></b></dt><dd></dd></dl>
 
 </div>
 </div>
@@ -2260,6 +2264,63 @@ void&#160;</td><td class="memItemRight"><b>SetLayerSetParallaxLinesEnd</b> ()</t
 
 </div>
 </div>
+<a id="a0924dd96f855d979f2f1a07cb3eec72d" name="a0924dd96f855d979f2f1a07cb3eec72d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0924dd96f855d979f2f1a07cb3eec72d">&#9670;&#160;</a></span>HasLayerProperty()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">boolean Scene.HasLayerProperty </td>
+          <td>(</td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>layerIndex</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>property</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Checks if a property exists in the specified layer. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">layerIndex</td><td>Index of layer. </td></tr>
+    <tr><td class="paramname">property</td><td>Name of property to check. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Returns a boolean value. </dd></dl>
+
+</div>
+</div>
+<a id="aa780e0fd43ba8df703de1b2bf890ab58" name="aa780e0fd43ba8df703de1b2bf890ab58"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa780e0fd43ba8df703de1b2bf890ab58">&#9670;&#160;</a></span>HasProperty()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">boolean Scene.HasProperty </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>property</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Checks if a property exists. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">property</td><td>Name of property to check. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Returns a boolean value. </dd></dl>
+
+</div>
+</div>
 <a id="abcabe8ddda2c332c708e4bb663851a11" name="abcabe8ddda2c332c708e4bb663851a11"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#abcabe8ddda2c332c708e4bb663851a11">&#9670;&#160;</a></span>IsCurrentEntryValid()</h2>
 
@@ -2380,6 +2441,7 @@ void&#160;</td><td class="memItemRight"><b>SetLayerSetParallaxLinesEnd</b> ()</t
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Returns a boolean value. </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000012">Deprecated</a></b></dt><dd>Use <a class="el" href="#a0924dd96f855d979f2f1a07cb3eec72d" title="Scene.HasLayerProperty">Scene.HasLayerProperty</a> instead. </dd></dl>
 
 </div>
 </div>
@@ -2491,6 +2553,7 @@ void&#160;</td><td class="memItemRight"><b>SetLayerSetParallaxLinesEnd</b> ()</t
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Returns a boolean value. </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000010">Deprecated</a></b></dt><dd>Use <a class="el" href="#aa780e0fd43ba8df703de1b2bf890ab58" title="Scene.HasProperty">Scene.HasProperty</a> instead. </dd></dl>
 
 </div>
 </div>
@@ -2516,7 +2579,7 @@ void&#160;</td><td class="memItemRight"><b>SetLayerSetParallaxLinesEnd</b> ()</t
   </table>
   </dd>
 </dl>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000009">Deprecated</a></b></dt><dd></dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000013">Deprecated</a></b></dt><dd></dd></dl>
 
 </div>
 </div>
@@ -3081,7 +3144,7 @@ void&#160;</td><td class="memItemRight"><b>SetLayerSetParallaxLinesEnd</b> ()</t
   </table>
   </dd>
 </dl>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000010">Deprecated</a></b></dt><dd>Use <a class="el" href="#a9276cee453b1711d27c570d710abde18" title="Scene.SetLayerVerticalParallaxFactor">Scene.SetLayerVerticalParallaxFactor</a> and <a class="el" href="#ad4155a5c7b808f9fde9bbbdf2d2b9708" title="Scene.SetLayerVerticalConstantScroll">Scene.SetLayerVerticalConstantScroll</a> instead. </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000014">Deprecated</a></b></dt><dd>Use <a class="el" href="#a9276cee453b1711d27c570d710abde18" title="Scene.SetLayerVerticalParallaxFactor">Scene.SetLayerVerticalParallaxFactor</a> and <a class="el" href="#ad4155a5c7b808f9fde9bbbdf2d2b9708" title="Scene.SetLayerVerticalConstantScroll">Scene.SetLayerVerticalConstantScroll</a> instead. </dd></dl>
 
 </div>
 </div>

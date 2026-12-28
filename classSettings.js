@@ -7,6 +7,7 @@ var classSettings =
     [ "GetPropertyCount", "classSettings.html#ada9f12a7ccf7ee478a8cf18e4769435f", null ],
     [ "GetSectionCount", "classSettings.html#a23aafa879516cff7a296f228079a3e70", null ],
     [ "GetString", "classSettings.html#a0853422808d8a3174c0a8701f391836a", null ],
+    [ "HasProperty", "classSettings.html#a2a092e0c4001cefbc5e69ce77c879b2a", null ],
     [ "Load", "classSettings.html#abc07a33f561cd93bf9c46a2fbf3d3007", null ],
     [ "PropertyExists", "classSettings.html#a869cb4b23c16b1df4bca764ba0239908", null ],
     [ "RemoveProperty", "classSettings.html#aa6930e5554f6018b41f96e4244999a5b", null ],

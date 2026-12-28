@@ -148,8 +148,12 @@ void&#160;</td><td class="memItemRight"><b>ApplyMotion</b> ()</td></tr>
 <tr class="memdesc:a15b91b25ac461c105475792466144a13"><td class="mdescLeft">&#160;</td><td class="mdescRight">Does solid collision with another entity.  <br /></td></tr>
 <tr class="memitem:af672ef1771fab9acbf5b0ceadc80c449" id="r_af672ef1771fab9acbf5b0ceadc80c449"><td class="memItemLeft">boolean&#160;</td><td class="memItemRight"><a class="el" href="#af672ef1771fab9acbf5b0ceadc80c449">TopSolidCollideWithObject</a> (<a class="el" href="classEntity.html">Entity</a> other)</td></tr>
 <tr class="memdesc:af672ef1771fab9acbf5b0ceadc80c449"><td class="mdescLeft">&#160;</td><td class="mdescRight">Does solid collision with another entity's top.  <br /></td></tr>
+<tr class="memitem:a24640a685746d0be2ffc9e828828b9a9" id="r_a24640a685746d0be2ffc9e828828b9a9"><td class="memItemLeft">boolean&#160;</td><td class="memItemRight"><a class="el" href="#a24640a685746d0be2ffc9e828828b9a9">HasProperty</a> (string property)</td></tr>
+<tr class="memdesc:a24640a685746d0be2ffc9e828828b9a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if a property exists in the entity.  <br /></td></tr>
 <tr class="memitem:a4246f27bcd096415b011d9b94bceba52" id="r_a4246f27bcd096415b011d9b94bceba52"><td class="memItemLeft">boolean&#160;</td><td class="memItemRight"><a class="el" href="#a4246f27bcd096415b011d9b94bceba52">PropertyExists</a> (string property)</td></tr>
 <tr class="memdesc:a4246f27bcd096415b011d9b94bceba52"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if a property exists in the entity.  <br /></td></tr>
+<tr class="memitem:a58a6d1e226a211a394acb330205a1754" id="r_a58a6d1e226a211a394acb330205a1754"><td class="memItemLeft">value&#160;</td><td class="memItemRight"><a class="el" href="#a58a6d1e226a211a394acb330205a1754">GetProperty</a> (string property)</td></tr>
+<tr class="memdesc:a58a6d1e226a211a394acb330205a1754"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets a property from the entity.  <br /></td></tr>
 <tr class="memitem:ae93cece4286dcb4f62fd11f1f9f707de" id="r_ae93cece4286dcb4f62fd11f1f9f707de"><td class="memItemLeft">value&#160;</td><td class="memItemRight"><a class="el" href="#ae93cece4286dcb4f62fd11f1f9f707de">PropertyGet</a> (string property)</td></tr>
 <tr class="memdesc:ae93cece4286dcb4f62fd11f1f9f707de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets a property from the entity.  <br /></td></tr>
 <tr class="memitem:a1680cf219e680a9d282a7527043756cb" id="r_a1680cf219e680a9d282a7527043756cb"><td class="memItemLeft">array&#160;</td><td class="memItemRight"><a class="el" href="#a1680cf219e680a9d282a7527043756cb">GetPropertyNames</a> ()</td></tr>
@@ -615,6 +619,32 @@ boolean&#160;</td><td class="memItemRight"><b>Interactable</b> = true</td></tr>
 
 </div>
 </div>
+<a id="a58a6d1e226a211a394acb330205a1754" name="a58a6d1e226a211a394acb330205a1754"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a58a6d1e226a211a394acb330205a1754">&#9670;&#160;</a></span>GetProperty()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">value Entity.GetProperty </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>property</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets a property from the entity. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">property</td><td>The property name. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Returns the property, if it exists, or <span class="tt">null</span> if the property does not exist. </dd></dl>
+
+</div>
+</div>
 <a id="a1680cf219e680a9d282a7527043756cb" name="a1680cf219e680a9d282a7527043756cb"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1680cf219e680a9d282a7527043756cb">&#9670;&#160;</a></span>GetPropertyNames()</h2>
 
@@ -652,6 +682,32 @@ boolean&#160;</td><td class="memItemRight"><b>Interactable</b> = true</td></tr>
 
 <p>Gets the update priority of the entity. </p>
 <dl class="section return"><dt>Returns</dt><dd>Returns an integer value. </dd></dl>
+
+</div>
+</div>
+<a id="a24640a685746d0be2ffc9e828828b9a9" name="a24640a685746d0be2ffc9e828828b9a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a24640a685746d0be2ffc9e828828b9a9">&#9670;&#160;</a></span>HasProperty()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">boolean Entity.HasProperty </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>property</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Checks if a property exists in the entity. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">property</td><td>The property name. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Returns whether the property exists. </dd></dl>
 
 </div>
 </div>
@@ -871,6 +927,7 @@ boolean&#160;</td><td class="memItemRight"><b>Interactable</b> = true</td></tr>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Returns whether the property exists. </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000004">Deprecated</a></b></dt><dd>Use <a class="el" href="#a24640a685746d0be2ffc9e828828b9a9" title="Entity.HasProperty">Entity.HasProperty</a> instead. </dd></dl>
 
 </div>
 </div>
@@ -897,6 +954,7 @@ boolean&#160;</td><td class="memItemRight"><b>Interactable</b> = true</td></tr>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Returns the property, if it exists, or <span class="tt">null</span> if the property does not exist. </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000005">Deprecated</a></b></dt><dd>Use <a class="el" href="#a58a6d1e226a211a394acb330205a1754" title="Entity.GetProperty">Entity.GetProperty</a> instead. </dd></dl>
 
 </div>
 </div>
@@ -1270,7 +1328,7 @@ boolean&#160;</td><td class="memItemRight"><b>Interactable</b> = true</td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000004">Deprecated</a></b></dt><dd>See <a class="el" href="#a8793c498a7da690b655385ed0e60fd06" title="Entity.Persistence">Entity.Persistence</a> instead. </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000006">Deprecated</a></b></dt><dd>See <a class="el" href="#a8793c498a7da690b655385ed0e60fd06" title="Entity.Persistence">Entity.Persistence</a> instead. </dd></dl>
 
 </div>
 </div>
