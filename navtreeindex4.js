@@ -1,5 +1,6 @@
 var NAVTREEINDEX4 =
 {
+"classSound.html#ac324af0a58d11906c909709415a8fc98":[4,0,44,12],
 "classSound.html#ac3f52f179412804bd48cf79d07e50e3d":[4,0,44,1],
 "classSound.html#ad7ecedc0b234468e6771618b4ef4b62e":[4,0,44,15],
 "classSound.html#adc8d225771b39e3f3d90fd27aa627846":[4,0,44,17],
@@ -248,6 +249,5 @@ var NAVTREEINDEX4 =
 "functions_func_u.html":[6,2,1,17],
 "functions_func_v.html":[6,2,1,18],
 "functions_func_w.html":[6,2,1,19],
-"functions_g.html":[6,2,0,6],
-"functions_h.html":[6,2,0,7]
+"functions_g.html":[6,2,0,6]
 };

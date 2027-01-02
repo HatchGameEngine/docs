@@ -63,6 +63,7 @@ var group__hsl =
     ] ],
     [ "Application", "classApplication.html", [
       [ "ChangeGame", "classApplication.html#a86990e86ba999635ccf4af5474d8d758", null ],
+      [ "EnableEngineMenu", "classApplication.html#a3d2c1114a47d891f2aa1ab1da5e764f2", null ],
       [ "Error", "classApplication.html#a27007a4654e592832fbc44aeda6c9f0e", null ],
       [ "GetCommandLineArguments", "classApplication.html#ab090f327fc4fde0cad46d203f7b7ea87", null ],
       [ "GetCursorVisible", "classApplication.html#aee0a1f82de572fc51651f1d1392114c3", null ],

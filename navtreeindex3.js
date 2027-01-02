@@ -1,5 +1,6 @@
 var NAVTREEINDEX3 =
 {
+"classRSDK_1_1Matrix.html#aa09aa7ad3645cc85b3ab734455ec2460":[6,0,1,1,4],
 "classRSDK_1_1Matrix.html#aaacad8fd4b58dc91fa79ebe367990971":[5,0,1,1,8],
 "classRSDK_1_1Matrix.html#aaacad8fd4b58dc91fa79ebe367990971":[6,0,1,1,8],
 "classRSDK_1_1Matrix.html#ae738694a18860264fafd931c246e1c06":[5,0,1,1,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX3 =
 "classSound.html#a8e92d2e6a092609abe7e689e7445c9cd":[4,0,44,3],
 "classSound.html#a9699fd8bf32fa931b42556ce70f6f667":[4,0,44,5],
 "classSound.html#aa476d80885548b669590543ada34bbb4":[4,0,44,2],
-"classSound.html#aa9cfec778861c90c4d506d55eaec6a62":[4,0,44,0],
-"classSound.html#ac324af0a58d11906c909709415a8fc98":[4,0,44,12]
+"classSound.html#aa9cfec778861c90c4d506d55eaec6a62":[4,0,44,0]
 };
