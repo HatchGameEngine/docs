@@ -4,6 +4,7 @@ var classSound =
     [ "GetFreeChannel", "classSound.html#ac3f52f179412804bd48cf79d07e50e3d", null ],
     [ "GetLoopPoint", "classSound.html#aa476d80885548b669590543ada34bbb4", null ],
     [ "IsChannelFree", "classSound.html#a8e92d2e6a092609abe7e689e7445c9cd", null ],
+    [ "IsChannelPlaying", "classSound.html#af5be911e76387afbb709932362ae0192", null ],
     [ "IsPlaying", "classSound.html#a151eda3a06f823ebb3bc9468d74a3bc0", null ],
     [ "Pause", "classSound.html#a9699fd8bf32fa931b42556ce70f6f667", null ],
     [ "PauseAll", "classSound.html#a885b09b25f9016a0392f4838db1ad527", null ],

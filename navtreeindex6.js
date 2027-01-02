@@ -1,5 +1,6 @@
 var NAVTREEINDEX6 =
 {
+"group__hsl.html#gga6ca93caffa508f4eabf18585d3710d0fa75baae8239344fd0b0530bf696f6ff5f":[4,0,69,0],
 "group__hsl.html#gga6ca93caffa508f4eabf18585d3710d0fa898bf960bce66ee1a0aa087186a1a5ca":[4,0,69,14],
 "group__hsl.html#gga6ca93caffa508f4eabf18585d3710d0fa990b05d2c0ed00becd5dcabdb5fdd2f4":[4,0,69,10],
 "group__hsl.html#gga6ca93caffa508f4eabf18585d3710d0fab279ea3d83858f1ba499e303f486be0b":[4,0,69,13],
@@ -248,6 +249,5 @@ var NAVTREEINDEX6 =
 "settings.html#display-section":[2,2,0,0,0],
 "settings.html#general-settings":[2,2,0,4,1],
 "settings.html#graphics-section":[2,2,0,0,1],
-"settings.html#input-related-settings":[2,2,0,2],
-"settings.html#keys-section":[2,2,0,2,0]
+"settings.html#input-related-settings":[2,2,0,2]
 };

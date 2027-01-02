@@ -143,6 +143,8 @@ void&#160;</td><td class="memItemRight"><b>ResumeAll</b> ()</td></tr>
 <tr class="memdesc:ac3f52f179412804bd48cf79d07e50e3d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the first channel index that is not currently playing any sound.  <br /></td></tr>
 <tr class="memitem:a8e92d2e6a092609abe7e689e7445c9cd" id="r_a8e92d2e6a092609abe7e689e7445c9cd"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8e92d2e6a092609abe7e689e7445c9cd">IsChannelFree</a> (integer sound)</td></tr>
 <tr class="memdesc:a8e92d2e6a092609abe7e689e7445c9cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether a channel is currently playing any sound.  <br /></td></tr>
+<tr class="memitem:af5be911e76387afbb709932362ae0192" id="r_af5be911e76387afbb709932362ae0192"><td class="memItemLeft">boolean&#160;</td><td class="memItemRight"><a class="el" href="#af5be911e76387afbb709932362ae0192">IsChannelPlaying</a> (integer channel, integer sound)</td></tr>
+<tr class="memdesc:af5be911e76387afbb709932362ae0192"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether a channel is currently playing a specific sound. Unlike <a class="el" href="#a8e92d2e6a092609abe7e689e7445c9cd" title="Sound.IsChannelFree">Sound.IsChannelFree</a>, this is false once the channel has been reused for a different sound.  <br /></td></tr>
 <tr class="memitem:aa476d80885548b669590543ada34bbb4" id="r_aa476d80885548b669590543ada34bbb4"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#aa476d80885548b669590543ada34bbb4">GetLoopPoint</a> (integer sound)</td></tr>
 <tr class="memdesc:aa476d80885548b669590543ada34bbb4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the loop point of a sound index, if it has one.  <br /></td></tr>
 <tr class="memitem:a7a92e3f97b49c835dcd9051bf06886c8" id="r_a7a92e3f97b49c835dcd9051bf06886c8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7a92e3f97b49c835dcd9051bf06886c8">SetLoopPoint</a> (integer sound, integer loopPoint)</td></tr>
@@ -261,6 +263,37 @@ void&#160;</td><td class="memItemRight"><b>ResumeAll</b> ()</td></tr>
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="af5be911e76387afbb709932362ae0192" name="af5be911e76387afbb709932362ae0192"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af5be911e76387afbb709932362ae0192">&#9670;&#160;</a></span>IsChannelPlaying()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">boolean Sound.IsChannelPlaying </td>
+          <td>(</td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>channel</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>sound</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Checks whether a channel is currently playing a specific sound. Unlike <a class="el" href="#a8e92d2e6a092609abe7e689e7445c9cd" title="Sound.IsChannelFree">Sound.IsChannelFree</a>, this is false once the channel has been reused for a different sound. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">channel</td><td>The channel index. </td></tr>
+    <tr><td class="paramname">sound</td><td>The sound index. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Returns a boolean value. </dd></dl>
 
 </div>
 </div>
