@@ -36,7 +36,7 @@ var searchData=
   ['point_33',['Point',['../classTileCollision.html#a96fee3501135f920e8d8b416c2230f0e',1,'TileCollision']]],
   ['pointextended_34',['PointExtended',['../classTileCollision.html#ac263c6b81ebe5f4ae42033577b76af4a',1,'TileCollision']]],
   ['pop_35',['Pop',['../classArray.html#a409dcab1b6c4ad8e59f639a32a375ab0',1,'Array.Pop()'],['../arrays.html#push--pop',1,'Push &amp;amp; Pop']]],
-  ['posearmature_36',['PoseArmature',['../classModel.html#a94e5c950c16386f2f008e0e682b51901',1,'Model']]],
+  ['posearmature_36',['PoseArmature',['../classModel.html#ab6962a6114a73863aec0000eec589647',1,'Model']]],
   ['position_37',['Position',['../classStream.html#a100ce127fa57e273869e1e9102bd4e8e',1,'Stream']]],
   ['pow_38',['Pow',['../classMath.html#aec4f9a536912ea3a16a3a190d05d396e',1,'Math']]],
   ['prevanimation_39',['PrevAnimation',['../classAnimator.html#ac06acbee40b077bfb8210d3b2c377fb4',1,'Animator.PrevAnimation'],['../classEntity.html#ae566639251b9527637a2126ced6408ee',1,'Entity.PrevAnimation']]],

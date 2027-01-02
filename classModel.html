@@ -132,8 +132,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a7f659bece63b8277000c19ce268ee5ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets a material from a model.  <br /></td></tr>
 <tr class="memitem:a5a74dd29d505c1d96b330c6546bd7b90" id="r_a5a74dd29d505c1d96b330c6546bd7b90"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a5a74dd29d505c1d96b330c6546bd7b90">CreateArmature</a> (integer model)</td></tr>
 <tr class="memdesc:a5a74dd29d505c1d96b330c6546bd7b90"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates an armature from the model.  <br /></td></tr>
-<tr class="memitem:a94e5c950c16386f2f008e0e682b51901" id="r_a94e5c950c16386f2f008e0e682b51901"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a94e5c950c16386f2f008e0e682b51901">PoseArmature</a> (integer model, integer armature, integer animation, decimal frame)</td></tr>
-<tr class="memdesc:a94e5c950c16386f2f008e0e682b51901"><td class="mdescLeft">&#160;</td><td class="mdescRight">Poses an armature.  <br /></td></tr>
+<tr class="memitem:ab6962a6114a73863aec0000eec589647" id="r_ab6962a6114a73863aec0000eec589647"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab6962a6114a73863aec0000eec589647">PoseArmature</a> (integer model, integer armature, integer animation, decimal frame, integer animationB, decimal frameB, decimal blend)</td></tr>
+<tr class="memdesc:ab6962a6114a73863aec0000eec589647"><td class="mdescLeft">&#160;</td><td class="mdescRight">Poses an armature.  <br /></td></tr>
 <tr class="memitem:aeb17f566953518eb0e72a1c37e0fc841" id="r_aeb17f566953518eb0e72a1c37e0fc841"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aeb17f566953518eb0e72a1c37e0fc841">ResetArmature</a> (integer model, integer armature)</td></tr>
 <tr class="memdesc:aeb17f566953518eb0e72a1c37e0fc841"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resets an armature to its default pose.  <br /></td></tr>
 <tr class="memitem:a1622fd40bb41acc65b3546b38424f005" id="r_a1622fd40bb41acc65b3546b38424f005"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1622fd40bb41acc65b3546b38424f005">DeleteArmature</a> (integer model, integer armature)</td></tr>
@@ -511,8 +511,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a94e5c950c16386f2f008e0e682b51901" name="a94e5c950c16386f2f008e0e682b51901"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a94e5c950c16386f2f008e0e682b51901">&#9670;&#160;</a></span>PoseArmature()</h2>
+<a id="ab6962a6114a73863aec0000eec589647" name="ab6962a6114a73863aec0000eec589647"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab6962a6114a73863aec0000eec589647">&#9670;&#160;</a></span>PoseArmature()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -535,7 +535,22 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">decimal</td>          <td class="paramname"><span class="paramname"><em>frame</em></span>&#160;)</td>
+          <td class="paramtype">decimal</td>          <td class="paramname"><span class="paramname"><em>frame</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>animationB</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">decimal</td>          <td class="paramname"><span class="paramname"><em>frameB</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">decimal</td>          <td class="paramname"><span class="paramname"><em>blend</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -547,6 +562,9 @@ Public Member Functions</h2></td></tr>
     <tr><td class="paramname">armature</td><td>The armature index to pose. </td></tr>
     <tr><td class="paramname">animation</td><td>Animation to pose the armature. </td></tr>
     <tr><td class="paramname">frame</td><td>Frame to pose the armature. </td></tr>
+    <tr><td class="paramname">animationB</td><td>A second animation to blend the pose towards. </td></tr>
+    <tr><td class="paramname">frameB</td><td>Frame of the second animation. </td></tr>
+    <tr><td class="paramname">blend</td><td>How far to blend towards the second animation, from 0.0 (only the first) to 1.0 (only the second). </td></tr>
   </table>
   </dd>
 </dl>

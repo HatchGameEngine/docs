@@ -13,6 +13,6 @@ var classModel =
     [ "GetVertexCount", "classModel.html#a667cfe35a9d739319e8038d509af791d", null ],
     [ "HasBones", "classModel.html#a526375fc9f0c97d8ada4ab065b214e12", null ],
     [ "HasMaterials", "classModel.html#a06f6b039ab3132e5886e654f103ecae2", null ],
-    [ "PoseArmature", "classModel.html#a94e5c950c16386f2f008e0e682b51901", null ],
+    [ "PoseArmature", "classModel.html#ab6962a6114a73863aec0000eec589647", null ],
     [ "ResetArmature", "classModel.html#aeb17f566953518eb0e72a1c37e0fc841", null ]
 ];
