@@ -1,19 +1,19 @@
 var classString =
 [
-    [ "CharAt", "classString.html#a5ab35ea48eacd2a69a2147efcd074314", null ],
-    [ "CodepointAt", "classString.html#acc01e337f310f5fac13a8c4ea1e0f71c", null ],
+    [ "CharAt", "classString.html#a74416b1a7ac2f77202007b5786174dc9", null ],
+    [ "CodepointAt", "classString.html#a80eb85eee571fb163d111630ec03b936", null ],
     [ "Compare", "classString.html#a78a220cb3f1314ee26406c5ce7eee2e8", null ],
-    [ "Contains", "classString.html#a4f1d5c99207a355121904672908f30e6", null ],
-    [ "Format", "classString.html#acc421363d69d3eed6be45110af36aae5", null ],
+    [ "Contains", "classString.html#a4133111315c4aef31a48550939a6baa6", null ],
+    [ "Format", "classString.html#a6e0c7b598e24dd1b5e7519c730ed7b23", null ],
     [ "FromCodepoints", "classString.html#aaefa772f11897c16d32464f91d6343ee", null ],
-    [ "GetCodepoints", "classString.html#a4efdf5020ba0e918b9bbae5e216a4c88", null ],
-    [ "IndexOf", "classString.html#a0ec54297e2504ba1dfa28be0fdcaef30", null ],
-    [ "LastIndexOf", "classString.html#a8f70c52f5eb00e40446aafea369f97df", null ],
-    [ "Length", "classString.html#a057ceff4b461d9a65b3f501cb0457e26", null ],
-    [ "ParseDecimal", "classString.html#a1fc755c2a1fa0508a94f9a6897fc360d", null ],
-    [ "ParseInteger", "classString.html#a444d51afbeb528a9920df0a29153fd6a", null ],
-    [ "Split", "classString.html#a9099fdf593100e0e4850ec38b9dbd1e5", null ],
-    [ "Substring", "classString.html#a0cebf41064c7bc0522604dafcb9ea59f", null ],
-    [ "ToLowerCase", "classString.html#ab17215dc6d3ea5f295969dac478629be", null ],
-    [ "ToUpperCase", "classString.html#ae7d932cae322ec26ff1ef3f9f0d3e09d", null ]
+    [ "GetCodepoints", "classString.html#a610978309307d7d82b49e093e433de15", null ],
+    [ "IndexOf", "classString.html#aae3fd9d0f759f30b4d241b0ceaca3b5b", null ],
+    [ "LastIndexOf", "classString.html#abfedb14df69a915696a5195910fdd4c1", null ],
+    [ "Length", "classString.html#a8ad9f6aabac5e4f889df732a34630e37", null ],
+    [ "ParseDecimal", "classString.html#a2f5c9404d30e32f63f764b7afc444ae9", null ],
+    [ "ParseInteger", "classString.html#ad61d67f25dbf27c3ec8ba633b6c29a77", null ],
+    [ "Split", "classString.html#a538b1f571aa4e7496663668f8406f627", null ],
+    [ "Substring", "classString.html#a79ef9329ff536e2f1357edcd1192c135", null ],
+    [ "ToLowerCase", "classString.html#a62e3b87be66bacb302d3537ea7a08e16", null ],
+    [ "ToUpperCase", "classString.html#a302261dd22035df62b9f65a2224faca0", null ]
 ];

@@ -1,9 +1,5 @@
 var NAVTREEINDEX7 =
 {
-"settings.html#graphics-section":[2,2,0,0,1],
-"settings.html#input-related-settings":[2,2,0,2],
-"settings.html#keys-section":[2,2,0,2,0],
-"settings.html#list-of-accepted-keys":[2,2,0,2,1],
 "settings.html#miscellaneous-settings":[2,2,0,4,6],
 "settings.html#performance-measuring-settings":[2,2,0,4,4],
 "settings.html#rendering-settings":[2,2,0,4,2],

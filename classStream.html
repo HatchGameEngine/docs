@@ -108,113 +108,89 @@ $(function(){initNavTree('classStream.html','','classStream-members'); });
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a95c84abd59d99c54953fb76b5f3304b5" id="r_a95c84abd59d99c54953fb76b5f3304b5"><td class="memItemLeft">stream&#160;</td><td class="memItemRight"><a class="el" href="#a95c84abd59d99c54953fb76b5f3304b5">FromResource</a> (string filename)</td></tr>
-<tr class="memdesc:a95c84abd59d99c54953fb76b5f3304b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens a stream from a resource.  <br /></td></tr>
-<tr class="memitem:a6a5dd5858017ec024b6ae9e70306f5c3" id="r_a6a5dd5858017ec024b6ae9e70306f5c3"><td class="memItemLeft">stream&#160;</td><td class="memItemRight"><a class="el" href="#a6a5dd5858017ec024b6ae9e70306f5c3">FromFile</a> (string filename, <a class="el" href="group__hsl.html#ga131b9e87f58c8827aeb5e9a7bf6a26b6">FileStream</a> mode)</td></tr>
-<tr class="memdesc:a6a5dd5858017ec024b6ae9e70306f5c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens a stream from a file.  <br /></td></tr>
-<tr class="memitem:a78d6b84f14e6ed9ac30c647848dd6c70" id="r_a78d6b84f14e6ed9ac30c647848dd6c70"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a78d6b84f14e6ed9ac30c647848dd6c70">Close</a> (stream stream)</td></tr>
-<tr class="memdesc:a78d6b84f14e6ed9ac30c647848dd6c70"><td class="mdescLeft">&#160;</td><td class="mdescRight">Closes a stream.  <br /></td></tr>
-<tr class="memitem:a38da244b72be16ae36842cd4bcb3e783" id="r_a38da244b72be16ae36842cd4bcb3e783"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a38da244b72be16ae36842cd4bcb3e783">Seek</a> (stream stream, integer offset)</td></tr>
-<tr class="memdesc:a38da244b72be16ae36842cd4bcb3e783"><td class="mdescLeft">&#160;</td><td class="mdescRight">Seeks a stream, relative to the start of the stream.  <br /></td></tr>
-<tr class="memitem:a06d4c10ddee744b6e155a321c0d7758a" id="r_a06d4c10ddee744b6e155a321c0d7758a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a06d4c10ddee744b6e155a321c0d7758a">SeekEnd</a> (stream stream, integer offset)</td></tr>
-<tr class="memdesc:a06d4c10ddee744b6e155a321c0d7758a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Seeks a stream, relative to the end.  <br /></td></tr>
-<tr class="memitem:ac2609052608441ebb0e3dbf8dd16bdbf" id="r_ac2609052608441ebb0e3dbf8dd16bdbf"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac2609052608441ebb0e3dbf8dd16bdbf">Skip</a> (stream stream, integer offset)</td></tr>
-<tr class="memdesc:ac2609052608441ebb0e3dbf8dd16bdbf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Seeks a stream, relative to the current position.  <br /></td></tr>
-<tr class="memitem:ab9f469bededc22fdeb65b00b9fb24af9" id="r_ab9f469bededc22fdeb65b00b9fb24af9"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#ab9f469bededc22fdeb65b00b9fb24af9">Position</a> (stream stream)</td></tr>
-<tr class="memdesc:ab9f469bededc22fdeb65b00b9fb24af9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the current position of the stream.  <br /></td></tr>
-<tr class="memitem:a8bcf91d477ee502a2f5b23b823432cb2" id="r_a8bcf91d477ee502a2f5b23b823432cb2"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a8bcf91d477ee502a2f5b23b823432cb2">Length</a> (stream stream)</td></tr>
-<tr class="memdesc:a8bcf91d477ee502a2f5b23b823432cb2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the length of the stream.  <br /></td></tr>
-<tr class="memitem:ab538cae4ffe72b707abe3227a9b26de2" id="r_ab538cae4ffe72b707abe3227a9b26de2"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#ab538cae4ffe72b707abe3227a9b26de2">ReadByte</a> (stream stream)</td></tr>
-<tr class="memdesc:ab538cae4ffe72b707abe3227a9b26de2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads an unsigned 8-bit number from the stream.  <br /></td></tr>
-<tr class="memitem:a39452e9e03cfdf09bb6bf9021d168eb8" id="r_a39452e9e03cfdf09bb6bf9021d168eb8"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a39452e9e03cfdf09bb6bf9021d168eb8">ReadUInt16</a> (stream stream)</td></tr>
-<tr class="memdesc:a39452e9e03cfdf09bb6bf9021d168eb8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads an unsigned 16-bit number from the stream.  <br /></td></tr>
-<tr class="memitem:a13a06a3626bb8a79276838dca46c06b9" id="r_a13a06a3626bb8a79276838dca46c06b9"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a13a06a3626bb8a79276838dca46c06b9">ReadUInt16BE</a> (stream stream)</td></tr>
-<tr class="memdesc:a13a06a3626bb8a79276838dca46c06b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads an unsigned big-endian 16-bit number from the stream.  <br /></td></tr>
-<tr class="memitem:a6bb0deb44c26bd590f773fafe1967df5" id="r_a6bb0deb44c26bd590f773fafe1967df5"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a6bb0deb44c26bd590f773fafe1967df5">ReadUInt32</a> (stream stream)</td></tr>
-<tr class="memdesc:a6bb0deb44c26bd590f773fafe1967df5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads an unsigned 32-bit number from the stream.  <br /></td></tr>
-<tr class="memitem:a40a035d80f80d3ae50b23bf60e6349cd" id="r_a40a035d80f80d3ae50b23bf60e6349cd"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a40a035d80f80d3ae50b23bf60e6349cd">ReadUInt32BE</a> (stream stream)</td></tr>
-<tr class="memdesc:a40a035d80f80d3ae50b23bf60e6349cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads an unsigned big-endian 32-bit number from the stream.  <br /></td></tr>
-<tr class="memitem:af1924111ba1fff1a1ae5f04278d77eac" id="r_af1924111ba1fff1a1ae5f04278d77eac"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#af1924111ba1fff1a1ae5f04278d77eac">ReadUInt64</a> (stream stream)</td></tr>
-<tr class="memdesc:af1924111ba1fff1a1ae5f04278d77eac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads an unsigned 64-bit number from the stream.  <br /></td></tr>
-<tr class="memitem:a9e7384e6acaad4947b8f015faacbfda8" id="r_a9e7384e6acaad4947b8f015faacbfda8"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a9e7384e6acaad4947b8f015faacbfda8">ReadInt16</a> (stream stream)</td></tr>
-<tr class="memdesc:a9e7384e6acaad4947b8f015faacbfda8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads a signed 16-bit number from the stream.  <br /></td></tr>
-<tr class="memitem:aa3315838f1d6f80a9780c4478332d899" id="r_aa3315838f1d6f80a9780c4478332d899"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#aa3315838f1d6f80a9780c4478332d899">ReadInt16BE</a> (stream stream)</td></tr>
-<tr class="memdesc:aa3315838f1d6f80a9780c4478332d899"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads a signed big-endian 16-bit number from the stream.  <br /></td></tr>
-<tr class="memitem:a58a76b271c5d4b974e206a20b370ceed" id="r_a58a76b271c5d4b974e206a20b370ceed"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a58a76b271c5d4b974e206a20b370ceed">ReadInt32</a> (stream stream)</td></tr>
-<tr class="memdesc:a58a76b271c5d4b974e206a20b370ceed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads a signed 32-bit number from the stream.  <br /></td></tr>
-<tr class="memitem:ac13654a4f3c087b5289501be5799fa8c" id="r_ac13654a4f3c087b5289501be5799fa8c"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#ac13654a4f3c087b5289501be5799fa8c">ReadInt32BE</a> (stream stream)</td></tr>
-<tr class="memdesc:ac13654a4f3c087b5289501be5799fa8c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads a signed big-endian 32-bit number from the stream.  <br /></td></tr>
-<tr class="memitem:ad892f6aa5422f912da0ec6d984c4065e" id="r_ad892f6aa5422f912da0ec6d984c4065e"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#ad892f6aa5422f912da0ec6d984c4065e">ReadInt64</a> (stream stream)</td></tr>
-<tr class="memdesc:ad892f6aa5422f912da0ec6d984c4065e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads a signed 64-bit number from the stream.  <br /></td></tr>
-<tr class="memitem:a665aa5341944c301d1e89f4fe0db1243" id="r_a665aa5341944c301d1e89f4fe0db1243"><td class="memItemLeft">decimal&#160;</td><td class="memItemRight"><a class="el" href="#a665aa5341944c301d1e89f4fe0db1243">ReadFloat</a> (stream stream)</td></tr>
-<tr class="memdesc:a665aa5341944c301d1e89f4fe0db1243"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads a floating point number from the stream.  <br /></td></tr>
-<tr class="memitem:ae5bfd07c62986c08b2f30e924c9ffd0f" id="r_ae5bfd07c62986c08b2f30e924c9ffd0f"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#ae5bfd07c62986c08b2f30e924c9ffd0f">ReadString</a> (stream stream)</td></tr>
-<tr class="memdesc:ae5bfd07c62986c08b2f30e924c9ffd0f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads a null-terminated string from the stream.  <br /></td></tr>
-<tr class="memitem:a53dc02bdac32d213a01221072ca595a1" id="r_a53dc02bdac32d213a01221072ca595a1"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#a53dc02bdac32d213a01221072ca595a1">ReadLine</a> (stream stream)</td></tr>
-<tr class="memdesc:a53dc02bdac32d213a01221072ca595a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads a line from the stream.  <br /></td></tr>
-<tr class="memitem:a3afd3234a2305408b1e663cd1892eb04" id="r_a3afd3234a2305408b1e663cd1892eb04"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3afd3234a2305408b1e663cd1892eb04">WriteByte</a> (stream stream, integer value)</td></tr>
-<tr class="memdesc:a3afd3234a2305408b1e663cd1892eb04"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes an unsigned 8-bit number to the stream.  <br /></td></tr>
-<tr class="memitem:a17cb5b2057c7ca7e8cd5fb6942d5942a" id="r_a17cb5b2057c7ca7e8cd5fb6942d5942a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a17cb5b2057c7ca7e8cd5fb6942d5942a">WriteUInt16</a> (stream stream, integer value)</td></tr>
-<tr class="memdesc:a17cb5b2057c7ca7e8cd5fb6942d5942a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes an unsigned 16-bit number to the stream.  <br /></td></tr>
-<tr class="memitem:a6f8517abe9b5753a476293de18aa326c" id="r_a6f8517abe9b5753a476293de18aa326c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6f8517abe9b5753a476293de18aa326c">WriteUInt16BE</a> (stream stream, integer value)</td></tr>
-<tr class="memdesc:a6f8517abe9b5753a476293de18aa326c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes an unsigned big-endian 16-bit number to the stream.  <br /></td></tr>
-<tr class="memitem:a6d9e0498ce4ef915d52b50f04122d9dd" id="r_a6d9e0498ce4ef915d52b50f04122d9dd"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6d9e0498ce4ef915d52b50f04122d9dd">WriteUInt32</a> (stream stream, integer value)</td></tr>
-<tr class="memdesc:a6d9e0498ce4ef915d52b50f04122d9dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes an unsigned 32-bit number to the stream.  <br /></td></tr>
-<tr class="memitem:ae84365d9f05aa1d7fe1adf01bbf1dc4a" id="r_ae84365d9f05aa1d7fe1adf01bbf1dc4a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae84365d9f05aa1d7fe1adf01bbf1dc4a">WriteUInt32BE</a> (stream stream, integer value)</td></tr>
-<tr class="memdesc:ae84365d9f05aa1d7fe1adf01bbf1dc4a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes an unsigned big-endian 32-bit number to the stream.  <br /></td></tr>
-<tr class="memitem:a8b649b454ab13f0d3d252bbb9e549911" id="r_a8b649b454ab13f0d3d252bbb9e549911"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8b649b454ab13f0d3d252bbb9e549911">WriteUInt64</a> (stream stream, integer value)</td></tr>
-<tr class="memdesc:a8b649b454ab13f0d3d252bbb9e549911"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes an unsigned 64-bit number to the stream.  <br /></td></tr>
-<tr class="memitem:a9c4bec3989f2a37b80f7a228db5dfe47" id="r_a9c4bec3989f2a37b80f7a228db5dfe47"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9c4bec3989f2a37b80f7a228db5dfe47">WriteInt16</a> (stream stream, integer value)</td></tr>
-<tr class="memdesc:a9c4bec3989f2a37b80f7a228db5dfe47"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes a signed 16-bit number to the stream.  <br /></td></tr>
-<tr class="memitem:a806ad7180aef98e743a1a462224c055a" id="r_a806ad7180aef98e743a1a462224c055a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a806ad7180aef98e743a1a462224c055a">WriteInt16BE</a> (stream stream, integer value)</td></tr>
-<tr class="memdesc:a806ad7180aef98e743a1a462224c055a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes a signed big-endian 16-bit number to the stream.  <br /></td></tr>
-<tr class="memitem:a7c735c8f3eda229b2037b932e2c8eab5" id="r_a7c735c8f3eda229b2037b932e2c8eab5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7c735c8f3eda229b2037b932e2c8eab5">WriteInt32</a> (stream stream, integer value)</td></tr>
-<tr class="memdesc:a7c735c8f3eda229b2037b932e2c8eab5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes a signed 32-bit number to the stream.  <br /></td></tr>
-<tr class="memitem:ab2a79e9e09d86ceb2bdfcaf539374d38" id="r_ab2a79e9e09d86ceb2bdfcaf539374d38"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab2a79e9e09d86ceb2bdfcaf539374d38">WriteInt32BE</a> (stream stream, integer value)</td></tr>
-<tr class="memdesc:ab2a79e9e09d86ceb2bdfcaf539374d38"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes a signed big-endian 32-bit number to the stream.  <br /></td></tr>
-<tr class="memitem:a87cbf131758c2da308b7bbdb670a52f4" id="r_a87cbf131758c2da308b7bbdb670a52f4"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a87cbf131758c2da308b7bbdb670a52f4">WriteInt64</a> (stream stream, integer value)</td></tr>
-<tr class="memdesc:a87cbf131758c2da308b7bbdb670a52f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes a signed 64-bit number to the stream.  <br /></td></tr>
-<tr class="memitem:a1c4e5463896bf93778f11fe5a4f91252" id="r_a1c4e5463896bf93778f11fe5a4f91252"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1c4e5463896bf93778f11fe5a4f91252">WriteFloat</a> (stream stream, decimal value)</td></tr>
-<tr class="memdesc:a1c4e5463896bf93778f11fe5a4f91252"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes a floating point number to the stream.  <br /></td></tr>
-<tr class="memitem:aeb679144e21ddfe9b823ae14b1ae4e15" id="r_aeb679144e21ddfe9b823ae14b1ae4e15"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aeb679144e21ddfe9b823ae14b1ae4e15">WriteString</a> (stream stream, string string)</td></tr>
-<tr class="memdesc:aeb679144e21ddfe9b823ae14b1ae4e15"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes a null-terminated string to the stream.  <br /></td></tr>
+<tr class="memitem:ae3d485ab640582b086139932bc791570" id="r_ae3d485ab640582b086139932bc791570"><td class="memItemLeft"><a class="el" href="classStream.html">Stream</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae3d485ab640582b086139932bc791570">FromResource</a> (string filename)</td></tr>
+<tr class="memdesc:ae3d485ab640582b086139932bc791570"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens a stream from a resource.  <br /></td></tr>
+<tr class="memitem:a98c5db7993f9c6d3eb9f3e4e65c13f69" id="r_a98c5db7993f9c6d3eb9f3e4e65c13f69"><td class="memItemLeft"><a class="el" href="classStream.html">Stream</a>&#160;</td><td class="memItemRight"><a class="el" href="#a98c5db7993f9c6d3eb9f3e4e65c13f69">FromFile</a> (string filename, <a class="el" href="group__hsl.html#ga131b9e87f58c8827aeb5e9a7bf6a26b6">FileStream</a> mode)</td></tr>
+<tr class="memdesc:a98c5db7993f9c6d3eb9f3e4e65c13f69"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens a stream from a file.  <br /></td></tr>
+<tr class="memitem:a8b12e9a5733d30ab28ad7fecdefaf56b" id="r_a8b12e9a5733d30ab28ad7fecdefaf56b"><td class="memItemLeft"><a id="a8b12e9a5733d30ab28ad7fecdefaf56b" name="a8b12e9a5733d30ab28ad7fecdefaf56b"></a>
+void&#160;</td><td class="memItemRight"><b>Close</b> ()</td></tr>
+<tr class="memdesc:a8b12e9a5733d30ab28ad7fecdefaf56b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Closes a stream. <br /></td></tr>
+<tr class="memitem:afa5dcd0a3f9de76e55654bfbcc69bd50" id="r_afa5dcd0a3f9de76e55654bfbcc69bd50"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afa5dcd0a3f9de76e55654bfbcc69bd50">Seek</a> (integer offset)</td></tr>
+<tr class="memdesc:afa5dcd0a3f9de76e55654bfbcc69bd50"><td class="mdescLeft">&#160;</td><td class="mdescRight">Seeks a stream, relative to the start of the stream.  <br /></td></tr>
+<tr class="memitem:a670738773ba219ea1b9b0cccffe4e9d9" id="r_a670738773ba219ea1b9b0cccffe4e9d9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a670738773ba219ea1b9b0cccffe4e9d9">SeekEnd</a> (integer offset)</td></tr>
+<tr class="memdesc:a670738773ba219ea1b9b0cccffe4e9d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Seeks a stream, relative to the end.  <br /></td></tr>
+<tr class="memitem:a10e781e1ac049dfd4775c640369e5e5b" id="r_a10e781e1ac049dfd4775c640369e5e5b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a10e781e1ac049dfd4775c640369e5e5b">Skip</a> (integer offset)</td></tr>
+<tr class="memdesc:a10e781e1ac049dfd4775c640369e5e5b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Seeks a stream, relative to the current position.  <br /></td></tr>
+<tr class="memitem:a100ce127fa57e273869e1e9102bd4e8e" id="r_a100ce127fa57e273869e1e9102bd4e8e"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a100ce127fa57e273869e1e9102bd4e8e">Position</a> ()</td></tr>
+<tr class="memdesc:a100ce127fa57e273869e1e9102bd4e8e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the current position of the stream.  <br /></td></tr>
+<tr class="memitem:a64441bb8406d8365659061f47710a410" id="r_a64441bb8406d8365659061f47710a410"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a64441bb8406d8365659061f47710a410">Length</a> ()</td></tr>
+<tr class="memdesc:a64441bb8406d8365659061f47710a410"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the length of the stream.  <br /></td></tr>
+<tr class="memitem:ab36d282d00394e3733a89aa604191eaa" id="r_ab36d282d00394e3733a89aa604191eaa"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#ab36d282d00394e3733a89aa604191eaa">ReadByte</a> ()</td></tr>
+<tr class="memdesc:ab36d282d00394e3733a89aa604191eaa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads an unsigned 8-bit number from the stream.  <br /></td></tr>
+<tr class="memitem:af2db46c1464eb1c0fbeeb7fc5a16dc45" id="r_af2db46c1464eb1c0fbeeb7fc5a16dc45"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#af2db46c1464eb1c0fbeeb7fc5a16dc45">ReadUInt16</a> ()</td></tr>
+<tr class="memdesc:af2db46c1464eb1c0fbeeb7fc5a16dc45"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads an unsigned 16-bit number from the stream.  <br /></td></tr>
+<tr class="memitem:a5cbdce6bd409075aaf585e6b261a1f72" id="r_a5cbdce6bd409075aaf585e6b261a1f72"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a5cbdce6bd409075aaf585e6b261a1f72">ReadUInt16BE</a> ()</td></tr>
+<tr class="memdesc:a5cbdce6bd409075aaf585e6b261a1f72"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads an unsigned big-endian 16-bit number from the stream.  <br /></td></tr>
+<tr class="memitem:a6a5814739ed8a59df0aa9f69accd8958" id="r_a6a5814739ed8a59df0aa9f69accd8958"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a6a5814739ed8a59df0aa9f69accd8958">ReadUInt32</a> ()</td></tr>
+<tr class="memdesc:a6a5814739ed8a59df0aa9f69accd8958"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads an unsigned 32-bit number from the stream.  <br /></td></tr>
+<tr class="memitem:a0ef890b489d2288d2fe035690b04b8da" id="r_a0ef890b489d2288d2fe035690b04b8da"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a0ef890b489d2288d2fe035690b04b8da">ReadUInt32BE</a> ()</td></tr>
+<tr class="memdesc:a0ef890b489d2288d2fe035690b04b8da"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads an unsigned big-endian 32-bit number from the stream.  <br /></td></tr>
+<tr class="memitem:a11cc1aa39a478ad922dbe4dbe5d12571" id="r_a11cc1aa39a478ad922dbe4dbe5d12571"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a11cc1aa39a478ad922dbe4dbe5d12571">ReadUInt64</a> ()</td></tr>
+<tr class="memdesc:a11cc1aa39a478ad922dbe4dbe5d12571"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads an unsigned 64-bit number from the stream.  <br /></td></tr>
+<tr class="memitem:a27d8156e1403f26e83e18b346748e35f" id="r_a27d8156e1403f26e83e18b346748e35f"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a27d8156e1403f26e83e18b346748e35f">ReadInt16</a> ()</td></tr>
+<tr class="memdesc:a27d8156e1403f26e83e18b346748e35f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads a signed 16-bit number from the stream.  <br /></td></tr>
+<tr class="memitem:a64cd70fb4137e8d1f3eaaafc129c2404" id="r_a64cd70fb4137e8d1f3eaaafc129c2404"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a64cd70fb4137e8d1f3eaaafc129c2404">ReadInt16BE</a> ()</td></tr>
+<tr class="memdesc:a64cd70fb4137e8d1f3eaaafc129c2404"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads a signed big-endian 16-bit number from the stream.  <br /></td></tr>
+<tr class="memitem:a192a3c05bf79defceaab7e339f0c2107" id="r_a192a3c05bf79defceaab7e339f0c2107"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a192a3c05bf79defceaab7e339f0c2107">ReadInt32</a> ()</td></tr>
+<tr class="memdesc:a192a3c05bf79defceaab7e339f0c2107"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads a signed 32-bit number from the stream.  <br /></td></tr>
+<tr class="memitem:af87c0e7da6ee416205293696cfa8782c" id="r_af87c0e7da6ee416205293696cfa8782c"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#af87c0e7da6ee416205293696cfa8782c">ReadInt32BE</a> ()</td></tr>
+<tr class="memdesc:af87c0e7da6ee416205293696cfa8782c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads a signed big-endian 32-bit number from the stream.  <br /></td></tr>
+<tr class="memitem:a51a12a17ef4b83725a796565d4e4162c" id="r_a51a12a17ef4b83725a796565d4e4162c"><td class="memItemLeft">integer&#160;</td><td class="memItemRight"><a class="el" href="#a51a12a17ef4b83725a796565d4e4162c">ReadInt64</a> ()</td></tr>
+<tr class="memdesc:a51a12a17ef4b83725a796565d4e4162c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads a signed 64-bit number from the stream.  <br /></td></tr>
+<tr class="memitem:a09f373b0b3c2c011b9bb328e3103cdda" id="r_a09f373b0b3c2c011b9bb328e3103cdda"><td class="memItemLeft">decimal&#160;</td><td class="memItemRight"><a class="el" href="#a09f373b0b3c2c011b9bb328e3103cdda">ReadFloat</a> ()</td></tr>
+<tr class="memdesc:a09f373b0b3c2c011b9bb328e3103cdda"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads a floating point number from the stream.  <br /></td></tr>
+<tr class="memitem:a5264ebf0afde681898e248c2e1a807cf" id="r_a5264ebf0afde681898e248c2e1a807cf"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#a5264ebf0afde681898e248c2e1a807cf">ReadString</a> ()</td></tr>
+<tr class="memdesc:a5264ebf0afde681898e248c2e1a807cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads a null-terminated string from the stream.  <br /></td></tr>
+<tr class="memitem:a1547beb996785198c87ada65937d4910" id="r_a1547beb996785198c87ada65937d4910"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#a1547beb996785198c87ada65937d4910">ReadLine</a> ()</td></tr>
+<tr class="memdesc:a1547beb996785198c87ada65937d4910"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads a line feed (<span class="tt">\n</span>) terminated string from the stream.  <br /></td></tr>
+<tr class="memitem:a68b3e42062286c94160ddf420332023e" id="r_a68b3e42062286c94160ddf420332023e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a68b3e42062286c94160ddf420332023e">WriteByte</a> (integer value)</td></tr>
+<tr class="memdesc:a68b3e42062286c94160ddf420332023e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes an unsigned 8-bit number to the stream.  <br /></td></tr>
+<tr class="memitem:ac4aaa3bd65d65400ae2ee45b2fde00fa" id="r_ac4aaa3bd65d65400ae2ee45b2fde00fa"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac4aaa3bd65d65400ae2ee45b2fde00fa">WriteUInt16</a> (integer value)</td></tr>
+<tr class="memdesc:ac4aaa3bd65d65400ae2ee45b2fde00fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes an unsigned 16-bit number to the stream.  <br /></td></tr>
+<tr class="memitem:ae4b40bfe80db7061edb8493f8dc15e47" id="r_ae4b40bfe80db7061edb8493f8dc15e47"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae4b40bfe80db7061edb8493f8dc15e47">WriteUInt16BE</a> (integer value)</td></tr>
+<tr class="memdesc:ae4b40bfe80db7061edb8493f8dc15e47"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes an unsigned big-endian 16-bit number to the stream.  <br /></td></tr>
+<tr class="memitem:a7cccab591c4378ead81020c2e30ff913" id="r_a7cccab591c4378ead81020c2e30ff913"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7cccab591c4378ead81020c2e30ff913">WriteUInt32</a> (integer value)</td></tr>
+<tr class="memdesc:a7cccab591c4378ead81020c2e30ff913"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes an unsigned 32-bit number to the stream.  <br /></td></tr>
+<tr class="memitem:a70cb6668ed764923b5b4b0b75a4894ae" id="r_a70cb6668ed764923b5b4b0b75a4894ae"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a70cb6668ed764923b5b4b0b75a4894ae">WriteUInt32BE</a> (integer value)</td></tr>
+<tr class="memdesc:a70cb6668ed764923b5b4b0b75a4894ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes an unsigned big-endian 32-bit number to the stream.  <br /></td></tr>
+<tr class="memitem:a33edadd1303ad7bac3ad5ce942cc9ef7" id="r_a33edadd1303ad7bac3ad5ce942cc9ef7"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a33edadd1303ad7bac3ad5ce942cc9ef7">WriteUInt64</a> (integer value)</td></tr>
+<tr class="memdesc:a33edadd1303ad7bac3ad5ce942cc9ef7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes an unsigned 64-bit number to the stream.  <br /></td></tr>
+<tr class="memitem:a73b4875f9b9e3b075e44cc4bba46baff" id="r_a73b4875f9b9e3b075e44cc4bba46baff"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a73b4875f9b9e3b075e44cc4bba46baff">WriteInt16</a> (integer value)</td></tr>
+<tr class="memdesc:a73b4875f9b9e3b075e44cc4bba46baff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes a signed 16-bit number to the stream.  <br /></td></tr>
+<tr class="memitem:aa061bd8b01073e56cad7b2b1afa6fd35" id="r_aa061bd8b01073e56cad7b2b1afa6fd35"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa061bd8b01073e56cad7b2b1afa6fd35">WriteInt16BE</a> (integer value)</td></tr>
+<tr class="memdesc:aa061bd8b01073e56cad7b2b1afa6fd35"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes a signed big-endian 16-bit number to the stream.  <br /></td></tr>
+<tr class="memitem:a27f1eda3fe93058d980b6d4d001ec839" id="r_a27f1eda3fe93058d980b6d4d001ec839"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a27f1eda3fe93058d980b6d4d001ec839">WriteInt32</a> (integer value)</td></tr>
+<tr class="memdesc:a27f1eda3fe93058d980b6d4d001ec839"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes a signed 32-bit number to the stream.  <br /></td></tr>
+<tr class="memitem:a7233ee37c6172bdbecd88337192818b3" id="r_a7233ee37c6172bdbecd88337192818b3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7233ee37c6172bdbecd88337192818b3">WriteInt32BE</a> (integer value)</td></tr>
+<tr class="memdesc:a7233ee37c6172bdbecd88337192818b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes a signed big-endian 32-bit number to the stream.  <br /></td></tr>
+<tr class="memitem:a75fc88407ed4a8e341e57e943f55d38d" id="r_a75fc88407ed4a8e341e57e943f55d38d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a75fc88407ed4a8e341e57e943f55d38d">WriteInt64</a> (integer value)</td></tr>
+<tr class="memdesc:a75fc88407ed4a8e341e57e943f55d38d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes a signed 64-bit number to the stream.  <br /></td></tr>
+<tr class="memitem:abc0b38705dd7fa10a37a36c1a09e64cb" id="r_abc0b38705dd7fa10a37a36c1a09e64cb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abc0b38705dd7fa10a37a36c1a09e64cb">WriteFloat</a> (decimal value)</td></tr>
+<tr class="memdesc:abc0b38705dd7fa10a37a36c1a09e64cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes a floating point number to the stream.  <br /></td></tr>
+<tr class="memitem:a99fc95957596caae4dd7c609056995ad" id="r_a99fc95957596caae4dd7c609056995ad"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a99fc95957596caae4dd7c609056995ad">WriteString</a> (string string)</td></tr>
+<tr class="memdesc:a99fc95957596caae4dd7c609056995ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes a null-terminated string to the stream.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>An abstraction of a continuous sequence of data. </p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a78d6b84f14e6ed9ac30c647848dd6c70" name="a78d6b84f14e6ed9ac30c647848dd6c70"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a78d6b84f14e6ed9ac30c647848dd6c70">&#9670;&#160;</a></span>Close()</h2>
+<a id="a98c5db7993f9c6d3eb9f3e4e65c13f69" name="a98c5db7993f9c6d3eb9f3e4e65c13f69"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a98c5db7993f9c6d3eb9f3e4e65c13f69">&#9670;&#160;</a></span>FromFile()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void Stream.Close </td>
-          <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Closes a stream. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream to close. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-</div>
-</div>
-<a id="a6a5dd5858017ec024b6ae9e70306f5c3" name="a6a5dd5858017ec024b6ae9e70306f5c3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6a5dd5858017ec024b6ae9e70306f5c3">&#9670;&#160;</a></span>FromFile()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">stream Stream.FromFile </td>
+          <td class="memname"><a class="el" href="classStream.html">Stream</a> Stream.FromFile </td>
           <td>(</td>
           <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>filename</em></span>, </td>
         </tr>
@@ -238,14 +214,14 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a95c84abd59d99c54953fb76b5f3304b5" name="a95c84abd59d99c54953fb76b5f3304b5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a95c84abd59d99c54953fb76b5f3304b5">&#9670;&#160;</a></span>FromResource()</h2>
+<a id="ae3d485ab640582b086139932bc791570" name="ae3d485ab640582b086139932bc791570"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae3d485ab640582b086139932bc791570">&#9670;&#160;</a></span>FromResource()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">stream Stream.FromResource </td>
+          <td class="memname"><a class="el" href="classStream.html">Stream</a> Stream.FromResource </td>
           <td>(</td>
           <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>filename</em></span></td><td>)</td>
           <td></td>
@@ -264,8 +240,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a8bcf91d477ee502a2f5b23b823432cb2" name="a8bcf91d477ee502a2f5b23b823432cb2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8bcf91d477ee502a2f5b23b823432cb2">&#9670;&#160;</a></span>Length()</h2>
+<a id="a64441bb8406d8365659061f47710a410" name="a64441bb8406d8365659061f47710a410"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a64441bb8406d8365659061f47710a410">&#9670;&#160;</a></span>Length()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -273,25 +249,19 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">integer Stream.Length </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Returns the length of the stream. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
-  </table>
-  </dd>
-</dl>
 <dl class="section return"><dt>Returns</dt><dd>The length of the stream. </dd></dl>
 
 </div>
 </div>
-<a id="ab9f469bededc22fdeb65b00b9fb24af9" name="ab9f469bededc22fdeb65b00b9fb24af9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab9f469bededc22fdeb65b00b9fb24af9">&#9670;&#160;</a></span>Position()</h2>
+<a id="a100ce127fa57e273869e1e9102bd4e8e" name="a100ce127fa57e273869e1e9102bd4e8e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a100ce127fa57e273869e1e9102bd4e8e">&#9670;&#160;</a></span>Position()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -299,25 +269,19 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">integer Stream.Position </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Returns the current position of the stream. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
-  </table>
-  </dd>
-</dl>
 <dl class="section return"><dt>Returns</dt><dd>The current position of the stream. </dd></dl>
 
 </div>
 </div>
-<a id="ab538cae4ffe72b707abe3227a9b26de2" name="ab538cae4ffe72b707abe3227a9b26de2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab538cae4ffe72b707abe3227a9b26de2">&#9670;&#160;</a></span>ReadByte()</h2>
+<a id="ab36d282d00394e3733a89aa604191eaa" name="ab36d282d00394e3733a89aa604191eaa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab36d282d00394e3733a89aa604191eaa">&#9670;&#160;</a></span>ReadByte()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -325,25 +289,19 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">integer Stream.ReadByte </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Reads an unsigned 8-bit number from the stream. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
-  </table>
-  </dd>
-</dl>
 <dl class="section return"><dt>Returns</dt><dd>Returns an unsigned 8-bit number as an integer value. </dd></dl>
 
 </div>
 </div>
-<a id="a665aa5341944c301d1e89f4fe0db1243" name="a665aa5341944c301d1e89f4fe0db1243"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a665aa5341944c301d1e89f4fe0db1243">&#9670;&#160;</a></span>ReadFloat()</h2>
+<a id="a09f373b0b3c2c011b9bb328e3103cdda" name="a09f373b0b3c2c011b9bb328e3103cdda"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09f373b0b3c2c011b9bb328e3103cdda">&#9670;&#160;</a></span>ReadFloat()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -351,25 +309,19 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">decimal Stream.ReadFloat </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Reads a floating point number from the stream. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
-  </table>
-  </dd>
-</dl>
 <dl class="section return"><dt>Returns</dt><dd>Returns a decimal value. </dd></dl>
 
 </div>
 </div>
-<a id="a9e7384e6acaad4947b8f015faacbfda8" name="a9e7384e6acaad4947b8f015faacbfda8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9e7384e6acaad4947b8f015faacbfda8">&#9670;&#160;</a></span>ReadInt16()</h2>
+<a id="a27d8156e1403f26e83e18b346748e35f" name="a27d8156e1403f26e83e18b346748e35f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a27d8156e1403f26e83e18b346748e35f">&#9670;&#160;</a></span>ReadInt16()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -377,25 +329,19 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">integer Stream.ReadInt16 </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Reads a signed 16-bit number from the stream. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
-  </table>
-  </dd>
-</dl>
 <dl class="section return"><dt>Returns</dt><dd>Returns a signed 16-bit number as an integer value. </dd></dl>
 
 </div>
 </div>
-<a id="aa3315838f1d6f80a9780c4478332d899" name="aa3315838f1d6f80a9780c4478332d899"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa3315838f1d6f80a9780c4478332d899">&#9670;&#160;</a></span>ReadInt16BE()</h2>
+<a id="a64cd70fb4137e8d1f3eaaafc129c2404" name="a64cd70fb4137e8d1f3eaaafc129c2404"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a64cd70fb4137e8d1f3eaaafc129c2404">&#9670;&#160;</a></span>ReadInt16BE()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -403,25 +349,19 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">integer Stream.ReadInt16BE </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Reads a signed big-endian 16-bit number from the stream. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
-  </table>
-  </dd>
-</dl>
 <dl class="section return"><dt>Returns</dt><dd>Returns a signed big-endian 16-bit number as an integer value. </dd></dl>
 
 </div>
 </div>
-<a id="a58a76b271c5d4b974e206a20b370ceed" name="a58a76b271c5d4b974e206a20b370ceed"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a58a76b271c5d4b974e206a20b370ceed">&#9670;&#160;</a></span>ReadInt32()</h2>
+<a id="a192a3c05bf79defceaab7e339f0c2107" name="a192a3c05bf79defceaab7e339f0c2107"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a192a3c05bf79defceaab7e339f0c2107">&#9670;&#160;</a></span>ReadInt32()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -429,25 +369,19 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">integer Stream.ReadInt32 </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Reads a signed 32-bit number from the stream. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
-  </table>
-  </dd>
-</dl>
 <dl class="section return"><dt>Returns</dt><dd>Returns a signed 32-bit number as an integer value. </dd></dl>
 
 </div>
 </div>
-<a id="ac13654a4f3c087b5289501be5799fa8c" name="ac13654a4f3c087b5289501be5799fa8c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac13654a4f3c087b5289501be5799fa8c">&#9670;&#160;</a></span>ReadInt32BE()</h2>
+<a id="af87c0e7da6ee416205293696cfa8782c" name="af87c0e7da6ee416205293696cfa8782c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af87c0e7da6ee416205293696cfa8782c">&#9670;&#160;</a></span>ReadInt32BE()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -455,25 +389,19 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">integer Stream.ReadInt32BE </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Reads a signed big-endian 32-bit number from the stream. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
-  </table>
-  </dd>
-</dl>
 <dl class="section return"><dt>Returns</dt><dd>Returns a signed big-endian 32-bit number as an integer value. </dd></dl>
 
 </div>
 </div>
-<a id="ad892f6aa5422f912da0ec6d984c4065e" name="ad892f6aa5422f912da0ec6d984c4065e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad892f6aa5422f912da0ec6d984c4065e">&#9670;&#160;</a></span>ReadInt64()</h2>
+<a id="a51a12a17ef4b83725a796565d4e4162c" name="a51a12a17ef4b83725a796565d4e4162c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a51a12a17ef4b83725a796565d4e4162c">&#9670;&#160;</a></span>ReadInt64()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -481,25 +409,19 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">integer Stream.ReadInt64 </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Reads a signed 64-bit number from the stream. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
-  </table>
-  </dd>
-</dl>
 <dl class="section return"><dt>Returns</dt><dd>Returns a signed 64-bit Integer value. </dd></dl>
 
 </div>
 </div>
-<a id="a53dc02bdac32d213a01221072ca595a1" name="a53dc02bdac32d213a01221072ca595a1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a53dc02bdac32d213a01221072ca595a1">&#9670;&#160;</a></span>ReadLine()</h2>
+<a id="a1547beb996785198c87ada65937d4910" name="a1547beb996785198c87ada65937d4910"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1547beb996785198c87ada65937d4910">&#9670;&#160;</a></span>ReadLine()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -507,25 +429,19 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">string Stream.ReadLine </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Reads a line from the stream. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
-  </table>
-  </dd>
-</dl>
+<p>Reads a line feed (<span class="tt">\n</span>) terminated string from the stream. </p>
 <dl class="section return"><dt>Returns</dt><dd>Returns a string value. </dd></dl>
 
 </div>
 </div>
-<a id="ae5bfd07c62986c08b2f30e924c9ffd0f" name="ae5bfd07c62986c08b2f30e924c9ffd0f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae5bfd07c62986c08b2f30e924c9ffd0f">&#9670;&#160;</a></span>ReadString()</h2>
+<a id="a5264ebf0afde681898e248c2e1a807cf" name="a5264ebf0afde681898e248c2e1a807cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5264ebf0afde681898e248c2e1a807cf">&#9670;&#160;</a></span>ReadString()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -533,25 +449,19 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">string Stream.ReadString </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Reads a null-terminated string from the stream. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
-  </table>
-  </dd>
-</dl>
 <dl class="section return"><dt>Returns</dt><dd>Returns a string value. </dd></dl>
 
 </div>
 </div>
-<a id="a39452e9e03cfdf09bb6bf9021d168eb8" name="a39452e9e03cfdf09bb6bf9021d168eb8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a39452e9e03cfdf09bb6bf9021d168eb8">&#9670;&#160;</a></span>ReadUInt16()</h2>
+<a id="af2db46c1464eb1c0fbeeb7fc5a16dc45" name="af2db46c1464eb1c0fbeeb7fc5a16dc45"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af2db46c1464eb1c0fbeeb7fc5a16dc45">&#9670;&#160;</a></span>ReadUInt16()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -559,25 +469,19 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">integer Stream.ReadUInt16 </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Reads an unsigned 16-bit number from the stream. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
-  </table>
-  </dd>
-</dl>
 <dl class="section return"><dt>Returns</dt><dd>Returns an unsigned 16-bit number as an integer value. </dd></dl>
 
 </div>
 </div>
-<a id="a13a06a3626bb8a79276838dca46c06b9" name="a13a06a3626bb8a79276838dca46c06b9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a13a06a3626bb8a79276838dca46c06b9">&#9670;&#160;</a></span>ReadUInt16BE()</h2>
+<a id="a5cbdce6bd409075aaf585e6b261a1f72" name="a5cbdce6bd409075aaf585e6b261a1f72"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5cbdce6bd409075aaf585e6b261a1f72">&#9670;&#160;</a></span>ReadUInt16BE()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -585,25 +489,19 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">integer Stream.ReadUInt16BE </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Reads an unsigned big-endian 16-bit number from the stream. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
-  </table>
-  </dd>
-</dl>
 <dl class="section return"><dt>Returns</dt><dd>Returns an unsigned big-endian 16-bit number as an integer value. </dd></dl>
 
 </div>
 </div>
-<a id="a6bb0deb44c26bd590f773fafe1967df5" name="a6bb0deb44c26bd590f773fafe1967df5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6bb0deb44c26bd590f773fafe1967df5">&#9670;&#160;</a></span>ReadUInt32()</h2>
+<a id="a6a5814739ed8a59df0aa9f69accd8958" name="a6a5814739ed8a59df0aa9f69accd8958"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a5814739ed8a59df0aa9f69accd8958">&#9670;&#160;</a></span>ReadUInt32()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -611,25 +509,19 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">integer Stream.ReadUInt32 </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Reads an unsigned 32-bit number from the stream. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
-  </table>
-  </dd>
-</dl>
 <dl class="section return"><dt>Returns</dt><dd>Returns an unsigned 32-bit number as an integer value. </dd></dl>
 
 </div>
 </div>
-<a id="a40a035d80f80d3ae50b23bf60e6349cd" name="a40a035d80f80d3ae50b23bf60e6349cd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a40a035d80f80d3ae50b23bf60e6349cd">&#9670;&#160;</a></span>ReadUInt32BE()</h2>
+<a id="a0ef890b489d2288d2fe035690b04b8da" name="a0ef890b489d2288d2fe035690b04b8da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ef890b489d2288d2fe035690b04b8da">&#9670;&#160;</a></span>ReadUInt32BE()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -637,25 +529,19 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">integer Stream.ReadUInt32BE </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Reads an unsigned big-endian 32-bit number from the stream. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
-  </table>
-  </dd>
-</dl>
 <dl class="section return"><dt>Returns</dt><dd>Returns an unsigned big-endian 32-bit number as an integer value. </dd></dl>
 
 </div>
 </div>
-<a id="af1924111ba1fff1a1ae5f04278d77eac" name="af1924111ba1fff1a1ae5f04278d77eac"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af1924111ba1fff1a1ae5f04278d77eac">&#9670;&#160;</a></span>ReadUInt64()</h2>
+<a id="a11cc1aa39a478ad922dbe4dbe5d12571" name="a11cc1aa39a478ad922dbe4dbe5d12571"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a11cc1aa39a478ad922dbe4dbe5d12571">&#9670;&#160;</a></span>ReadUInt64()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -663,25 +549,19 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">integer Stream.ReadUInt64 </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Reads an unsigned 64-bit number from the stream. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
-  </table>
-  </dd>
-</dl>
 <dl class="section return"><dt>Returns</dt><dd>Returns an unsigned 64-bit number as an integer value. </dd></dl>
 
 </div>
 </div>
-<a id="a38da244b72be16ae36842cd4bcb3e783" name="a38da244b72be16ae36842cd4bcb3e783"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a38da244b72be16ae36842cd4bcb3e783">&#9670;&#160;</a></span>Seek()</h2>
+<a id="afa5dcd0a3f9de76e55654bfbcc69bd50" name="afa5dcd0a3f9de76e55654bfbcc69bd50"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afa5dcd0a3f9de76e55654bfbcc69bd50">&#9670;&#160;</a></span>Seek()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -689,12 +569,8 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">void Stream.Seek </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>offset</em></span></td><td>)</td>
           <td></td>
-          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>offset</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -702,7 +578,6 @@ Public Member Functions</h2></td></tr>
 <p>Seeks a stream, relative to the start of the stream. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream to seek. </td></tr>
     <tr><td class="paramname">offset</td><td>Offset to seek to. </td></tr>
   </table>
   </dd>
@@ -710,8 +585,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a06d4c10ddee744b6e155a321c0d7758a" name="a06d4c10ddee744b6e155a321c0d7758a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a06d4c10ddee744b6e155a321c0d7758a">&#9670;&#160;</a></span>SeekEnd()</h2>
+<a id="a670738773ba219ea1b9b0cccffe4e9d9" name="a670738773ba219ea1b9b0cccffe4e9d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a670738773ba219ea1b9b0cccffe4e9d9">&#9670;&#160;</a></span>SeekEnd()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -719,12 +594,8 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">void Stream.SeekEnd </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>offset</em></span></td><td>)</td>
           <td></td>
-          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>offset</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -732,7 +603,6 @@ Public Member Functions</h2></td></tr>
 <p>Seeks a stream, relative to the end. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream to seek. </td></tr>
     <tr><td class="paramname">offset</td><td>Offset to seek to. </td></tr>
   </table>
   </dd>
@@ -740,8 +610,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="ac2609052608441ebb0e3dbf8dd16bdbf" name="ac2609052608441ebb0e3dbf8dd16bdbf"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac2609052608441ebb0e3dbf8dd16bdbf">&#9670;&#160;</a></span>Skip()</h2>
+<a id="a10e781e1ac049dfd4775c640369e5e5b" name="a10e781e1ac049dfd4775c640369e5e5b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10e781e1ac049dfd4775c640369e5e5b">&#9670;&#160;</a></span>Skip()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -749,12 +619,8 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">void Stream.Skip </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>offset</em></span></td><td>)</td>
           <td></td>
-          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>offset</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -762,7 +628,6 @@ Public Member Functions</h2></td></tr>
 <p>Seeks a stream, relative to the current position. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream to skip. </td></tr>
     <tr><td class="paramname">offset</td><td>How many bytes to skip. </td></tr>
   </table>
   </dd>
@@ -770,8 +635,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a3afd3234a2305408b1e663cd1892eb04" name="a3afd3234a2305408b1e663cd1892eb04"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3afd3234a2305408b1e663cd1892eb04">&#9670;&#160;</a></span>WriteByte()</h2>
+<a id="a68b3e42062286c94160ddf420332023e" name="a68b3e42062286c94160ddf420332023e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a68b3e42062286c94160ddf420332023e">&#9670;&#160;</a></span>WriteByte()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -779,12 +644,8 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">void Stream.WriteByte </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
           <td></td>
-          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -792,7 +653,6 @@ Public Member Functions</h2></td></tr>
 <p>Writes an unsigned 8-bit number to the stream. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
     <tr><td class="paramname">value</td><td>The value to write. </td></tr>
   </table>
   </dd>
@@ -800,8 +660,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a1c4e5463896bf93778f11fe5a4f91252" name="a1c4e5463896bf93778f11fe5a4f91252"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1c4e5463896bf93778f11fe5a4f91252">&#9670;&#160;</a></span>WriteFloat()</h2>
+<a id="abc0b38705dd7fa10a37a36c1a09e64cb" name="abc0b38705dd7fa10a37a36c1a09e64cb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc0b38705dd7fa10a37a36c1a09e64cb">&#9670;&#160;</a></span>WriteFloat()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -809,12 +669,8 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">void Stream.WriteFloat </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramtype">decimal</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
           <td></td>
-          <td class="paramtype">decimal</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -822,7 +678,6 @@ Public Member Functions</h2></td></tr>
 <p>Writes a floating point number to the stream. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
     <tr><td class="paramname">value</td><td>The value to write. </td></tr>
   </table>
   </dd>
@@ -830,8 +685,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a9c4bec3989f2a37b80f7a228db5dfe47" name="a9c4bec3989f2a37b80f7a228db5dfe47"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9c4bec3989f2a37b80f7a228db5dfe47">&#9670;&#160;</a></span>WriteInt16()</h2>
+<a id="a73b4875f9b9e3b075e44cc4bba46baff" name="a73b4875f9b9e3b075e44cc4bba46baff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a73b4875f9b9e3b075e44cc4bba46baff">&#9670;&#160;</a></span>WriteInt16()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -839,12 +694,8 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">void Stream.WriteInt16 </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
           <td></td>
-          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -852,7 +703,6 @@ Public Member Functions</h2></td></tr>
 <p>Writes a signed 16-bit number to the stream. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
     <tr><td class="paramname">value</td><td>The value to write. </td></tr>
   </table>
   </dd>
@@ -860,8 +710,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a806ad7180aef98e743a1a462224c055a" name="a806ad7180aef98e743a1a462224c055a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a806ad7180aef98e743a1a462224c055a">&#9670;&#160;</a></span>WriteInt16BE()</h2>
+<a id="aa061bd8b01073e56cad7b2b1afa6fd35" name="aa061bd8b01073e56cad7b2b1afa6fd35"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa061bd8b01073e56cad7b2b1afa6fd35">&#9670;&#160;</a></span>WriteInt16BE()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -869,12 +719,8 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">void Stream.WriteInt16BE </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
           <td></td>
-          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -882,7 +728,6 @@ Public Member Functions</h2></td></tr>
 <p>Writes a signed big-endian 16-bit number to the stream. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
     <tr><td class="paramname">value</td><td>The value to write. </td></tr>
   </table>
   </dd>
@@ -890,8 +735,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a7c735c8f3eda229b2037b932e2c8eab5" name="a7c735c8f3eda229b2037b932e2c8eab5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7c735c8f3eda229b2037b932e2c8eab5">&#9670;&#160;</a></span>WriteInt32()</h2>
+<a id="a27f1eda3fe93058d980b6d4d001ec839" name="a27f1eda3fe93058d980b6d4d001ec839"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a27f1eda3fe93058d980b6d4d001ec839">&#9670;&#160;</a></span>WriteInt32()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -899,12 +744,8 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">void Stream.WriteInt32 </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
           <td></td>
-          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -912,7 +753,6 @@ Public Member Functions</h2></td></tr>
 <p>Writes a signed 32-bit number to the stream. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
     <tr><td class="paramname">value</td><td>The value to write. </td></tr>
   </table>
   </dd>
@@ -920,8 +760,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="ab2a79e9e09d86ceb2bdfcaf539374d38" name="ab2a79e9e09d86ceb2bdfcaf539374d38"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab2a79e9e09d86ceb2bdfcaf539374d38">&#9670;&#160;</a></span>WriteInt32BE()</h2>
+<a id="a7233ee37c6172bdbecd88337192818b3" name="a7233ee37c6172bdbecd88337192818b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7233ee37c6172bdbecd88337192818b3">&#9670;&#160;</a></span>WriteInt32BE()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -929,12 +769,8 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">void Stream.WriteInt32BE </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
           <td></td>
-          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -942,7 +778,6 @@ Public Member Functions</h2></td></tr>
 <p>Writes a signed big-endian 32-bit number to the stream. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
     <tr><td class="paramname">value</td><td>The value to write. </td></tr>
   </table>
   </dd>
@@ -950,8 +785,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a87cbf131758c2da308b7bbdb670a52f4" name="a87cbf131758c2da308b7bbdb670a52f4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a87cbf131758c2da308b7bbdb670a52f4">&#9670;&#160;</a></span>WriteInt64()</h2>
+<a id="a75fc88407ed4a8e341e57e943f55d38d" name="a75fc88407ed4a8e341e57e943f55d38d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75fc88407ed4a8e341e57e943f55d38d">&#9670;&#160;</a></span>WriteInt64()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -959,12 +794,8 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">void Stream.WriteInt64 </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
           <td></td>
-          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -972,7 +803,6 @@ Public Member Functions</h2></td></tr>
 <p>Writes a signed 64-bit number to the stream. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
     <tr><td class="paramname">value</td><td>The value to write. </td></tr>
   </table>
   </dd>
@@ -980,8 +810,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="aeb679144e21ddfe9b823ae14b1ae4e15" name="aeb679144e21ddfe9b823ae14b1ae4e15"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aeb679144e21ddfe9b823ae14b1ae4e15">&#9670;&#160;</a></span>WriteString()</h2>
+<a id="a99fc95957596caae4dd7c609056995ad" name="a99fc95957596caae4dd7c609056995ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a99fc95957596caae4dd7c609056995ad">&#9670;&#160;</a></span>WriteString()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -989,12 +819,8 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">void Stream.WriteString </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>string</em></span></td><td>)</td>
           <td></td>
-          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>string</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1002,7 +828,6 @@ Public Member Functions</h2></td></tr>
 <p>Writes a null-terminated string to the stream. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
     <tr><td class="paramname">string</td><td>The string to write. </td></tr>
   </table>
   </dd>
@@ -1010,8 +835,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a17cb5b2057c7ca7e8cd5fb6942d5942a" name="a17cb5b2057c7ca7e8cd5fb6942d5942a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a17cb5b2057c7ca7e8cd5fb6942d5942a">&#9670;&#160;</a></span>WriteUInt16()</h2>
+<a id="ac4aaa3bd65d65400ae2ee45b2fde00fa" name="ac4aaa3bd65d65400ae2ee45b2fde00fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac4aaa3bd65d65400ae2ee45b2fde00fa">&#9670;&#160;</a></span>WriteUInt16()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1019,12 +844,8 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">void Stream.WriteUInt16 </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
           <td></td>
-          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1032,7 +853,6 @@ Public Member Functions</h2></td></tr>
 <p>Writes an unsigned 16-bit number to the stream. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
     <tr><td class="paramname">value</td><td>The value to write. </td></tr>
   </table>
   </dd>
@@ -1040,8 +860,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a6f8517abe9b5753a476293de18aa326c" name="a6f8517abe9b5753a476293de18aa326c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6f8517abe9b5753a476293de18aa326c">&#9670;&#160;</a></span>WriteUInt16BE()</h2>
+<a id="ae4b40bfe80db7061edb8493f8dc15e47" name="ae4b40bfe80db7061edb8493f8dc15e47"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae4b40bfe80db7061edb8493f8dc15e47">&#9670;&#160;</a></span>WriteUInt16BE()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1049,12 +869,8 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">void Stream.WriteUInt16BE </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
           <td></td>
-          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1062,7 +878,6 @@ Public Member Functions</h2></td></tr>
 <p>Writes an unsigned big-endian 16-bit number to the stream. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
     <tr><td class="paramname">value</td><td>The value to write. </td></tr>
   </table>
   </dd>
@@ -1070,8 +885,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a6d9e0498ce4ef915d52b50f04122d9dd" name="a6d9e0498ce4ef915d52b50f04122d9dd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6d9e0498ce4ef915d52b50f04122d9dd">&#9670;&#160;</a></span>WriteUInt32()</h2>
+<a id="a7cccab591c4378ead81020c2e30ff913" name="a7cccab591c4378ead81020c2e30ff913"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7cccab591c4378ead81020c2e30ff913">&#9670;&#160;</a></span>WriteUInt32()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1079,12 +894,8 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">void Stream.WriteUInt32 </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
           <td></td>
-          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1092,7 +903,6 @@ Public Member Functions</h2></td></tr>
 <p>Writes an unsigned 32-bit number to the stream. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
     <tr><td class="paramname">value</td><td>The value to write. </td></tr>
   </table>
   </dd>
@@ -1100,8 +910,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="ae84365d9f05aa1d7fe1adf01bbf1dc4a" name="ae84365d9f05aa1d7fe1adf01bbf1dc4a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae84365d9f05aa1d7fe1adf01bbf1dc4a">&#9670;&#160;</a></span>WriteUInt32BE()</h2>
+<a id="a70cb6668ed764923b5b4b0b75a4894ae" name="a70cb6668ed764923b5b4b0b75a4894ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a70cb6668ed764923b5b4b0b75a4894ae">&#9670;&#160;</a></span>WriteUInt32BE()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1109,12 +919,8 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">void Stream.WriteUInt32BE </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
           <td></td>
-          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1122,7 +928,6 @@ Public Member Functions</h2></td></tr>
 <p>Writes an unsigned big-endian 32-bit number to the stream. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
     <tr><td class="paramname">value</td><td>The value to write. </td></tr>
   </table>
   </dd>
@@ -1130,8 +935,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a8b649b454ab13f0d3d252bbb9e549911" name="a8b649b454ab13f0d3d252bbb9e549911"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8b649b454ab13f0d3d252bbb9e549911">&#9670;&#160;</a></span>WriteUInt64()</h2>
+<a id="a33edadd1303ad7bac3ad5ce942cc9ef7" name="a33edadd1303ad7bac3ad5ce942cc9ef7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a33edadd1303ad7bac3ad5ce942cc9ef7">&#9670;&#160;</a></span>WriteUInt64()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1139,12 +944,8 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">void Stream.WriteUInt64 </td>
           <td>(</td>
-          <td class="paramtype">stream</td>          <td class="paramname"><span class="paramname"><em>stream</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
           <td></td>
-          <td class="paramtype">integer</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1152,7 +953,6 @@ Public Member Functions</h2></td></tr>
 <p>Writes an unsigned 64-bit number to the stream. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">stream</td><td>The stream. </td></tr>
     <tr><td class="paramname">value</td><td>The value to write. </td></tr>
   </table>
   </dd>

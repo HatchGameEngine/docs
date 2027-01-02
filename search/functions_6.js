@@ -39,7 +39,7 @@ var searchData=
   ['getclipwidth_36',['GetClipWidth',['../classDraw.html#ac4544d2334c051286461c709c6b9b188',1,'Draw']]],
   ['getclipx_37',['GetClipX',['../classDraw.html#a04b96cd23ab3fc435feae016ba924643',1,'Draw']]],
   ['getclipy_38',['GetClipY',['../classDraw.html#aa36224f783e0f525eaa99e209af8c84d',1,'Draw']]],
-  ['getcodepoints_39',['GetCodepoints',['../classString.html#a4efdf5020ba0e918b9bbae5e216a4c88',1,'String']]],
+  ['getcodepoints_39',['GetCodepoints',['../classString.html#a610978309307d7d82b49e093e433de15',1,'String']]],
   ['getcollision_40',['GetCollision',['../classTileInfo.html#a683aca007dc84d6e5733ad41c1a77da4',1,'TileInfo']]],
   ['getcolor_41',['GetColor',['../classPalette.html#a7ff87529a28ae9e3591ccdc3c56f1f4f',1,'Palette']]],
   ['getcolortransparent_42',['GetColorTransparent',['../classPalette.html#a39e4cad0002e57ab135664479faf5830',1,'Palette']]],

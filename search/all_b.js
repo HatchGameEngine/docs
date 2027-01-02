@@ -1,13 +1,13 @@
 var searchData=
 [
   ['language_0',['The Hatch Scripting Language',['../hello_world.html#the-hatch-scripting-language',1,'']]],
-  ['lastindexof_1',['LastIndexOf',['../classString.html#a8f70c52f5eb00e40446aafea369f97df',1,'String']]],
+  ['lastindexof_1',['LastIndexOf',['../classString.html#abfedb14df69a915696a5195910fdd4c1',1,'String']]],
   ['layer_2',['Layer',['../classDraw.html#a0921ca772365ef72a211d9a13bf5cb88',1,'Draw']]],
   ['layerpropertyexists_3',['LayerPropertyExists',['../classScene.html#a198110226b9a6f2188a6d97b6b889052',1,'Scene']]],
   ['layertype_4',['LAYERTYPE',['../group__hsl.html#ga76f1a21bfdea12be9408b5f30e126a3f',1,'LAYERTYPE.hsl']]],
   ['layertype_5fimage_5',['LAYERTYPE_IMAGE',['../group__hsl.html#gga76f1a21bfdea12be9408b5f30e126a3fa18773ae1e59e6b22a06b6981faad4ee5',1,'LAYERTYPE.hsl']]],
   ['layertype_5ftile_6',['LAYERTYPE_TILE',['../group__hsl.html#gga76f1a21bfdea12be9408b5f30e126a3fac9c90947d736788d54b335cb6e3c5e83',1,'LAYERTYPE.hsl']]],
-  ['length_7',['Length',['../classArray.html#af52337fbc21e65c40ed453bc18093572',1,'Array.Length()'],['../classMap.html#a8c157e3445aca9410471927b6643310a',1,'Map.Length()'],['../classStream.html#a8bcf91d477ee502a2f5b23b823432cb2',1,'Stream.Length()'],['../classString.html#a057ceff4b461d9a65b3f501cb0457e26',1,'String.Length()']]],
+  ['length_7',['Length',['../classArray.html#a44341beea76722d524ff05ab7e135d77',1,'Array.Length()'],['../classMap.html#a8c157e3445aca9410471927b6643310a',1,'Map.Length()'],['../classStream.html#a64441bb8406d8365659061f47710a410',1,'Stream.Length()'],['../classString.html#a8ad9f6aabac5e4f889df732a34630e37',1,'String.Length()']]],
   ['line_8',['Line',['../classDraw.html#a0ab4f2de8ac4b28160ac0979d4ea9203',1,'Draw.Line()'],['../classTileCollision.html#ad0412cde361dc979fae25c7c6e082f4f',1,'TileCollision.Line()']]],
   ['line_20arguments_9',['All command line arguments',['../command_line_options.html#all-command-line-arguments',1,'']]],
   ['line_20options_10',['Command Line Options',['../command_line_options.html',1,'manual_page']]],

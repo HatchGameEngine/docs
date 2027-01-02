@@ -95,17 +95,17 @@ var group__hsl =
     ] ],
     [ "Array", "classArray.html", [
       [ "Array", "classArray.html#aa450bba4d644ca891c871938bfea7bac", null ],
-      [ "Clear", "classArray.html#a9a045036ddca9accb8ba76bb14f01fa1", null ],
+      [ "Clear", "classArray.html#a22c9a719f6b252a405e1821d87d7b5b7", null ],
       [ "Create", "classArray.html#a6bfb46776366ee19dc47625086a66838", null ],
-      [ "Erase", "classArray.html#a5d6da6e22b7647b346ca3f6f5e72df5b", null ],
-      [ "Insert", "classArray.html#ad31758907ac42342a06c2020f987387b", null ],
-      [ "Length", "classArray.html#af52337fbc21e65c40ed453bc18093572", null ],
-      [ "Pop", "classArray.html#afb7a03d033c289660ba7071e6cbb3dba", null ],
-      [ "Push", "classArray.html#a7eaa9b3cddc5091a50e252847f126ffa", null ],
-      [ "Reverse", "classArray.html#abdd7b7d8e93f2843a63b4782de71d13f", null ],
-      [ "SetAll", "classArray.html#a37c1f012c6a2e3661ae3527867bcd87b", null ],
-      [ "Shift", "classArray.html#a33ea476aed7461268ee30e1ddf0f976c", null ],
-      [ "Sort", "classArray.html#aef8a3c18aba317bcb88091f1bffd8543", null ]
+      [ "Erase", "classArray.html#a08621edadb224c6dbe9e83d213f7478a", null ],
+      [ "Insert", "classArray.html#aacc88f85905c0ee433d828ea9eef8034", null ],
+      [ "Length", "classArray.html#a44341beea76722d524ff05ab7e135d77", null ],
+      [ "Pop", "classArray.html#a409dcab1b6c4ad8e59f639a32a375ab0", null ],
+      [ "Push", "classArray.html#a4dc91517d1e76e270e8bb3119c701b49", null ],
+      [ "Reverse", "classArray.html#a9191cdd66fa06bf2b768b7611e04e48d", null ],
+      [ "SetAll", "classArray.html#a90b83985e25411a30d366972084d6236", null ],
+      [ "Shift", "classArray.html#adfc1c5246a7bfea162b82bb1dd574883", null ],
+      [ "Sort", "classArray.html#a0f2ea87078aed87d193d756ab4233e42", null ]
     ] ],
     [ "Audio", "classAudio.html", [
       [ "GetMasterVolume", "classAudio.html#abcfaebe0993605e060dfac2924095857", null ],
@@ -114,11 +114,6 @@ var group__hsl =
       [ "SetMasterVolume", "classAudio.html#a8ef5dbe5932776e415b048ab4a7033a1", null ],
       [ "SetMusicVolume", "classAudio.html#abac5eb53d0ea9224c87c63a688dcb866", null ],
       [ "SetSoundVolume", "classAudio.html#ac1a60628d170cc99feb8693ba32801b7", null ]
-    ] ],
-    [ "Camera", "classCamera.html", [
-      [ "TargetEntity", "classCamera.html#a28d8ecefd43eed04bfe4117c0e7c8cd0", null ],
-      [ "UseBounds", "classCamera.html#a5c21f4750c49b8b6e94ba7eca08adae8", null ],
-      [ "ViewIndex", "classCamera.html#a9074efae5d322ee5affb26b0c069547a", null ]
     ] ],
     [ "Collision", "classCollision.html", [
       [ "CheckEntityBox", "classCollision.html#a0cb2ed3d06a9e261996e25a3b92b062c", null ],
@@ -474,7 +469,6 @@ var group__hsl =
     ] ],
     [ "Function", "classFunction.html", [
       [ "Bind", "classFunction.html#a6e8354ff5a568bc82fa32626d3671a9b", null ],
-      [ "BindArguments", "classFunction.html#a3a75371e50ab6b358698ee49044b0bf2", null ],
       [ "BindArguments", "classFunction.html#a3a75371e50ab6b358698ee49044b0bf2", null ]
     ] ],
     [ "Geometry", "classGeometry.html", [
@@ -661,7 +655,8 @@ var group__hsl =
       [ "StopWithFadeOut", "classMusic.html#af90f5c068b152cd18026d13b0c286467", null ]
     ] ],
     [ "NativeFunction", "classNativeFunction.html", [
-      [ "Bind", "classNativeFunction.html#a37b294702ad75bd458fc7f1bcd153f88", null ]
+      [ "Bind", "classNativeFunction.html#a37b294702ad75bd458fc7f1bcd153f88", null ],
+      [ "BindArguments", "classNativeFunction.html#a3bcc4f2b018bfd1040706a31f35a3c31", null ]
     ] ],
     [ "Number", "classNumber.html", [
       [ "AsDecimal", "classNumber.html#af0e7935d7fbee138d7587e8165a290f0", null ],
@@ -884,8 +879,8 @@ var group__hsl =
       [ "HasEntryProperty", "classSceneList.html#ae2c72c6785254b20002b777675c7ff45", null ]
     ] ],
     [ "Serializer", "classSerializer.html", [
-      [ "ReadFromStream", "classSerializer.html#ae3b8f1ca738fcaab330e47cb0b15a343", null ],
-      [ "WriteToStream", "classSerializer.html#aa193d0ee2d03b564647a2b246b978340", null ]
+      [ "ReadFromStream", "classSerializer.html#a26be72e32f16fb86595d9aa9a44453c2", null ],
+      [ "WriteToStream", "classSerializer.html#a6fdd028f1b0664cf2043d4566f470bb7", null ]
     ] ],
     [ "Settings", "classSettings.html", [
       [ "AddSection", "classSettings.html#a785ac64c23fb38fd3c6f74db564ebdb0", null ],
@@ -980,59 +975,59 @@ var group__hsl =
       [ "SetFrameOffsetY", "classSprite.html#a2e947c750f14ebb820d1e44ecca46f4a", null ]
     ] ],
     [ "Stream", "classStream.html", [
-      [ "Close", "classStream.html#a78d6b84f14e6ed9ac30c647848dd6c70", null ],
-      [ "FromFile", "classStream.html#a6a5dd5858017ec024b6ae9e70306f5c3", null ],
-      [ "FromResource", "classStream.html#a95c84abd59d99c54953fb76b5f3304b5", null ],
-      [ "Length", "classStream.html#a8bcf91d477ee502a2f5b23b823432cb2", null ],
-      [ "Position", "classStream.html#ab9f469bededc22fdeb65b00b9fb24af9", null ],
-      [ "ReadByte", "classStream.html#ab538cae4ffe72b707abe3227a9b26de2", null ],
-      [ "ReadFloat", "classStream.html#a665aa5341944c301d1e89f4fe0db1243", null ],
-      [ "ReadInt16", "classStream.html#a9e7384e6acaad4947b8f015faacbfda8", null ],
-      [ "ReadInt16BE", "classStream.html#aa3315838f1d6f80a9780c4478332d899", null ],
-      [ "ReadInt32", "classStream.html#a58a76b271c5d4b974e206a20b370ceed", null ],
-      [ "ReadInt32BE", "classStream.html#ac13654a4f3c087b5289501be5799fa8c", null ],
-      [ "ReadInt64", "classStream.html#ad892f6aa5422f912da0ec6d984c4065e", null ],
-      [ "ReadLine", "classStream.html#a53dc02bdac32d213a01221072ca595a1", null ],
-      [ "ReadString", "classStream.html#ae5bfd07c62986c08b2f30e924c9ffd0f", null ],
-      [ "ReadUInt16", "classStream.html#a39452e9e03cfdf09bb6bf9021d168eb8", null ],
-      [ "ReadUInt16BE", "classStream.html#a13a06a3626bb8a79276838dca46c06b9", null ],
-      [ "ReadUInt32", "classStream.html#a6bb0deb44c26bd590f773fafe1967df5", null ],
-      [ "ReadUInt32BE", "classStream.html#a40a035d80f80d3ae50b23bf60e6349cd", null ],
-      [ "ReadUInt64", "classStream.html#af1924111ba1fff1a1ae5f04278d77eac", null ],
-      [ "Seek", "classStream.html#a38da244b72be16ae36842cd4bcb3e783", null ],
-      [ "SeekEnd", "classStream.html#a06d4c10ddee744b6e155a321c0d7758a", null ],
-      [ "Skip", "classStream.html#ac2609052608441ebb0e3dbf8dd16bdbf", null ],
-      [ "WriteByte", "classStream.html#a3afd3234a2305408b1e663cd1892eb04", null ],
-      [ "WriteFloat", "classStream.html#a1c4e5463896bf93778f11fe5a4f91252", null ],
-      [ "WriteInt16", "classStream.html#a9c4bec3989f2a37b80f7a228db5dfe47", null ],
-      [ "WriteInt16BE", "classStream.html#a806ad7180aef98e743a1a462224c055a", null ],
-      [ "WriteInt32", "classStream.html#a7c735c8f3eda229b2037b932e2c8eab5", null ],
-      [ "WriteInt32BE", "classStream.html#ab2a79e9e09d86ceb2bdfcaf539374d38", null ],
-      [ "WriteInt64", "classStream.html#a87cbf131758c2da308b7bbdb670a52f4", null ],
-      [ "WriteString", "classStream.html#aeb679144e21ddfe9b823ae14b1ae4e15", null ],
-      [ "WriteUInt16", "classStream.html#a17cb5b2057c7ca7e8cd5fb6942d5942a", null ],
-      [ "WriteUInt16BE", "classStream.html#a6f8517abe9b5753a476293de18aa326c", null ],
-      [ "WriteUInt32", "classStream.html#a6d9e0498ce4ef915d52b50f04122d9dd", null ],
-      [ "WriteUInt32BE", "classStream.html#ae84365d9f05aa1d7fe1adf01bbf1dc4a", null ],
-      [ "WriteUInt64", "classStream.html#a8b649b454ab13f0d3d252bbb9e549911", null ]
+      [ "Close", "classStream.html#a8b12e9a5733d30ab28ad7fecdefaf56b", null ],
+      [ "FromFile", "classStream.html#a98c5db7993f9c6d3eb9f3e4e65c13f69", null ],
+      [ "FromResource", "classStream.html#ae3d485ab640582b086139932bc791570", null ],
+      [ "Length", "classStream.html#a64441bb8406d8365659061f47710a410", null ],
+      [ "Position", "classStream.html#a100ce127fa57e273869e1e9102bd4e8e", null ],
+      [ "ReadByte", "classStream.html#ab36d282d00394e3733a89aa604191eaa", null ],
+      [ "ReadFloat", "classStream.html#a09f373b0b3c2c011b9bb328e3103cdda", null ],
+      [ "ReadInt16", "classStream.html#a27d8156e1403f26e83e18b346748e35f", null ],
+      [ "ReadInt16BE", "classStream.html#a64cd70fb4137e8d1f3eaaafc129c2404", null ],
+      [ "ReadInt32", "classStream.html#a192a3c05bf79defceaab7e339f0c2107", null ],
+      [ "ReadInt32BE", "classStream.html#af87c0e7da6ee416205293696cfa8782c", null ],
+      [ "ReadInt64", "classStream.html#a51a12a17ef4b83725a796565d4e4162c", null ],
+      [ "ReadLine", "classStream.html#a1547beb996785198c87ada65937d4910", null ],
+      [ "ReadString", "classStream.html#a5264ebf0afde681898e248c2e1a807cf", null ],
+      [ "ReadUInt16", "classStream.html#af2db46c1464eb1c0fbeeb7fc5a16dc45", null ],
+      [ "ReadUInt16BE", "classStream.html#a5cbdce6bd409075aaf585e6b261a1f72", null ],
+      [ "ReadUInt32", "classStream.html#a6a5814739ed8a59df0aa9f69accd8958", null ],
+      [ "ReadUInt32BE", "classStream.html#a0ef890b489d2288d2fe035690b04b8da", null ],
+      [ "ReadUInt64", "classStream.html#a11cc1aa39a478ad922dbe4dbe5d12571", null ],
+      [ "Seek", "classStream.html#afa5dcd0a3f9de76e55654bfbcc69bd50", null ],
+      [ "SeekEnd", "classStream.html#a670738773ba219ea1b9b0cccffe4e9d9", null ],
+      [ "Skip", "classStream.html#a10e781e1ac049dfd4775c640369e5e5b", null ],
+      [ "WriteByte", "classStream.html#a68b3e42062286c94160ddf420332023e", null ],
+      [ "WriteFloat", "classStream.html#abc0b38705dd7fa10a37a36c1a09e64cb", null ],
+      [ "WriteInt16", "classStream.html#a73b4875f9b9e3b075e44cc4bba46baff", null ],
+      [ "WriteInt16BE", "classStream.html#aa061bd8b01073e56cad7b2b1afa6fd35", null ],
+      [ "WriteInt32", "classStream.html#a27f1eda3fe93058d980b6d4d001ec839", null ],
+      [ "WriteInt32BE", "classStream.html#a7233ee37c6172bdbecd88337192818b3", null ],
+      [ "WriteInt64", "classStream.html#a75fc88407ed4a8e341e57e943f55d38d", null ],
+      [ "WriteString", "classStream.html#a99fc95957596caae4dd7c609056995ad", null ],
+      [ "WriteUInt16", "classStream.html#ac4aaa3bd65d65400ae2ee45b2fde00fa", null ],
+      [ "WriteUInt16BE", "classStream.html#ae4b40bfe80db7061edb8493f8dc15e47", null ],
+      [ "WriteUInt32", "classStream.html#a7cccab591c4378ead81020c2e30ff913", null ],
+      [ "WriteUInt32BE", "classStream.html#a70cb6668ed764923b5b4b0b75a4894ae", null ],
+      [ "WriteUInt64", "classStream.html#a33edadd1303ad7bac3ad5ce942cc9ef7", null ]
     ] ],
     [ "String", "classString.html", [
-      [ "CharAt", "classString.html#a5ab35ea48eacd2a69a2147efcd074314", null ],
-      [ "CodepointAt", "classString.html#acc01e337f310f5fac13a8c4ea1e0f71c", null ],
+      [ "CharAt", "classString.html#a74416b1a7ac2f77202007b5786174dc9", null ],
+      [ "CodepointAt", "classString.html#a80eb85eee571fb163d111630ec03b936", null ],
       [ "Compare", "classString.html#a78a220cb3f1314ee26406c5ce7eee2e8", null ],
-      [ "Contains", "classString.html#a4f1d5c99207a355121904672908f30e6", null ],
-      [ "Format", "classString.html#acc421363d69d3eed6be45110af36aae5", null ],
+      [ "Contains", "classString.html#a4133111315c4aef31a48550939a6baa6", null ],
+      [ "Format", "classString.html#a6e0c7b598e24dd1b5e7519c730ed7b23", null ],
       [ "FromCodepoints", "classString.html#aaefa772f11897c16d32464f91d6343ee", null ],
-      [ "GetCodepoints", "classString.html#a4efdf5020ba0e918b9bbae5e216a4c88", null ],
-      [ "IndexOf", "classString.html#a0ec54297e2504ba1dfa28be0fdcaef30", null ],
-      [ "LastIndexOf", "classString.html#a8f70c52f5eb00e40446aafea369f97df", null ],
-      [ "Length", "classString.html#a057ceff4b461d9a65b3f501cb0457e26", null ],
-      [ "ParseDecimal", "classString.html#a1fc755c2a1fa0508a94f9a6897fc360d", null ],
-      [ "ParseInteger", "classString.html#a444d51afbeb528a9920df0a29153fd6a", null ],
-      [ "Split", "classString.html#a9099fdf593100e0e4850ec38b9dbd1e5", null ],
-      [ "Substring", "classString.html#a0cebf41064c7bc0522604dafcb9ea59f", null ],
-      [ "ToLowerCase", "classString.html#ab17215dc6d3ea5f295969dac478629be", null ],
-      [ "ToUpperCase", "classString.html#ae7d932cae322ec26ff1ef3f9f0d3e09d", null ]
+      [ "GetCodepoints", "classString.html#a610978309307d7d82b49e093e433de15", null ],
+      [ "IndexOf", "classString.html#aae3fd9d0f759f30b4d241b0ceaca3b5b", null ],
+      [ "LastIndexOf", "classString.html#abfedb14df69a915696a5195910fdd4c1", null ],
+      [ "Length", "classString.html#a8ad9f6aabac5e4f889df732a34630e37", null ],
+      [ "ParseDecimal", "classString.html#a2f5c9404d30e32f63f764b7afc444ae9", null ],
+      [ "ParseInteger", "classString.html#ad61d67f25dbf27c3ec8ba633b6c29a77", null ],
+      [ "Split", "classString.html#a538b1f571aa4e7496663668f8406f627", null ],
+      [ "Substring", "classString.html#a79ef9329ff536e2f1357edcd1192c135", null ],
+      [ "ToLowerCase", "classString.html#a62e3b87be66bacb302d3537ea7a08e16", null ],
+      [ "ToUpperCase", "classString.html#a302261dd22035df62b9f65a2224faca0", null ]
     ] ],
     [ "Texture", "classTexture.html", [
       [ "Texture", "classTexture.html#a70afea98a78efba4a8d305235bfd0967", null ],

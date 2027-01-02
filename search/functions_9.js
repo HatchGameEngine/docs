@@ -1,9 +1,9 @@
 var searchData=
 [
-  ['lastindexof_0',['LastIndexOf',['../classString.html#a8f70c52f5eb00e40446aafea369f97df',1,'String']]],
+  ['lastindexof_0',['LastIndexOf',['../classString.html#abfedb14df69a915696a5195910fdd4c1',1,'String']]],
   ['layer_1',['Layer',['../classDraw.html#a0921ca772365ef72a211d9a13bf5cb88',1,'Draw']]],
   ['layerpropertyexists_2',['LayerPropertyExists',['../classScene.html#a198110226b9a6f2188a6d97b6b889052',1,'Scene']]],
-  ['length_3',['Length',['../classArray.html#af52337fbc21e65c40ed453bc18093572',1,'Array.Length()'],['../classMap.html#a8c157e3445aca9410471927b6643310a',1,'Map.Length()'],['../classStream.html#a8bcf91d477ee502a2f5b23b823432cb2',1,'Stream.Length()'],['../classString.html#a057ceff4b461d9a65b3f501cb0457e26',1,'String.Length()']]],
+  ['length_3',['Length',['../classArray.html#a44341beea76722d524ff05ab7e135d77',1,'Array.Length()'],['../classMap.html#a8c157e3445aca9410471927b6643310a',1,'Map.Length()'],['../classStream.html#a64441bb8406d8365659061f47710a410',1,'Stream.Length()'],['../classString.html#a8ad9f6aabac5e4f889df732a34630e37',1,'String.Length()']]],
   ['line_4',['Line',['../classDraw.html#a0ab4f2de8ac4b28160ac0979d4ea9203',1,'Draw.Line()'],['../classTileCollision.html#ad0412cde361dc979fae25c7c6e082f4f',1,'TileCollision.Line()']]],
   ['load_5',['Load',['../classScene.html#a31649fe3441cfd3cbe756e098abe7ccb',1,'Scene.Load(string filename, boolean persistency)'],['../classScene.html#a3e1690a033fdbc7aa91563eba6185695',1,'Scene.Load(boolean persistency)'],['../classSettings.html#abc07a33f561cd93bf9c46a2fbf3d3007',1,'Settings.Load()']]],
   ['loaddynamicsprite_6',['LoadDynamicSprite',['../classResources.html#ac0a4c86d8bcb61e29bfdb67e5f2478cb',1,'Resources']]],
